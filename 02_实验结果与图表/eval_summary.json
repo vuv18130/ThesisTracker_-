@@ -1,0 +1,270 @@
+[
+  {
+    "run_name": "pro-static",
+    "mode": "static",
+    "model": "deepseek-v4-pro-0813",
+    "anonymize": false,
+    "n_stocks": 8,
+    "dataset": "legacy",
+    "first": {
+      "n": 80,
+      "brier": 0.2682,
+      "acc": 0.525,
+      "logloss": 0.7315
+    },
+    "final": {
+      "n": 80,
+      "brier": 0.2682,
+      "acc": 0.525,
+      "logloss": 0.7315
+    },
+    "fund": {
+      "n": 72,
+      "brier": 0.269,
+      "acc": 0.5278,
+      "logloss": 0.7332
+    },
+    "market": {
+      "n": 8,
+      "brier": 0.2615,
+      "acc": 0.5,
+      "logloss": 0.7165
+    },
+    "market_first": {
+      "n": 8,
+      "brier": 0.2615,
+      "acc": 0.5,
+      "logloss": 0.7165
+    },
+    "fund_first": {
+      "n": 72,
+      "brier": 0.269,
+      "acc": 0.5278,
+      "logloss": 0.7332
+    },
+    "flips": 0,
+    "mean_abs_shift": 0,
+    "n_updates": 0,
+    "n_nonzero_updates": 0,
+    "n_correct_updates": 0,
+    "update_dir_acc": null,
+    "mean_aligned_shift": null,
+    "quote_counts": {
+      "verified": 25
+    },
+    "quote_verified": "通过 25",
+    "common": {
+      "n": 80,
+      "brier": 0.2682,
+      "acc": 0.525,
+      "logloss": 0.7315
+    },
+    "common_first": {
+      "n": 80,
+      "brier": 0.2682,
+      "acc": 0.525,
+      "logloss": 0.7315
+    }
+  },
+  {
+    "run_name": "pro-stateless",
+    "mode": "stateless",
+    "model": "deepseek-v4-pro-0813",
+    "anonymize": false,
+    "n_stocks": 8,
+    "dataset": "legacy",
+    "first": {
+      "n": 126,
+      "brier": 0.2675,
+      "acc": 0.4921,
+      "logloss": 0.7311
+    },
+    "final": {
+      "n": 126,
+      "brier": 0.1513,
+      "acc": 0.754,
+      "logloss": 0.4588
+    },
+    "fund": {
+      "n": 72,
+      "brier": 0.0996,
+      "acc": 0.8889,
+      "logloss": 0.3404
+    },
+    "market": {
+      "n": 54,
+      "brier": 0.2201,
+      "acc": 0.5741,
+      "logloss": 0.6167
+    },
+    "market_first": {
+      "n": 54,
+      "brier": 0.2434,
+      "acc": 0.537,
+      "logloss": 0.6796
+    },
+    "fund_first": {
+      "n": 72,
+      "brier": 0.2857,
+      "acc": 0.4583,
+      "logloss": 0.7697
+    },
+    "flips": 75,
+    "mean_abs_shift": 0.1794,
+    "n_updates": 259,
+    "n_nonzero_updates": 250,
+    "n_correct_updates": 174,
+    "update_dir_acc": 0.696,
+    "mean_aligned_shift": 0.0917,
+    "quote_counts": {
+      "verified": 115
+    },
+    "quote_verified": "通过 115",
+    "common": {
+      "n": 80,
+      "brier": 0.1115,
+      "acc": 0.8625,
+      "logloss": 0.3659
+    },
+    "common_first": {
+      "n": 80,
+      "brier": 0.2824,
+      "acc": 0.475,
+      "logloss": 0.7627
+    }
+  },
+  {
+    "run_name": "pro-full",
+    "mode": "full",
+    "model": "deepseek-v4-pro-0813",
+    "anonymize": false,
+    "n_stocks": 8,
+    "dataset": "legacy",
+    "first": {
+      "n": 126,
+      "brier": 0.2627,
+      "acc": 0.5635,
+      "logloss": 0.7246
+    },
+    "final": {
+      "n": 126,
+      "brier": 0.1701,
+      "acc": 0.754,
+      "logloss": 0.506
+    },
+    "fund": {
+      "n": 72,
+      "brier": 0.1258,
+      "acc": 0.875,
+      "logloss": 0.4072
+    },
+    "market": {
+      "n": 54,
+      "brier": 0.2292,
+      "acc": 0.5926,
+      "logloss": 0.6378
+    },
+    "market_first": {
+      "n": 54,
+      "brier": 0.2554,
+      "acc": 0.5,
+      "logloss": 0.7042
+    },
+    "fund_first": {
+      "n": 72,
+      "brier": 0.2682,
+      "acc": 0.6111,
+      "logloss": 0.7399
+    },
+    "flips": 28,
+    "mean_abs_shift": 0.0869,
+    "n_updates": 259,
+    "n_nonzero_updates": 168,
+    "n_correct_updates": 136,
+    "update_dir_acc": 0.8095,
+    "mean_aligned_shift": 0.1075,
+    "quote_counts": {
+      "verified": 106
+    },
+    "quote_verified": "通过 106",
+    "common": {
+      "n": 80,
+      "brier": 0.1335,
+      "acc": 0.85,
+      "logloss": 0.4235
+    },
+    "common_first": {
+      "n": 80,
+      "brier": 0.2679,
+      "acc": 0.575,
+      "logloss": 0.7383
+    }
+  },
+  {
+    "run_name": "sim-adaptive",
+    "mode": "adaptive",
+    "model": "离线模拟 · deepseek-v4-pro-0813",
+    "anonymize": false,
+    "n_stocks": 8,
+    "dataset": "legacy",
+    "first": {
+      "n": 126,
+      "brier": 0.2675,
+      "acc": 0.4921,
+      "logloss": 0.7311
+    },
+    "final": {
+      "n": 126,
+      "brier": 0.1594,
+      "acc": 0.7381,
+      "logloss": 0.4851
+    },
+    "fund": {
+      "n": 72,
+      "brier": 0.113,
+      "acc": 0.8611,
+      "logloss": 0.377
+    },
+    "market": {
+      "n": 54,
+      "brier": 0.2213,
+      "acc": 0.5741,
+      "logloss": 0.6291
+    },
+    "market_first": {
+      "n": 54,
+      "brier": 0.2434,
+      "acc": 0.537,
+      "logloss": 0.6796
+    },
+    "fund_first": {
+      "n": 72,
+      "brier": 0.2857,
+      "acc": 0.4583,
+      "logloss": 0.7697
+    },
+    "flips": 67,
+    "mean_abs_shift": 0.1292,
+    "n_updates": 259,
+    "n_nonzero_updates": 245,
+    "n_correct_updates": 173,
+    "update_dir_acc": 0.7061,
+    "mean_aligned_shift": 0.0775,
+    "quote_counts": {
+      "verified": 115
+    },
+    "quote_verified": "通过 115",
+    "common": {
+      "n": 80,
+      "brier": 0.1228,
+      "acc": 0.8375,
+      "logloss": 0.3996
+    },
+    "common_first": {
+      "n": 80,
+      "brier": 0.2824,
+      "acc": 0.475,
+      "logloss": 0.7627
+    }
+  }
+]

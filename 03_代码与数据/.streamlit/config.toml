@@ -1,0 +1,17 @@
+[browser]
+gatherUsageStats = false
+[server]
+address = "127.0.0.1"
+headless = true
+showEmailPrompt = false
+[theme]
+base = "light"
+primaryColor = "#087C70"
+backgroundColor = "#F5F7F9"
+secondaryBackgroundColor = "#EBF0F4"
+textColor = "#172D42"
+borderColor = "#D9E1E8"
+showWidgetBorder = true
+font = "sans-serif"
+[client]
+toolbarMode = "minimal"

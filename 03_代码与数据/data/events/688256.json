@@ -1,0 +1,691 @@
+{
+  "code": "688256",
+  "name": "寒武纪",
+  "segment": "AI算力芯片",
+  "board": "科创板",
+  "benchmark": "sh000688",
+  "benchmark_name": "科创50",
+  "baseline_date": "2026-01-01",
+  "baseline_docs": [
+    {
+      "ann_id": "1222333878",
+      "category": "业绩预告",
+      "title": "2024年年度业绩预告",
+      "publish_date": "2025-01-15",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-01-15/1222333878.PDF"
+    },
+    {
+      "ann_id": "1222662775",
+      "category": "业绩预告",
+      "title": "2024年度业绩快报公告",
+      "publish_date": "2025-02-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-02-28/1222662775.PDF"
+    },
+    {
+      "ann_id": "1223155683",
+      "category": "年报",
+      "title": "2024年年度报告",
+      "publish_date": "2025-04-19",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-19/1223155683.PDF"
+    },
+    {
+      "ann_id": "1223155692",
+      "category": "一季报",
+      "title": "2025年第一季度报告",
+      "publish_date": "2025-04-19",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-19/1223155692.PDF"
+    },
+    {
+      "ann_id": "1224586025",
+      "category": "半年报",
+      "title": "2025年半年度报告",
+      "publish_date": "2025-08-27",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-08-27/1224586025.PDF"
+    },
+    {
+      "ann_id": "1224719401",
+      "category": "三季报",
+      "title": "2025年第三季度报告",
+      "publish_date": "2025-10-18",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-10-18/1224719401.PDF"
+    }
+  ],
+  "baseline_fundamentals": [
+    {
+      "source_ann_id": "1223155683",
+      "source_pages": "106-107",
+      "period": "20241231",
+      "announce_date": "2025-04-19",
+      "revenue_yi": 11.74,
+      "revenue_yoy_pct": 65.56,
+      "net_profit_yi": -4.52,
+      "net_profit_yoy_pct": 46.69,
+      "gross_margin_pct": 56.71
+    },
+    {
+      "source_ann_id": "1223155692",
+      "source_pages": "9-10",
+      "period": "20250331",
+      "announce_date": "2025-04-19",
+      "revenue_yi": 11.11,
+      "revenue_yoy_pct": 4230.22,
+      "net_profit_yi": 3.55,
+      "net_profit_yoy_pct": 256.82,
+      "gross_margin_pct": 55.99
+    },
+    {
+      "source_ann_id": "1224586025",
+      "source_pages": "61-62",
+      "quarter_revenue_yi": 17.692,
+      "quarter_revenue_yoy_pct": 4425.01,
+      "quarter_net_profit_yi": 6.826,
+      "quarter_net_profit_yoy_pct": 324.97,
+      "period": "20250630",
+      "announce_date": "2025-08-27",
+      "revenue_yi": 28.81,
+      "revenue_yoy_pct": 4347.82,
+      "net_profit_yi": 10.38,
+      "net_profit_yoy_pct": 295.82,
+      "gross_margin_pct": 55.93
+    },
+    {
+      "source_ann_id": "1224719401",
+      "source_pages": "9-10",
+      "quarter_revenue_yi": 17.268,
+      "quarter_revenue_yoy_pct": 1332.52,
+      "quarter_net_profit_yi": 5.666,
+      "quarter_net_profit_yoy_pct": 391.47,
+      "period": "20250930",
+      "announce_date": "2025-10-18",
+      "revenue_yi": 46.07,
+      "revenue_yoy_pct": 2386.38,
+      "net_profit_yi": 16.05,
+      "net_profit_yoy_pct": 321.49,
+      "gross_margin_pct": 55.29
+    }
+  ],
+  "baseline_price": {
+    "as_of_trade_date": "2025-12-31",
+    "close": 908.76,
+    "ret_20d": 1.75,
+    "bench_ret_20d": 2.74
+  },
+  "events": [
+    {
+      "event_id": "688256-E01",
+      "date": "2026-01-31",
+      "docs": [
+        {
+          "ann_id": "1224959389",
+          "category": "业绩预告",
+          "title": "2025年年度业绩预告",
+          "publish_date": "2026-01-31",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-01-31/1224959389.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-01-30",
+        "close": 843.89,
+        "ret_20d": -7.14,
+        "bench_ret_20d": 12.29
+      }
+    },
+    {
+      "event_id": "688256-E02",
+      "date": "2026-02-28",
+      "docs": [
+        {
+          "ann_id": "1224988268",
+          "category": "业绩预告",
+          "title": "2025年度业绩快报公告",
+          "publish_date": "2026-02-28",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-02-28/1224988268.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-02-27",
+        "close": 789.6,
+        "ret_20d": -12.95,
+        "bench_ret_20d": -3.48
+      }
+    },
+    {
+      "event_id": "688256-E03",
+      "date": "2026-03-13",
+      "docs": [
+        {
+          "ann_id": "1225007336",
+          "category": "年报",
+          "title": "2025年年度报告",
+          "publish_date": "2026-03-13",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        },
+        {
+          "source_ann_id": "1225007336",
+          "source_pages": "102-103",
+          "quarter_revenue_yi": 18.898,
+          "quarter_revenue_yoy_pct": 91.05,
+          "quarter_net_profit_yi": 4.546,
+          "quarter_net_profit_yoy_pct": 67.03,
+          "period": "20251231",
+          "announce_date": "2026-03-13",
+          "revenue_yi": 64.97,
+          "revenue_yoy_pct": 453.21,
+          "net_profit_yi": 20.59,
+          "net_profit_yoy_pct": 555.24,
+          "gross_margin_pct": 55.15
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-03-13",
+        "close": 734.63,
+        "ret_20d": 3.57,
+        "bench_ret_20d": -4.11
+      }
+    },
+    {
+      "event_id": "688256-E04",
+      "date": "2026-04-30",
+      "docs": [
+        {
+          "ann_id": "1225264337",
+          "category": "一季报",
+          "title": "2026年第一季度报告",
+          "publish_date": "2026-04-30",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-04-30/1225264337.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        },
+        {
+          "source_ann_id": "1225007336",
+          "source_pages": "102-103",
+          "quarter_revenue_yi": 18.898,
+          "quarter_revenue_yoy_pct": 91.05,
+          "quarter_net_profit_yi": 4.546,
+          "quarter_net_profit_yoy_pct": 67.03,
+          "period": "20251231",
+          "announce_date": "2026-03-13",
+          "revenue_yi": 64.97,
+          "revenue_yoy_pct": 453.21,
+          "net_profit_yi": 20.59,
+          "net_profit_yoy_pct": 555.24,
+          "gross_margin_pct": 55.15
+        },
+        {
+          "source_ann_id": "1225264337",
+          "source_pages": "9-10",
+          "period": "20260331",
+          "announce_date": "2026-04-30",
+          "revenue_yi": 28.85,
+          "revenue_yoy_pct": 159.56,
+          "net_profit_yi": 10.13,
+          "net_profit_yoy_pct": 185.04,
+          "gross_margin_pct": 54.33
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-04-30",
+        "close": 1139.91,
+        "ret_20d": 61.77,
+        "bench_ret_20d": 21.02
+      }
+    },
+    {
+      "event_id": "688256-E05",
+      "date": "2026-08-08",
+      "docs": [
+        {
+          "ann_id": "1225464969",
+          "category": "半年报",
+          "title": "2026年半年度报告",
+          "publish_date": "2026-08-08",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-08-08/1225464969.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        },
+        {
+          "source_ann_id": "1225007336",
+          "source_pages": "102-103",
+          "quarter_revenue_yi": 18.898,
+          "quarter_revenue_yoy_pct": 91.05,
+          "quarter_net_profit_yi": 4.546,
+          "quarter_net_profit_yoy_pct": 67.03,
+          "period": "20251231",
+          "announce_date": "2026-03-13",
+          "revenue_yi": 64.97,
+          "revenue_yoy_pct": 453.21,
+          "net_profit_yi": 20.59,
+          "net_profit_yoy_pct": 555.24,
+          "gross_margin_pct": 55.15
+        },
+        {
+          "source_ann_id": "1225264337",
+          "source_pages": "9-10",
+          "period": "20260331",
+          "announce_date": "2026-04-30",
+          "revenue_yi": 28.85,
+          "revenue_yoy_pct": 159.56,
+          "net_profit_yi": 10.13,
+          "net_profit_yoy_pct": 185.04,
+          "gross_margin_pct": 54.33
+        },
+        {
+          "source_ann_id": "1225464969",
+          "source_pages": "62-63",
+          "quarter_revenue_yi": 31.109,
+          "quarter_revenue_yoy_pct": 75.83,
+          "quarter_net_profit_yi": 12.977,
+          "quarter_net_profit_yoy_pct": 90.11,
+          "period": "20260630",
+          "announce_date": "2026-08-08",
+          "revenue_yi": 59.96,
+          "revenue_yoy_pct": 108.13,
+          "net_profit_yi": 23.11,
+          "net_profit_yoy_pct": 122.61,
+          "gross_margin_pct": 55.25
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-08-07",
+        "close": 1199.93,
+        "ret_20d": -14.29,
+        "bench_ret_20d": -15.54
+      }
+    },
+    {
+      "event_id": "688256-E06",
+      "date": "2026-10-24",
+      "docs": [
+        {
+          "ann_id": "1225620944",
+          "category": "三季报",
+          "title": "2026年第三季度报告",
+          "publish_date": "2026-10-24",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "source_ann_id": "1223155683",
+          "source_pages": "106-107",
+          "period": "20241231",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.74,
+          "revenue_yoy_pct": 65.56,
+          "net_profit_yi": -4.52,
+          "net_profit_yoy_pct": 46.69,
+          "gross_margin_pct": 56.71
+        },
+        {
+          "source_ann_id": "1223155692",
+          "source_pages": "9-10",
+          "period": "20250331",
+          "announce_date": "2025-04-19",
+          "revenue_yi": 11.11,
+          "revenue_yoy_pct": 4230.22,
+          "net_profit_yi": 3.55,
+          "net_profit_yoy_pct": 256.82,
+          "gross_margin_pct": 55.99
+        },
+        {
+          "source_ann_id": "1224586025",
+          "source_pages": "61-62",
+          "quarter_revenue_yi": 17.692,
+          "quarter_revenue_yoy_pct": 4425.01,
+          "quarter_net_profit_yi": 6.826,
+          "quarter_net_profit_yoy_pct": 324.97,
+          "period": "20250630",
+          "announce_date": "2025-08-27",
+          "revenue_yi": 28.81,
+          "revenue_yoy_pct": 4347.82,
+          "net_profit_yi": 10.38,
+          "net_profit_yoy_pct": 295.82,
+          "gross_margin_pct": 55.93
+        },
+        {
+          "source_ann_id": "1224719401",
+          "source_pages": "9-10",
+          "quarter_revenue_yi": 17.268,
+          "quarter_revenue_yoy_pct": 1332.52,
+          "quarter_net_profit_yi": 5.666,
+          "quarter_net_profit_yoy_pct": 391.47,
+          "period": "20250930",
+          "announce_date": "2025-10-18",
+          "revenue_yi": 46.07,
+          "revenue_yoy_pct": 2386.38,
+          "net_profit_yi": 16.05,
+          "net_profit_yoy_pct": 321.49,
+          "gross_margin_pct": 55.29
+        },
+        {
+          "source_ann_id": "1225007336",
+          "source_pages": "102-103",
+          "quarter_revenue_yi": 18.898,
+          "quarter_revenue_yoy_pct": 91.05,
+          "quarter_net_profit_yi": 4.546,
+          "quarter_net_profit_yoy_pct": 67.03,
+          "period": "20251231",
+          "announce_date": "2026-03-13",
+          "revenue_yi": 64.97,
+          "revenue_yoy_pct": 453.21,
+          "net_profit_yi": 20.59,
+          "net_profit_yoy_pct": 555.24,
+          "gross_margin_pct": 55.15
+        },
+        {
+          "source_ann_id": "1225264337",
+          "source_pages": "9-10",
+          "period": "20260331",
+          "announce_date": "2026-04-30",
+          "revenue_yi": 28.85,
+          "revenue_yoy_pct": 159.56,
+          "net_profit_yi": 10.13,
+          "net_profit_yoy_pct": 185.04,
+          "gross_margin_pct": 54.33
+        },
+        {
+          "source_ann_id": "1225464969",
+          "source_pages": "62-63",
+          "quarter_revenue_yi": 31.109,
+          "quarter_revenue_yoy_pct": 75.83,
+          "quarter_net_profit_yi": 12.977,
+          "quarter_net_profit_yoy_pct": 90.11,
+          "period": "20260630",
+          "announce_date": "2026-08-08",
+          "revenue_yi": 59.96,
+          "revenue_yoy_pct": 108.13,
+          "net_profit_yi": 23.11,
+          "net_profit_yoy_pct": 122.61,
+          "gross_margin_pct": 55.25
+        },
+        {
+          "source_ann_id": "1225620944",
+          "source_pages": "8-10",
+          "quarter_revenue_yi": 35.308,
+          "quarter_revenue_yoy_pct": 104.47,
+          "quarter_net_profit_yi": 14.036,
+          "quarter_net_profit_yoy_pct": 147.74,
+          "period": "20260930",
+          "announce_date": "2026-10-24",
+          "revenue_yi": 95.26,
+          "revenue_yoy_pct": 106.76,
+          "net_profit_yi": 37.15,
+          "net_profit_yoy_pct": 131.49,
+          "gross_margin_pct": 56.53
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-23",
+        "close": 932.2,
+        "ret_20d": -15.71,
+        "bench_ret_20d": -16.23
+      }
+    }
+  ]
+}

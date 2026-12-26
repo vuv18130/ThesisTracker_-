@@ -1,0 +1,25 @@
+# 环境与缓存（严禁上传，否则不同电脑会报错且仓库过大）
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# 密钥与本地配置（严禁上传！）
+.env
+**/.env
+*.local
+
+# 大体积原始文件与运行日志（需要时通过脚本重新拉取）
+**/data/pdf/
+**/data/raw/pdf_text/
+**/logs/
+**/checkpoint.json
+*.zip
+*.log
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,10 @@
+{
+  "run_name": "pro-full",
+  "mode": "full",
+  "model": "deepseek-v4-pro-0813",
+  "codes": [
+    "002230"
+  ],
+  "anonymize": false,
+  "tool_rounds": 1
+}

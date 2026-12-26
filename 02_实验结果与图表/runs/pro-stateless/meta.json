@@ -1,0 +1,17 @@
+{
+  "run_name": "pro-stateless",
+  "mode": "stateless",
+  "model": "deepseek-v4-pro-0813",
+  "codes": [
+    "688256",
+    "688041",
+    "688981",
+    "002371",
+    "688008",
+    "300308",
+    "601138",
+    "002230"
+  ],
+  "anonymize": false,
+  "tool_rounds": 1
+}
