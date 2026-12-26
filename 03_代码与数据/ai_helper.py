@@ -40,9 +40,9 @@ def interactive_model() -> str:
         return explicit
     base = get_secret("LLM_BASE_URL", "")
     model = get_secret("LLM_MODEL", "deepseek-chat")
-    # deepseek-v4-pro / reasoner models take 2-4 min per call; use qwen-max for fast UI.
+    # deepseek-v4-pro / reasoner models take 2-4 min per call; use qwen-plus for fast UI.
     if "dashscope" in base.lower() and ("pro" in model.lower() or "reasoner" in model.lower()):
-        return "qwen-max"
+        return "qwen-plus"
     return model
 
 
