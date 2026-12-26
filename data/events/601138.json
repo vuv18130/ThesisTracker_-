@@ -1,0 +1,619 @@
+{
+  "code": "601138",
+  "name": "工业富联",
+  "segment": "AI服务器",
+  "board": "沪主板",
+  "benchmark": "sh000300",
+  "benchmark_name": "沪深300",
+  "baseline_date": "2026-01-01",
+  "baseline_docs": [
+    {
+      "ann_id": "1222604440",
+      "category": "业绩预告",
+      "title": "富士康工业互联网股份有限公司2024年度业绩快报公告",
+      "publish_date": "2025-02-22",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-02-22/1222604440.PDF"
+    },
+    {
+      "ann_id": "1223421539",
+      "category": "一季报",
+      "title": "富士康工业互联网股份有限公司2025年第一季度报告",
+      "publish_date": "2025-04-30",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-30/1223421539.PDF"
+    },
+    {
+      "ann_id": "1223421561",
+      "category": "年报",
+      "title": "富士康工业互联网股份有限公司2024年年度报告",
+      "publish_date": "2025-04-30",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-30/1223421561.PDF"
+    },
+    {
+      "ann_id": "1224089988",
+      "category": "业绩预告",
+      "title": "富士康工业互联网股份有限公司2025年半年度业绩预告",
+      "publish_date": "2025-07-08",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-07-08/1224089988.PDF"
+    },
+    {
+      "ann_id": "1224442889",
+      "category": "半年报",
+      "title": "富士康工业互联网股份有限公司2025年半年度报告",
+      "publish_date": "2025-08-11",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-08-11/1224442889.PDF"
+    },
+    {
+      "ann_id": "1224761584",
+      "category": "三季报",
+      "title": "富士康工业互联网股份有限公司2025年第三季度报告",
+      "publish_date": "2025-10-30",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-10-30/1224761584.PDF"
+    }
+  ],
+  "baseline_fundamentals": [
+    {
+      "period": "20241231",
+      "announce_date": "2025-04-30",
+      "ann_id": "1223421561",
+      "revenue_yi": 6091.35,
+      "revenue_yoy_pct": 27.88,
+      "net_profit_yi": 232.16,
+      "net_profit_yoy_pct": 10.34,
+      "gross_margin_pct": 7.28,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250331",
+      "announce_date": "2025-04-30",
+      "ann_id": "1223421539",
+      "revenue_yi": 1604.15,
+      "revenue_yoy_pct": 35.16,
+      "net_profit_yi": 52.31,
+      "net_profit_yoy_pct": 24.99,
+      "gross_margin_pct": 6.73,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250630",
+      "announce_date": "2025-08-11",
+      "ann_id": "1224442889",
+      "revenue_yi": 3607.6,
+      "revenue_yoy_pct": 35.58,
+      "net_profit_yi": 121.13,
+      "net_profit_yoy_pct": 38.61,
+      "gross_margin_pct": 6.6,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250930",
+      "announce_date": "2025-10-30",
+      "ann_id": "1224761584",
+      "revenue_yi": 6039.31,
+      "revenue_yoy_pct": 38.4,
+      "net_profit_yi": 224.87,
+      "net_profit_yoy_pct": 48.52,
+      "gross_margin_pct": 6.76,
+      "value_source": "first_report_pdf_verified_fields"
+    }
+  ],
+  "baseline_price": {
+    "as_of_trade_date": "2025-12-31",
+    "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+  },
+  "events": [
+    {
+      "event_id": "601138-E01",
+      "date": "2026-01-29",
+      "docs": [
+        {
+          "ann_id": "1224953921",
+          "category": "业绩预告",
+          "title": "富士康工业互联网股份有限公司2025年度业绩预增公告",
+          "publish_date": "2026-01-29",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-01-29/1224953921.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-01-29",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "601138-E02",
+      "date": "2026-03-11",
+      "docs": [
+        {
+          "ann_id": "1225004420",
+          "category": "年报",
+          "title": "富士康工业互联网股份有限公司2025年年度报告",
+          "publish_date": "2026-03-11",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-03-11/1225004420.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-11",
+          "ann_id": "1225004420",
+          "revenue_yi": 9028.87,
+          "revenue_yoy_pct": 48.22,
+          "net_profit_yi": 352.86,
+          "net_profit_yoy_pct": 51.99,
+          "gross_margin_pct": 6.98,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-03-11",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "601138-E03",
+      "date": "2026-04-29",
+      "docs": [
+        {
+          "ann_id": "1225231598",
+          "category": "一季报",
+          "title": "富士康工业互联网股份有限公司2026年第一季度报告",
+          "publish_date": "2026-04-29",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-04-29/1225231598.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-11",
+          "ann_id": "1225004420",
+          "revenue_yi": 9028.87,
+          "revenue_yoy_pct": 48.22,
+          "net_profit_yi": 352.86,
+          "net_profit_yoy_pct": 51.99,
+          "gross_margin_pct": 6.98,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-29",
+          "ann_id": "1225231598",
+          "revenue_yi": 2510.78,
+          "revenue_yoy_pct": 56.52,
+          "net_profit_yi": 105.95,
+          "net_profit_yoy_pct": 102.55,
+          "gross_margin_pct": 7.35,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-04-29",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "601138-E04",
+      "date": "2026-07-10",
+      "docs": [
+        {
+          "ann_id": "1225417297",
+          "category": "业绩预告",
+          "title": "富士康工业互联网股份有限公司2026年半年度业绩预增公告",
+          "publish_date": "2026-07-10",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-07-10/1225417297.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-11",
+          "ann_id": "1225004420",
+          "revenue_yi": 9028.87,
+          "revenue_yoy_pct": 48.22,
+          "net_profit_yi": 352.86,
+          "net_profit_yoy_pct": 51.99,
+          "gross_margin_pct": 6.98,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-29",
+          "ann_id": "1225231598",
+          "revenue_yi": 2510.78,
+          "revenue_yoy_pct": 56.52,
+          "net_profit_yi": 105.95,
+          "net_profit_yoy_pct": 102.55,
+          "gross_margin_pct": 7.35,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-07-10",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "601138-E05",
+      "date": "2026-08-12",
+      "docs": [
+        {
+          "ann_id": "1225468066",
+          "category": "半年报",
+          "title": "富士康工业互联网股份有限公司2026年半年度报告",
+          "publish_date": "2026-08-12",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-11",
+          "ann_id": "1225004420",
+          "revenue_yi": 9028.87,
+          "revenue_yoy_pct": 48.22,
+          "net_profit_yi": 352.86,
+          "net_profit_yoy_pct": 51.99,
+          "gross_margin_pct": 6.98,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-29",
+          "ann_id": "1225231598",
+          "revenue_yi": 2510.78,
+          "revenue_yoy_pct": 56.52,
+          "net_profit_yi": 105.95,
+          "net_profit_yoy_pct": 102.55,
+          "gross_margin_pct": 7.35,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-12",
+          "ann_id": "1225468066",
+          "revenue_yi": 5578.61,
+          "revenue_yoy_pct": 54.63,
+          "net_profit_yi": 237.4,
+          "net_profit_yoy_pct": 95.99,
+          "gross_margin_pct": 7.15,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-08-12",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "601138-E06",
+      "date": "2026-10-30",
+      "docs": [
+        {
+          "ann_id": "1225639532",
+          "category": "三季报",
+          "title": "富士康工业互联网股份有限公司2026年第三季度报告",
+          "publish_date": "2026-10-30",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-30/1225639532.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421561",
+          "revenue_yi": 6091.35,
+          "revenue_yoy_pct": 27.88,
+          "net_profit_yi": 232.16,
+          "net_profit_yoy_pct": 10.34,
+          "gross_margin_pct": 7.28,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-30",
+          "ann_id": "1223421539",
+          "revenue_yi": 1604.15,
+          "revenue_yoy_pct": 35.16,
+          "net_profit_yi": 52.31,
+          "net_profit_yoy_pct": 24.99,
+          "gross_margin_pct": 6.73,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-11",
+          "ann_id": "1224442889",
+          "revenue_yi": 3607.6,
+          "revenue_yoy_pct": 35.58,
+          "net_profit_yi": 121.13,
+          "net_profit_yoy_pct": 38.61,
+          "gross_margin_pct": 6.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-30",
+          "ann_id": "1224761584",
+          "revenue_yi": 6039.31,
+          "revenue_yoy_pct": 38.4,
+          "net_profit_yi": 224.87,
+          "net_profit_yoy_pct": 48.52,
+          "gross_margin_pct": 6.76,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-11",
+          "ann_id": "1225004420",
+          "revenue_yi": 9028.87,
+          "revenue_yoy_pct": 48.22,
+          "net_profit_yi": 352.86,
+          "net_profit_yoy_pct": 51.99,
+          "gross_margin_pct": 6.98,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-29",
+          "ann_id": "1225231598",
+          "revenue_yi": 2510.78,
+          "revenue_yoy_pct": 56.52,
+          "net_profit_yi": 105.95,
+          "net_profit_yoy_pct": 102.55,
+          "gross_margin_pct": 7.35,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-12",
+          "ann_id": "1225468066",
+          "revenue_yi": 5578.61,
+          "revenue_yoy_pct": 54.63,
+          "net_profit_yi": 237.4,
+          "net_profit_yoy_pct": 95.99,
+          "gross_margin_pct": 7.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260930",
+          "announce_date": "2026-10-30",
+          "ann_id": "1225639532",
+          "revenue_yi": 9414.14,
+          "revenue_yoy_pct": 55.88,
+          "net_profit_yi": 403.75,
+          "net_profit_yoy_pct": 79.55,
+          "gross_margin_pct": 7.09,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-30",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    }
+  ],
+  "dataset_version": "thesis-v2.0-pit-audit",
+  "fundamental_input_policy": "first_release_pdf_verified_values_only",
+  "price_input_policy": "exclude_full_sample_forward_adjusted_numeric_prices",
+  "disclosure_time_policy": "archive_date_only; market starts next trading session close"
+}

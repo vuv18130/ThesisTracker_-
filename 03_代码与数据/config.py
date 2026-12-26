@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 RAW = DATA / "raw"          # cached API responses (csv/json)
-PDF = DATA / "pdf"          # announcement PDFs
+PDF = ROOT.parent / "data" / "pdf"  # shared source documents; versioned metadata stays local          # announcement PDFs
 EVENTS = DATA / "events"    # frozen event streams
 RUNS = ROOT / "runs"
 

@@ -237,7 +237,14 @@ def _go_qa(code: str):
 
 def _go_replay(code: str):
     st.session_state.saved_company = code
+    st.session_state.company = code
     st.session_state.page = "历史验证"
+
+
+def _go_evidence(code: str):
+    st.session_state.v4_research_company = code
+    st.session_state.v4_research_section = "原文证据核查"
+    st.session_state.page = "受控研究"
 
 
 def _select_brief(code: str):
@@ -361,6 +368,7 @@ def render(worker=None):
                       width="stretch", on_click=_go_qa, args=(code,))
             b2.button("历史验证", key=f"go_rep_{code}", icon=":material/history:",
                       width="stretch", on_click=_go_replay, args=(code,))
+            st.button("核验公告原文 →", key=f"go_ev_{code}", width="stretch", on_click=_go_evidence, args=(code,))
 
     # ---- 4-Column Custom KPI Strip ----
     p_val = f"¥{q['price']:.2f}" if isinstance(q.get("price"), (int, float)) else "—"

@@ -1,0 +1,29 @@
+{
+  "dataset_version": "thesis-v2.0-pit-audit",
+  "vendor_rows": 64,
+  "corrected_date_rows": 32,
+  "events": 46,
+  "report_date_source": "original report IDs/titles/date in frozen CNINFO metadata",
+  "verified_numeric_fields": 320,
+  "numeric_policy": "use verified PDF metric fields only in predictor; labels use verified field where available, otherwise preserved vendor snapshot explicitly provisional",
+  "price_source": "archived retrospectively forward-adjusted stock prices, benchmark closing index",
+  "price_context": "exclude retrospective price and return numbers from predictor",
+  "price_label": "closed historical conditional price difference, not executable strategy or dividend-correct total return; raw PIT trade quotes needed for trade results",
+  "task_thresholds": "historical V1 design thresholds kept; baseline sources audited individually; explicit provenance and verification status in task",
+  "legacy": "data/legacy_v1 (or legacy_v1/data) keeps original vendor dates and streams; score old runs with original code",
+  "data_hashes": {
+    "raw/prices/002230.csv": "29f8383cf91760de7703dbb0d0dc3a70703a1670ecf73bc0b66413f07afc3c98",
+    "raw/prices/002371.csv": "fa38005b0ece70a3f30744dd05716ab62ced4e4f8ef9ced858215455cbf60f97",
+    "raw/prices/300308.csv": "21fe020adb8d65bb8148831913e24d19f1427e0396186e77ec688267bbb2004d",
+    "raw/prices/601138.csv": "843b72b74ac4552bd4f3c68a1d066c218ad23b7fc323b6fe3a40caff96c6584e",
+    "raw/prices/688008.csv": "46d1731e4df82893a6ac9c93dcde56bd35904f9a6c65dd52059cdfcbd0704f94",
+    "raw/prices/688041.csv": "ad672bbad3b31fb793c46acd150aa02826d2bb0db0c572bc251a33171be65cce",
+    "raw/prices/688256.csv": "4d0134d860a5f8c24cba62b9518df7bc7fc76238d2dde3ada651d5b975b98b7b",
+    "raw/prices/688981.csv": "987c90d357a3c5225ad4fdb91754210a5837d24ef250a2e31f48061fb59c94ba",
+    "raw/prices/sh000300.csv": "ac58000ff7813d189cd65491c005b927213226b38726481c64c16927529b40db",
+    "raw/prices/sh000688.csv": "d7188d99ecdb6eb3b563ead59e9b930519dd02647b94e5ea4a411e1bafb5c653",
+    "fundamentals.csv": "476ae23f78bf8249afc6fe35d1490f2dfc0be59a9a9b432d9806da7dd3ee1bc7",
+    "events/sha256.txt": "74c50630ebb0e7024508258f99a083f8f30e06d772b571ddd9ef7d83903b1800",
+    "verified_metrics.csv": "16a50248dad791bf67486c2b03c2cc615b659dbc014c02ca5db1cee888ed1fe4"
+  }
+}

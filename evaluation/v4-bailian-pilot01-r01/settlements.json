@@ -1,0 +1,146 @@
+{
+  "688256-F-20260331-REV": {
+    "task_id": "688256-F-20260331-REV",
+    "resolved": true,
+    "actual": 159.5555,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260331-GM": {
+    "task_id": "688256-F-20260331-GM",
+    "resolved": true,
+    "actual": 54.3304,
+    "threshold": 56.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260331-NP": {
+    "task_id": "688256-F-20260331-NP",
+    "resolved": true,
+    "actual": 185.0387,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-REV": {
+    "task_id": "688256-F-20260630-REV",
+    "resolved": true,
+    "actual": 108.1331,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-GM": {
+    "task_id": "688256-F-20260630-GM",
+    "resolved": true,
+    "actual": 55.2506,
+    "threshold": 56.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-NP": {
+    "task_id": "688256-F-20260630-NP",
+    "resolved": true,
+    "actual": 122.6135,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-REV": {
+    "task_id": "688256-F-20260930-REV",
+    "resolved": true,
+    "actual": 106.762,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-GM": {
+    "task_id": "688256-F-20260930-GM",
+    "resolved": true,
+    "actual": 56.527,
+    "threshold": 56.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-NP": {
+    "task_id": "688256-F-20260930-NP",
+    "resolved": true,
+    "actual": 131.4855,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-M-BASE-EX20": {
+    "task_id": "688256-M-BASE-EX20",
+    "resolved": true,
+    "actual": -14.0426,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E01-EX20": {
+    "task_id": "688256-M-688256-E01-EX20",
+    "resolved": true,
+    "actual": -5.5576,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E02-EX20": {
+    "task_id": "688256-M-688256-E02-EX20",
+    "resolved": true,
+    "actual": -3.38,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E03-EX20": {
+    "task_id": "688256-M-688256-E03-EX20",
+    "resolved": true,
+    "actual": 12.5152,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-14",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E04-EX20": {
+    "task_id": "688256-M-688256-E04-EX20",
+    "resolved": true,
+    "actual": 8.427,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-03",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E05-EX20": {
+    "task_id": "688256-M-688256-E05-EX20",
+    "resolved": true,
+    "actual": 4.2213,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-07",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E06-EX20": {
+    "task_id": "688256-M-688256-E06-EX20",
+    "resolved": true,
+    "actual": 1.1641,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-23",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  }
+}

@@ -58,7 +58,7 @@ def refresh(check=False):
     manifest=C.DATA/'frozen.sha256'
     for line in manifest.read_text('utf8').splitlines():
         digest,name=line.split('  ',1)
-        exp.require(hashlib.sha256((C.ROOT/name).read_bytes()).hexdigest()==digest,'冻结文件已改变：'+name)
+        exp.require(hashlib.sha256((C.PDF/Path(name).name if name.startswith("data/pdf/") else C.ROOT/name).read_bytes()).hexdigest()==digest,'冻结文件已改变：'+name)
     seeds=forward.registered()
     exp.require(forward.seeds()==seeds,'登记概率与冻结输入不一致，未覆盖原登记表')
     batches=exp.read_batches()

@@ -1,0 +1,655 @@
+{
+  "code": "688041",
+  "name": "海光信息",
+  "segment": "AI算力芯片",
+  "board": "科创板",
+  "benchmark": "sh000688",
+  "benchmark_name": "科创50",
+  "baseline_date": "2026-01-01",
+  "baseline_docs": [
+    {
+      "ann_id": "1222320595",
+      "category": "业绩预告",
+      "title": "海光信息技术股份有限公司关于2024年年度业绩预告的公告",
+      "publish_date": "2025-01-14",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-01-14/1222320595.PDF"
+    },
+    {
+      "ann_id": "1222626828",
+      "category": "业绩预告",
+      "title": "海光信息技术股份有限公司2024年度业绩快报公告",
+      "publish_date": "2025-02-25",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-02-25/1222626828.PDF"
+    },
+    {
+      "ann_id": "1222675682",
+      "category": "年报",
+      "title": "海光信息技术股份有限公司2024年年度报告",
+      "publish_date": "2025-03-01",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-03-01/1222675682.PDF"
+    },
+    {
+      "ann_id": "1223185859",
+      "category": "一季报",
+      "title": "海光信息技术股份有限公司2025年第一季度报告",
+      "publish_date": "2025-04-22",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-22/1223185859.PDF"
+    },
+    {
+      "ann_id": "1224401320",
+      "category": "半年报",
+      "title": "海光信息技术股份有限公司2025年半年度报告",
+      "publish_date": "2025-08-06",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-08-06/1224401320.PDF"
+    },
+    {
+      "ann_id": "1224713921",
+      "category": "三季报",
+      "title": "海光信息技术股份有限公司2025年第三季度报告",
+      "publish_date": "2025-10-16",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-10-16/1224713921.PDF"
+    }
+  ],
+  "baseline_fundamentals": [
+    {
+      "period": "20241231",
+      "announce_date": "2025-03-01",
+      "ann_id": "1222675682",
+      "revenue_yi": 91.62,
+      "revenue_yoy_pct": 52.4,
+      "net_profit_yi": 19.31,
+      "net_profit_yoy_pct": 52.87,
+      "gross_margin_pct": 63.72,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250331",
+      "announce_date": "2025-04-22",
+      "ann_id": "1223185859",
+      "revenue_yi": 24.0,
+      "revenue_yoy_pct": 50.76,
+      "net_profit_yi": 5.06,
+      "net_profit_yoy_pct": 75.33,
+      "gross_margin_pct": 61.19,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250630",
+      "announce_date": "2025-08-06",
+      "ann_id": "1224401320",
+      "revenue_yi": 54.64,
+      "revenue_yoy_pct": 45.21,
+      "net_profit_yi": 12.01,
+      "net_profit_yoy_pct": 40.78,
+      "gross_margin_pct": 60.15,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250930",
+      "announce_date": "2025-10-16",
+      "ann_id": "1224713921",
+      "revenue_yi": 94.9,
+      "revenue_yoy_pct": 54.65,
+      "net_profit_yi": 19.61,
+      "net_profit_yoy_pct": 28.56,
+      "gross_margin_pct": 60.1,
+      "value_source": "first_report_pdf_verified_fields"
+    }
+  ],
+  "baseline_price": {
+    "as_of_trade_date": "2025-12-31",
+    "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+  },
+  "events": [
+    {
+      "event_id": "688041-E01",
+      "date": "2026-02-26",
+      "docs": [
+        {
+          "ann_id": "1224984531",
+          "category": "业绩预告",
+          "title": "海光信息技术股份有限公司2025年度业绩快报公告",
+          "publish_date": "2026-02-26",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-02-26/1224984531.PDF"
+        },
+        {
+          "ann_id": "1224984532",
+          "category": "业绩预告",
+          "title": "海光信息技术股份有限公司2026年第一季度业绩预告的自愿性披露公告",
+          "publish_date": "2026-02-26",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-02-26/1224984532.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-02-26",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688041-E02",
+      "date": "2026-04-08",
+      "docs": [
+        {
+          "ann_id": "1225083088",
+          "category": "年报",
+          "title": "海光信息技术股份有限公司2025年年度报告",
+          "publish_date": "2026-04-08",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225083088.PDF"
+        },
+        {
+          "ann_id": "1225083112",
+          "category": "一季报",
+          "title": "海光信息技术股份有限公司2026年第一季度报告",
+          "publish_date": "2026-04-08",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225083112.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083088",
+          "revenue_yi": 143.77,
+          "revenue_yoy_pct": 56.92,
+          "net_profit_yi": 25.45,
+          "net_profit_yoy_pct": 31.79,
+          "gross_margin_pct": 57.83,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083112",
+          "revenue_yi": 40.34,
+          "revenue_yoy_pct": 68.06,
+          "net_profit_yi": 6.87,
+          "net_profit_yoy_pct": 35.82,
+          "gross_margin_pct": 55.6,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-04-08",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688041-E03",
+      "date": "2026-07-17",
+      "docs": [
+        {
+          "ann_id": "1225428902",
+          "category": "业绩预告",
+          "title": "海光信息技术股份有限公司关于2026年半年度业绩预告的自愿性披露公告",
+          "publish_date": "2026-07-17",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-07-17/1225428902.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083088",
+          "revenue_yi": 143.77,
+          "revenue_yoy_pct": 56.92,
+          "net_profit_yi": 25.45,
+          "net_profit_yoy_pct": 31.79,
+          "gross_margin_pct": 57.83,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083112",
+          "revenue_yi": 40.34,
+          "revenue_yoy_pct": 68.06,
+          "net_profit_yi": 6.87,
+          "net_profit_yoy_pct": 35.82,
+          "gross_margin_pct": 55.6,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-07-17",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688041-E04",
+      "date": "2026-08-14",
+      "docs": [
+        {
+          "ann_id": "1225472510",
+          "category": "半年报",
+          "title": "海光信息技术股份有限公司2026年半年度报告",
+          "publish_date": "2026-08-14",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-08-14/1225472510.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083088",
+          "revenue_yi": 143.77,
+          "revenue_yoy_pct": 56.92,
+          "net_profit_yi": 25.45,
+          "net_profit_yoy_pct": 31.79,
+          "gross_margin_pct": 57.83,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083112",
+          "revenue_yi": 40.34,
+          "revenue_yoy_pct": 68.06,
+          "net_profit_yi": 6.87,
+          "net_profit_yoy_pct": 35.82,
+          "gross_margin_pct": 55.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-14",
+          "ann_id": "1225472510",
+          "revenue_yi": 90.99,
+          "revenue_yoy_pct": 66.52,
+          "net_profit_yi": 17.98,
+          "net_profit_yoy_pct": 49.69,
+          "gross_margin_pct": 55.21,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-08-14",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688041-E05",
+      "date": "2026-10-16",
+      "docs": [
+        {
+          "ann_id": "1225607428",
+          "category": "业绩预告",
+          "title": "海光信息技术股份有限公司关于2026年前三季度业绩预告的自愿性披露公告",
+          "publish_date": "2026-10-16",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-16/1225607428.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083088",
+          "revenue_yi": 143.77,
+          "revenue_yoy_pct": 56.92,
+          "net_profit_yi": 25.45,
+          "net_profit_yoy_pct": 31.79,
+          "gross_margin_pct": 57.83,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083112",
+          "revenue_yi": 40.34,
+          "revenue_yoy_pct": 68.06,
+          "net_profit_yi": 6.87,
+          "net_profit_yoy_pct": 35.82,
+          "gross_margin_pct": 55.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-14",
+          "ann_id": "1225472510",
+          "revenue_yi": 90.99,
+          "revenue_yoy_pct": 66.52,
+          "net_profit_yi": 17.98,
+          "net_profit_yoy_pct": 49.69,
+          "gross_margin_pct": 55.21,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-16",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688041-E06",
+      "date": "2026-10-20",
+      "docs": [
+        {
+          "ann_id": "1225611145",
+          "category": "三季报",
+          "title": "海光信息技术股份有限公司2026年第三季度报告",
+          "publish_date": "2026-10-20",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-01",
+          "ann_id": "1222675682",
+          "revenue_yi": 91.62,
+          "revenue_yoy_pct": 52.4,
+          "net_profit_yi": 19.31,
+          "net_profit_yoy_pct": 52.87,
+          "gross_margin_pct": 63.72,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-22",
+          "ann_id": "1223185859",
+          "revenue_yi": 24.0,
+          "revenue_yoy_pct": 50.76,
+          "net_profit_yi": 5.06,
+          "net_profit_yoy_pct": 75.33,
+          "gross_margin_pct": 61.19,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-06",
+          "ann_id": "1224401320",
+          "revenue_yi": 54.64,
+          "revenue_yoy_pct": 45.21,
+          "net_profit_yi": 12.01,
+          "net_profit_yoy_pct": 40.78,
+          "gross_margin_pct": 60.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-16",
+          "ann_id": "1224713921",
+          "revenue_yi": 94.9,
+          "revenue_yoy_pct": 54.65,
+          "net_profit_yi": 19.61,
+          "net_profit_yoy_pct": 28.56,
+          "gross_margin_pct": 60.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083088",
+          "revenue_yi": 143.77,
+          "revenue_yoy_pct": 56.92,
+          "net_profit_yi": 25.45,
+          "net_profit_yoy_pct": 31.79,
+          "gross_margin_pct": 57.83,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-08",
+          "ann_id": "1225083112",
+          "revenue_yi": 40.34,
+          "revenue_yoy_pct": 68.06,
+          "net_profit_yi": 6.87,
+          "net_profit_yoy_pct": 35.82,
+          "gross_margin_pct": 55.6,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-14",
+          "ann_id": "1225472510",
+          "revenue_yi": 90.99,
+          "revenue_yoy_pct": 66.52,
+          "net_profit_yi": 17.98,
+          "net_profit_yoy_pct": 49.69,
+          "gross_margin_pct": 55.21,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260930",
+          "announce_date": "2026-10-20",
+          "ann_id": "1225611145",
+          "revenue_yi": 149.55,
+          "revenue_yoy_pct": 57.58,
+          "net_profit_yi": 28.47,
+          "net_profit_yoy_pct": 45.12,
+          "gross_margin_pct": 56.59,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-20",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    }
+  ],
+  "dataset_version": "thesis-v2.0-pit-audit",
+  "fundamental_input_policy": "first_release_pdf_verified_values_only",
+  "price_input_policy": "exclude_full_sample_forward_adjusted_numeric_prices",
+  "disclosure_time_policy": "archive_date_only; market starts next trading session close"
+}

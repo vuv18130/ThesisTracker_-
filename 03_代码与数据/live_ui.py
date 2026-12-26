@@ -38,6 +38,12 @@ def go(page,code,sub=None):
     st.session_state.chat_scope='动态跟踪'
 
 
+def go_research(code):
+    st.session_state.v4_research_company=code
+    st.session_state.v4_research_section="原文证据核查"
+    st.session_state.page="受控研究"
+
+
 def attach_prices(rows,state):
     for code,item in rows.items():
         daily=state['daily'].get(code)
@@ -123,6 +129,7 @@ def focus(state,code):
         with st.container(horizontal=True):
             st.button('进入投研问答',key='live_chat',type='primary',icon=':material/forum:',on_click=go,args=('投研问答',code))
             st.button('查看预测任务',key='live_tasks',on_click=go,args=('更多',code,'全部前瞻任务'))
+            st.button('核验原文与实验',key='live_research',on_click=go_research,args=(code,))
         with st.expander(f'观点变化记录 · {len(views)} 次复核'):
             for v in views[:20]:
                 st.markdown(f"**{v['time']}**　{v['before']} → {v['stance']}")
