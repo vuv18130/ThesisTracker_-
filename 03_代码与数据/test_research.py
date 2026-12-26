@@ -116,7 +116,7 @@ class Research(unittest.TestCase):
 class Interactive(unittest.TestCase):
     def test_navigate_new_company_and_rewind(self):
         app = AppTest.from_file(str(C.ROOT/'app.py'), default_timeout=30).run()
-        app.segmented_control('page').set_value('更多').run()
+        app.segmented_control('page').set_value('研究后台').run()
         app.segmented_control('more_sub').set_value('原始行情与同步').run()
         app.button('pick_688041').click().run()
         app.button('home_chat').click().run()
@@ -137,8 +137,8 @@ class Interactive(unittest.TestCase):
     def test_round_trip(self):
         app = AppTest.from_file(str(C.ROOT/'app.py'), default_timeout=30).run()
         self.assertFalse(app.exception)
-        self.assertEqual(app.segmented_control('page').value, '实时简报')
-        app.segmented_control('page').set_value('更多').run()
+        self.assertEqual(app.segmented_control('page').value, '今日简报')
+        app.segmented_control('page').set_value('研究后台').run()
         app.segmented_control('more_sub').set_value('原始行情与同步').run()
         app.button('home_chat').click().run()
         self.assertFalse(app.exception)

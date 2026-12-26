@@ -32,7 +32,8 @@ class Integration(unittest.TestCase):
         with patch('v3_ui_data.subprocess.Popen') as spawn, patch('v3_ui_data.subprocess.run') as run:
             app=self.start()
             next(b for b in app.button if b.label=='核验公告原文 →').click().run()
-            self.assertEqual(app.segmented_control('page').value,'受控研究')
+            self.assertEqual(app.segmented_control('page').value,'研究后台')
+            self.assertEqual(app.segmented_control('more_sub').value,'受控研究与证据核查')
             self.assertEqual(app.segmented_control('v4_research_section').value,'原文证据核查')
             self.assertFalse(app.exception)
             self.assertEqual(app.metric[0].value,str(len(list(C.PDF.glob('*.pdf')))))

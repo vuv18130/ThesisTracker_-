@@ -115,7 +115,7 @@ def generate_briefing(code: str, state: dict) -> tuple[str, str]:
         "#### 一句话结论\n"
         "#### 最近发生了什么\n"
         "#### 核心亮点与主要风险\n"
-        "#### 下一步重点盯什么\n\n"
+        "#### 后续跟踪重点\n\n"
         f"公开数据如下：\n{json.dumps(ctx, ensure_ascii=False, indent=2)}"
     )
     client = make_client()

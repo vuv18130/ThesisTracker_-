@@ -16,4 +16,5 @@ def chat(name, code, day, tid):
 def replay(name, code, day, tid):
     for key, value in dict(run=name, company=code, day=day, task=tid).items():
         st.session_state['saved_' + key] = value
-    st.session_state.page = '历史验证'
+    st.session_state.track_view = '真实案例回放'
+    st.session_state.page = '历史回测'

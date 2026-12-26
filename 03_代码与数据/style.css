@@ -209,3 +209,16 @@
 .tt-sec-meta{font-size:12px;color:#6c8295}
 
 @media(max-width:900px){.tt-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tt-sim-grid{grid-template-columns:1fr}}
+
+/* ---- Track Record ('历史准不准') 3-Card Takeaway Strip ---- */
+.tt-takeaway-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0 6px}
+.tt-takeaway{background:#ffffff;border:1px solid var(--edge);border-radius:15px;padding:16px 18px;box-shadow:0 2px 8px rgba(20,46,68,.035);border-top:3px solid #cbd5e1}
+.tt-takeaway-teal{border-top-color:var(--teal);background:linear-gradient(180deg,#f5fcfa 0%,#ffffff 48%)}
+.tt-takeaway-blue{border-top-color:#2563eb;background:linear-gradient(180deg,#f5f8ff 0%,#ffffff 48%)}
+.tt-takeaway-amber{border-top-color:#d97706;background:linear-gradient(180deg,#fffbf2 0%,#ffffff 48%)}
+.tt-takeaway-tag{font-size:12px;font-weight:700;color:#587084;letter-spacing:.2px}
+.tt-takeaway-big{font-size:24px;font-weight:780;color:var(--ink);letter-spacing:-.5px;margin:5px 0 6px;line-height:1.2}
+.tt-takeaway-desc{font-size:13px;color:#3d566b;line-height:1.62}
+.tt-takeaway-desc b{color:var(--ink)}
+.tt-lab-banner{background:#f8fafc;border:1px solid #dce5ec;border-radius:12px;padding:11px 16px;font-size:13px;color:#4a6378;line-height:1.55;margin-bottom:4px}
+@media(max-width:960px){.tt-takeaway-grid{grid-template-columns:1fr}}

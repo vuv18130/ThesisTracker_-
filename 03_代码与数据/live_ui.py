@@ -41,7 +41,8 @@ def go(page,code,sub=None):
 def go_research(code):
     st.session_state.v4_research_company=code
     st.session_state.v4_research_section="原文证据核查"
-    st.session_state.page="受控研究"
+    st.session_state.more_sub="受控研究与证据核查"
+    st.session_state.page="研究后台"
 
 
 def attach_prices(rows,state):
@@ -128,7 +129,7 @@ def focus(state,code):
             st.markdown(f"**{task['claim']}**　{pct(task['p'])} · 统计基线，待实际披露")
         with st.container(horizontal=True):
             st.button('进入投研问答',key='live_chat',type='primary',icon=':material/forum:',on_click=go,args=('投研问答',code))
-            st.button('查看预测任务',key='live_tasks',on_click=go,args=('更多',code,'全部前瞻任务'))
+            st.button('查看预测任务',key='live_tasks',on_click=go,args=('研究后台',code,'2027 前瞻任务表'))
             st.button('核验原文与实验',key='live_research',on_click=go_research,args=(code,))
         with st.expander(f'观点变化记录 · {len(views)} 次复核'):
             for v in views[:20]:

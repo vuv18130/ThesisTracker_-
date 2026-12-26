@@ -109,8 +109,8 @@ class WebFlow(unittest.TestCase):
 
     def test_task_filters_and_replay(self):
         app=self.start()
-        app.segmented_control('page').set_value('更多').run()
-        app.segmented_control('more_sub').set_value('全部前瞻任务').run()
+        app.segmented_control('page').set_value('研究后台').run()
+        app.segmented_control('more_sub').set_value('2027 前瞻任务表').run()
         self.assertEqual(len(app.dataframe[0].value),128)
         app.selectbox('forward_period').select('20270331').run()
         self.assertEqual(len(app.dataframe[0].value),24)

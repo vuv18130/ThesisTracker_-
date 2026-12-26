@@ -238,13 +238,15 @@ def _go_qa(code: str):
 def _go_replay(code: str):
     st.session_state.saved_company = code
     st.session_state.company = code
-    st.session_state.page = "历史验证"
+    st.session_state.track_view = "真实案例回放"
+    st.session_state.page = "历史回测"
 
 
 def _go_evidence(code: str):
     st.session_state.v4_research_company = code
     st.session_state.v4_research_section = "原文证据核查"
-    st.session_state.page = "受控研究"
+    st.session_state.more_sub = "受控研究与证据核查"
+    st.session_state.page = "研究后台"
 
 
 def _select_brief(code: str):
@@ -283,7 +285,7 @@ def render(worker=None):
         )
     with hero_r:
         if st.button("刷新公开数据", key="sync_now", icon=":material/refresh:", width="stretch"):
-            with st.spinner("正在拉取最新行情、公告与新闻…"):
+            with st.spinner("正在同步最新行情、公告与资讯…"):
                 try:
                     lt.run(manual=True)
                     st.rerun()
@@ -364,11 +366,12 @@ def render(worker=None):
             )
         with hdr_r:
             b1, b2 = st.columns(2)
-            b1.button("问 AI 助理", key=f"go_qa_{code}", type="primary", icon=":material/forum:",
+            b1.button("智能问答", key=f"go_qa_{code}", type="primary", icon=":material/forum:",
                       width="stretch", on_click=_go_qa, args=(code,))
-            b2.button("历史验证", key=f"go_rep_{code}", icon=":material/history:",
+            b2.button("历史回测", key=f"go_rep_{code}", icon=":material/history:",
                       width="stretch", on_click=_go_replay, args=(code,))
-            st.button("核验公告原文 →", key=f"go_ev_{code}", width="stretch", on_click=_go_evidence, args=(code,))
+            st.button("核验公告原文 →", key=f"go_ev_{code}", type="tertiary", width="stretch",
+                      on_click=_go_evidence, args=(code,))
 
     # ---- 4-Column Custom KPI Strip ----
     p_val = f"¥{q['price']:.2f}" if isinstance(q.get("price"), (int, float)) else "—"
@@ -418,7 +421,7 @@ def render(worker=None):
             model_tag = f'<span class="tt-pill tt-pill-muted">{escape(str(cached.get("model", "")))}</span>' if cached else ""
             ai_hdr_l.html(
                 '<div class="tt-sec-head">'
-                '<span class="tt-sec-title">AI 投研简报 · 人话解读</span>'
+                '<span class="tt-sec-title">AI 投研简报</span>'
                 f'{model_tag}</div>'
             )
             btn_label = "重新生成" if cached else "生成解读"
@@ -447,7 +450,7 @@ def render(worker=None):
                 st.caption("点击右上角按钮，结合最新财报、公告与新闻生成易懂的中文跟踪简报。")
 
         with st.container(key=f"panel_watch26_{code}"):
-            st.html('<div class="tt-sec-head"><span class="tt-sec-title">下一步重点盯什么 · 2026 年报跟踪</span><span class="tt-sec-meta">基于历史已披露数据统计基线</span></div>')
+            st.html('<div class="tt-sec-head"><span class="tt-sec-title">2026 年报核心观察指标</span><span class="tt-sec-meta">基于已披露财报统计基线</span></div>')
             if annual_tasks:
                 blocks = []
                 for t in annual_tasks:
@@ -468,7 +471,7 @@ def render(worker=None):
         with st.container(key=f"panel_sim_box_{code}"):
             st.html(
                 '<div class="tt-sec-head">'
-                '<span class="tt-sec-title">情景推演 · 模拟新资讯更新判断</span>'
+                '<span class="tt-sec-title">情景推演 · 新增披露影响评估</span>'
                 '<span class="tt-pill tt-pill-muted">不改真实存档</span></div>'
             )
             st.caption("输入假设的新业绩预告或行业动态，现场观察智能体如何结合原判断增量调整。")
