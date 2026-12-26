@@ -79,7 +79,7 @@ def available_port():
     raise SystemExit('没有空闲的本地端口，请稍后再试。')
 
 
-def serve():
+def serve(auto_sync=False):
     port = existing_port()
     if port:
         url = f'http://127.0.0.1:{port}/'
@@ -89,19 +89,24 @@ def serve():
     print('正在打开工作台。请保留此窗口，按 Ctrl+C 停止服务。', flush=True)
     subprocess.run([sys.executable, '-m', 'streamlit', 'run', 'app.py',
                     '--server.address=127.0.0.1', '--server.headless=false', f'--server.port={available_port()}',
-                    '--browser.serverAddress=127.0.0.1', '--browser.gatherUsageStats=false', '--', '--auto-sync'],
+                    '--browser.serverAddress=127.0.0.1', '--browser.gatherUsageStats=false'] + (['--', '--auto-sync'] if auto_sync else []),
                    cwd=C.ROOT, check=True)
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--check', action='store_true', help='检查依赖与回放数据，不启动浏览器或模型')
+    parser.add_argument('--auto-sync', action='store_true', help='启动后自动从公开数据源同步（不调用模型）')
     args = parser.parse_args()
     if not dependencies_ready():
         if args.check or sys.prefix == sys.base_prefix:
             raise SystemExit('请先在虚拟环境安装 requirements.txt 中的依赖。')
         print('首次运行或依赖有更新，正在安装…', flush=True)
         subprocess.run([sys.executable, '-m', 'pip', 'install', '-r', str(C.ROOT / 'requirements.txt')], check=True)
+    seed_history(C.ROOT.parent, C.RUNS)
+    if not (C.RUNS / 'sim-adaptive').exists() and (C.RUNS / 'pro-stateless/meta.json').exists():
+        from adaptive import build
+        build()
     if args.check:
         from evaluate import load_run
         for name in ('pro-static', 'pro-stateless', 'pro-full', 'sim-adaptive'):
@@ -111,11 +116,7 @@ def main():
             print(f'{name}: {len(stocks)} 家 / {sum(len(stock["history"]) for stock in stocks.values())} 条记录')
         print('自检通过。本地运行端口：', existing_port() or '尚未启动')
         return
-    seed_history(C.ROOT.parent, C.RUNS)
-    if not (C.RUNS / 'sim-adaptive').exists() and (C.RUNS / 'pro-stateless/meta.json').exists():
-        from adaptive import build
-        build()
-    serve()
+    serve(auto_sync=args.auto_sync)
 
 
 if __name__ == '__main__':

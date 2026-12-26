@@ -1,0 +1,527 @@
+{
+  "code": "688981",
+  "name": "中芯国际",
+  "segment": "晶圆制造",
+  "board": "科创板",
+  "benchmark": "sh000688",
+  "benchmark_name": "科创50",
+  "baseline_date": "2026-01-01",
+  "baseline_docs": [
+    {
+      "ann_id": "1222514527",
+      "category": "业绩预告",
+      "title": "中芯国际2024年第四季度业绩快报公告",
+      "publish_date": "2025-02-12",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-02-12/1222514527.PDF"
+    },
+    {
+      "ann_id": "1222924320",
+      "category": "年报",
+      "title": "中芯国际2024年年度报告",
+      "publish_date": "2025-03-28",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-03-28/1222924320.PDF"
+    },
+    {
+      "ann_id": "1223496514",
+      "category": "一季报",
+      "title": "中芯国际2025年第一季度报告",
+      "publish_date": "2025-05-09",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-05-09/1223496514.PDF"
+    },
+    {
+      "ann_id": "1224608545",
+      "category": "半年报",
+      "title": "中芯国际2025年半年度报告",
+      "publish_date": "2025-08-29",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-08-29/1224608545.PDF"
+    },
+    {
+      "ann_id": "1224804086",
+      "category": "三季报",
+      "title": "中芯国际2025年第三季度报告",
+      "publish_date": "2025-11-14",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-11-14/1224804086.PDF"
+    }
+  ],
+  "baseline_fundamentals": [
+    {
+      "period": "20241231",
+      "announce_date": "2025-03-28",
+      "ann_id": "1222924320",
+      "revenue_yi": 577.96,
+      "revenue_yoy_pct": 27.72,
+      "net_profit_yi": 36.99,
+      "net_profit_yoy_pct": -23.31,
+      "gross_margin_pct": 18.59,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250331",
+      "announce_date": "2025-05-09",
+      "ann_id": "1223496514",
+      "revenue_yi": 163.01,
+      "revenue_yoy_pct": 29.44,
+      "net_profit_yi": 13.56,
+      "net_profit_yoy_pct": 166.5,
+      "gross_margin_pct": 23.1,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250630",
+      "announce_date": "2025-08-29",
+      "ann_id": "1224608545",
+      "revenue_yi": 323.48,
+      "revenue_yoy_pct": 23.14,
+      "net_profit_yi": 23.01,
+      "net_profit_yoy_pct": 39.76,
+      "gross_margin_pct": 21.91,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250930",
+      "announce_date": "2025-11-14",
+      "ann_id": "1224804086",
+      "revenue_yi": 495.1,
+      "revenue_yoy_pct": 18.22,
+      "net_profit_yi": 38.18,
+      "net_profit_yoy_pct": 41.09,
+      "gross_margin_pct": 23.15,
+      "value_source": "first_report_pdf_verified_fields"
+    }
+  ],
+  "baseline_price": {
+    "as_of_trade_date": "2025-12-31",
+    "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+  },
+  "events": [
+    {
+      "event_id": "688981-E01",
+      "date": "2026-02-11",
+      "docs": [
+        {
+          "ann_id": "1224974869",
+          "category": "业绩预告",
+          "title": "中芯国际2025年第四季度业绩快报公告",
+          "publish_date": "2026-02-11",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-02-11/1224974869.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-28",
+          "ann_id": "1222924320",
+          "revenue_yi": 577.96,
+          "revenue_yoy_pct": 27.72,
+          "net_profit_yi": 36.99,
+          "net_profit_yoy_pct": -23.31,
+          "gross_margin_pct": 18.59,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-05-09",
+          "ann_id": "1223496514",
+          "revenue_yi": 163.01,
+          "revenue_yoy_pct": 29.44,
+          "net_profit_yi": 13.56,
+          "net_profit_yoy_pct": 166.5,
+          "gross_margin_pct": 23.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-29",
+          "ann_id": "1224608545",
+          "revenue_yi": 323.48,
+          "revenue_yoy_pct": 23.14,
+          "net_profit_yi": 23.01,
+          "net_profit_yoy_pct": 39.76,
+          "gross_margin_pct": 21.91,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-11-14",
+          "ann_id": "1224804086",
+          "revenue_yi": 495.1,
+          "revenue_yoy_pct": 18.22,
+          "net_profit_yi": 38.18,
+          "net_profit_yoy_pct": 41.09,
+          "gross_margin_pct": 23.15,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-02-11",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688981-E02",
+      "date": "2026-03-27",
+      "docs": [
+        {
+          "ann_id": "1225037057",
+          "category": "年报",
+          "title": "中芯国际2025年年度报告",
+          "publish_date": "2026-03-27",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-28",
+          "ann_id": "1222924320",
+          "revenue_yi": 577.96,
+          "revenue_yoy_pct": 27.72,
+          "net_profit_yi": 36.99,
+          "net_profit_yoy_pct": -23.31,
+          "gross_margin_pct": 18.59,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-05-09",
+          "ann_id": "1223496514",
+          "revenue_yi": 163.01,
+          "revenue_yoy_pct": 29.44,
+          "net_profit_yi": 13.56,
+          "net_profit_yoy_pct": 166.5,
+          "gross_margin_pct": 23.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-29",
+          "ann_id": "1224608545",
+          "revenue_yi": 323.48,
+          "revenue_yoy_pct": 23.14,
+          "net_profit_yi": 23.01,
+          "net_profit_yoy_pct": 39.76,
+          "gross_margin_pct": 21.91,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-11-14",
+          "ann_id": "1224804086",
+          "revenue_yi": 495.1,
+          "revenue_yoy_pct": 18.22,
+          "net_profit_yi": 38.18,
+          "net_profit_yoy_pct": 41.09,
+          "gross_margin_pct": 23.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-27",
+          "ann_id": "1225037057",
+          "revenue_yi": 673.23,
+          "revenue_yoy_pct": 16.49,
+          "net_profit_yi": 50.41,
+          "net_profit_yoy_pct": 36.29,
+          "gross_margin_pct": 21.62,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-03-27",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688981-E03",
+      "date": "2026-05-15",
+      "docs": [
+        {
+          "ann_id": "1225307101",
+          "category": "一季报",
+          "title": "中芯国际2026年第一季度报告",
+          "publish_date": "2026-05-15",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-05-15/1225307101.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-28",
+          "ann_id": "1222924320",
+          "revenue_yi": 577.96,
+          "revenue_yoy_pct": 27.72,
+          "net_profit_yi": 36.99,
+          "net_profit_yoy_pct": -23.31,
+          "gross_margin_pct": 18.59,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-05-09",
+          "ann_id": "1223496514",
+          "revenue_yi": 163.01,
+          "revenue_yoy_pct": 29.44,
+          "net_profit_yi": 13.56,
+          "net_profit_yoy_pct": 166.5,
+          "gross_margin_pct": 23.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-29",
+          "ann_id": "1224608545",
+          "revenue_yi": 323.48,
+          "revenue_yoy_pct": 23.14,
+          "net_profit_yi": 23.01,
+          "net_profit_yoy_pct": 39.76,
+          "gross_margin_pct": 21.91,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-11-14",
+          "ann_id": "1224804086",
+          "revenue_yi": 495.1,
+          "revenue_yoy_pct": 18.22,
+          "net_profit_yi": 38.18,
+          "net_profit_yoy_pct": 41.09,
+          "gross_margin_pct": 23.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-27",
+          "ann_id": "1225037057",
+          "revenue_yi": 673.23,
+          "revenue_yoy_pct": 16.49,
+          "net_profit_yi": 50.41,
+          "net_profit_yoy_pct": 36.29,
+          "gross_margin_pct": 21.62,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-05-15",
+          "ann_id": "1225307101",
+          "revenue_yi": 176.17,
+          "revenue_yoy_pct": 8.07,
+          "net_profit_yi": 13.61,
+          "net_profit_yoy_pct": 0.36,
+          "gross_margin_pct": 21.48,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-05-15",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688981-E04",
+      "date": "2026-08-28",
+      "docs": [
+        {
+          "ann_id": "1225520297",
+          "category": "半年报",
+          "title": "中芯国际2026年半年度报告",
+          "publish_date": "2026-08-28",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-08-28/1225520297.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-28",
+          "ann_id": "1222924320",
+          "revenue_yi": 577.96,
+          "revenue_yoy_pct": 27.72,
+          "net_profit_yi": 36.99,
+          "net_profit_yoy_pct": -23.31,
+          "gross_margin_pct": 18.59,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-05-09",
+          "ann_id": "1223496514",
+          "revenue_yi": 163.01,
+          "revenue_yoy_pct": 29.44,
+          "net_profit_yi": 13.56,
+          "net_profit_yoy_pct": 166.5,
+          "gross_margin_pct": 23.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-29",
+          "ann_id": "1224608545",
+          "revenue_yi": 323.48,
+          "revenue_yoy_pct": 23.14,
+          "net_profit_yi": 23.01,
+          "net_profit_yoy_pct": 39.76,
+          "gross_margin_pct": 21.91,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-11-14",
+          "ann_id": "1224804086",
+          "revenue_yi": 495.1,
+          "revenue_yoy_pct": 18.22,
+          "net_profit_yi": 38.18,
+          "net_profit_yoy_pct": 41.09,
+          "gross_margin_pct": 23.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-27",
+          "ann_id": "1225037057",
+          "revenue_yi": 673.23,
+          "revenue_yoy_pct": 16.49,
+          "net_profit_yi": 50.41,
+          "net_profit_yoy_pct": 36.29,
+          "gross_margin_pct": 21.62,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-05-15",
+          "ann_id": "1225307101",
+          "revenue_yi": 176.17,
+          "revenue_yoy_pct": 8.07,
+          "net_profit_yi": 13.61,
+          "net_profit_yoy_pct": 0.36,
+          "gross_margin_pct": 21.48,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-28",
+          "ann_id": "1225520297",
+          "revenue_yi": 386.35,
+          "revenue_yoy_pct": 19.44,
+          "net_profit_yi": 44.67,
+          "net_profit_yoy_pct": 94.16,
+          "gross_margin_pct": 23.16,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-08-28",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688981-E05",
+      "date": "2026-11-13",
+      "docs": [
+        {
+          "ann_id": "1225669092",
+          "category": "三季报",
+          "title": "中芯国际2026年第三季度报告",
+          "publish_date": "2026-11-13",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-11-13/1225669092.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-03-28",
+          "ann_id": "1222924320",
+          "revenue_yi": 577.96,
+          "revenue_yoy_pct": 27.72,
+          "net_profit_yi": 36.99,
+          "net_profit_yoy_pct": -23.31,
+          "gross_margin_pct": 18.59,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-05-09",
+          "ann_id": "1223496514",
+          "revenue_yi": 163.01,
+          "revenue_yoy_pct": 29.44,
+          "net_profit_yi": 13.56,
+          "net_profit_yoy_pct": 166.5,
+          "gross_margin_pct": 23.1,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-29",
+          "ann_id": "1224608545",
+          "revenue_yi": 323.48,
+          "revenue_yoy_pct": 23.14,
+          "net_profit_yi": 23.01,
+          "net_profit_yoy_pct": 39.76,
+          "gross_margin_pct": 21.91,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-11-14",
+          "ann_id": "1224804086",
+          "revenue_yi": 495.1,
+          "revenue_yoy_pct": 18.22,
+          "net_profit_yi": 38.18,
+          "net_profit_yoy_pct": 41.09,
+          "gross_margin_pct": 23.15,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-27",
+          "ann_id": "1225037057",
+          "revenue_yi": 673.23,
+          "revenue_yoy_pct": 16.49,
+          "net_profit_yi": 50.41,
+          "net_profit_yoy_pct": 36.29,
+          "gross_margin_pct": 21.62,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-05-15",
+          "ann_id": "1225307101",
+          "revenue_yi": 176.17,
+          "revenue_yoy_pct": 8.07,
+          "net_profit_yi": 13.61,
+          "net_profit_yoy_pct": 0.36,
+          "gross_margin_pct": 21.48,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-28",
+          "ann_id": "1225520297",
+          "revenue_yi": 386.35,
+          "revenue_yoy_pct": 19.44,
+          "net_profit_yi": 44.67,
+          "net_profit_yoy_pct": 94.16,
+          "gross_margin_pct": 23.16,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260930",
+          "announce_date": "2026-11-13",
+          "ann_id": "1225669092",
+          "revenue_yi": 606.18,
+          "revenue_yoy_pct": 22.43,
+          "net_profit_yi": 73.14,
+          "net_profit_yoy_pct": 91.57,
+          "gross_margin_pct": 25.59,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-11-13",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    }
+  ],
+  "dataset_version": "thesis-v2.0-pit-audit",
+  "fundamental_input_policy": "first_release_pdf_verified_values_only",
+  "price_input_policy": "exclude_full_sample_forward_adjusted_numeric_prices",
+  "disclosure_time_policy": "archive_date_only; market starts next trading session close"
+}

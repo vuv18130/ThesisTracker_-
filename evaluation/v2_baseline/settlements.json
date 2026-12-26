@@ -1,0 +1,1136 @@
+{
+  "688256-F-20260331-REV": {
+    "task_id": "688256-F-20260331-REV",
+    "resolved": true,
+    "actual": 159.5555,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260331-GM": {
+    "task_id": "688256-F-20260331-GM",
+    "resolved": true,
+    "actual": 54.3304,
+    "threshold": 56.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260331-NP": {
+    "task_id": "688256-F-20260331-NP",
+    "resolved": true,
+    "actual": 185.0387,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-REV": {
+    "task_id": "688256-F-20260630-REV",
+    "resolved": true,
+    "actual": 108.1331,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-GM": {
+    "task_id": "688256-F-20260630-GM",
+    "resolved": true,
+    "actual": 55.2506,
+    "threshold": 56.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260630-NP": {
+    "task_id": "688256-F-20260630-NP",
+    "resolved": true,
+    "actual": 122.6135,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-REV": {
+    "task_id": "688256-F-20260930-REV",
+    "resolved": true,
+    "actual": 106.762,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-GM": {
+    "task_id": "688256-F-20260930-GM",
+    "resolved": true,
+    "actual": 56.527,
+    "threshold": 56.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-F-20260930-NP": {
+    "task_id": "688256-F-20260930-NP",
+    "resolved": true,
+    "actual": 131.4855,
+    "threshold": 100.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-24",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688256-M-BASE-EX20": {
+    "task_id": "688256-M-BASE-EX20",
+    "resolved": true,
+    "actual": -14.0426,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E01-EX20": {
+    "task_id": "688256-M-688256-E01-EX20",
+    "resolved": true,
+    "actual": -5.5576,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E02-EX20": {
+    "task_id": "688256-M-688256-E02-EX20",
+    "resolved": true,
+    "actual": -3.38,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E03-EX20": {
+    "task_id": "688256-M-688256-E03-EX20",
+    "resolved": true,
+    "actual": 12.5152,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-14",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E04-EX20": {
+    "task_id": "688256-M-688256-E04-EX20",
+    "resolved": true,
+    "actual": 8.427,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-03",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E05-EX20": {
+    "task_id": "688256-M-688256-E05-EX20",
+    "resolved": true,
+    "actual": 4.2213,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-07",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688256-M-688256-E06-EX20": {
+    "task_id": "688256-M-688256-E06-EX20",
+    "resolved": true,
+    "actual": 1.1641,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-23",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-F-20260331-REV": {
+    "task_id": "688041-F-20260331-REV",
+    "resolved": true,
+    "actual": 68.0559,
+    "threshold": 55.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260331-GM": {
+    "task_id": "688041-F-20260331-GM",
+    "resolved": true,
+    "actual": 55.604,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260331-NP": {
+    "task_id": "688041-F-20260331-NP",
+    "resolved": true,
+    "actual": 35.8178,
+    "threshold": 30.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-08",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260630-REV": {
+    "task_id": "688041-F-20260630-REV",
+    "resolved": true,
+    "actual": 66.5196,
+    "threshold": 55.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-14",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260630-GM": {
+    "task_id": "688041-F-20260630-GM",
+    "resolved": true,
+    "actual": 55.209,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-14",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260630-NP": {
+    "task_id": "688041-F-20260630-NP",
+    "resolved": true,
+    "actual": 49.6912,
+    "threshold": 30.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-14",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260930-REV": {
+    "task_id": "688041-F-20260930-REV",
+    "resolved": true,
+    "actual": 57.5843,
+    "threshold": 55.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260930-GM": {
+    "task_id": "688041-F-20260930-GM",
+    "resolved": true,
+    "actual": 56.5893,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-F-20260930-NP": {
+    "task_id": "688041-F-20260930-NP",
+    "resolved": true,
+    "actual": 45.1229,
+    "threshold": 30.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688041-M-BASE-EX20": {
+    "task_id": "688041-M-BASE-EX20",
+    "resolved": true,
+    "actual": 8.2896,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E01-EX20": {
+    "task_id": "688041-M-688041-E01-EX20",
+    "resolved": true,
+    "actual": -2.7917,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-27",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E02-EX20": {
+    "task_id": "688041-M-688041-E02-EX20",
+    "resolved": true,
+    "actual": 25.5626,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-05-12",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E03-EX20": {
+    "task_id": "688041-M-688041-E03-EX20",
+    "resolved": true,
+    "actual": -13.866,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-17",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E04-EX20": {
+    "task_id": "688041-M-688041-E04-EX20",
+    "resolved": true,
+    "actual": -7.9779,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-09-14",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E05-EX20": {
+    "task_id": "688041-M-688041-E05-EX20",
+    "resolved": true,
+    "actual": 7.9067,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-16",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688041-M-688041-E06-EX20": {
+    "task_id": "688041-M-688041-E06-EX20",
+    "resolved": true,
+    "actual": 4.9211,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-18",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-F-20260331-REV": {
+    "task_id": "688981-F-20260331-REV",
+    "resolved": true,
+    "actual": 8.0739,
+    "threshold": 20.0,
+    "outcome": 0,
+    "resolve_date": "2026-05-15",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260331-GM": {
+    "task_id": "688981-F-20260331-GM",
+    "resolved": true,
+    "actual": 21.4759,
+    "threshold": 24.0,
+    "outcome": 0,
+    "resolve_date": "2026-05-15",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260331-NP": {
+    "task_id": "688981-F-20260331-NP",
+    "resolved": true,
+    "actual": 0.3565,
+    "threshold": 40.0,
+    "outcome": 0,
+    "resolve_date": "2026-05-15",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260630-REV": {
+    "task_id": "688981-F-20260630-REV",
+    "resolved": true,
+    "actual": 19.4357,
+    "threshold": 20.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260630-GM": {
+    "task_id": "688981-F-20260630-GM",
+    "resolved": true,
+    "actual": 23.1558,
+    "threshold": 24.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260630-NP": {
+    "task_id": "688981-F-20260630-NP",
+    "resolved": true,
+    "actual": 94.163,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260930-REV": {
+    "task_id": "688981-F-20260930-REV",
+    "resolved": true,
+    "actual": 22.4349,
+    "threshold": 20.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-13",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260930-GM": {
+    "task_id": "688981-F-20260930-GM",
+    "resolved": true,
+    "actual": 25.5895,
+    "threshold": 24.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-13",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-F-20260930-NP": {
+    "task_id": "688981-F-20260930-NP",
+    "resolved": true,
+    "actual": 91.5678,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-13",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688981-M-BASE-EX20": {
+    "task_id": "688981-M-BASE-EX20",
+    "resolved": true,
+    "actual": -13.3027,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-M-688981-E01-EX20": {
+    "task_id": "688981-M-688981-E01-EX20",
+    "resolved": true,
+    "actual": -1.367,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-20",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-M-688981-E02-EX20": {
+    "task_id": "688981-M-688981-E02-EX20",
+    "resolved": true,
+    "actual": 3.5409,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-28",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-M-688981-E03-EX20": {
+    "task_id": "688981-M-688981-E03-EX20",
+    "resolved": true,
+    "actual": 8.724,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-15",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-M-688981-E04-EX20": {
+    "task_id": "688981-M-688981-E04-EX20",
+    "resolved": true,
+    "actual": -1.8643,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-09-29",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688981-M-688981-E05-EX20": {
+    "task_id": "688981-M-688981-E05-EX20",
+    "resolved": true,
+    "actual": 3.603,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-12-14",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002371-F-20260331-REV": {
+    "task_id": "002371-F-20260331-REV",
+    "resolved": true,
+    "actual": 25.7961,
+    "threshold": 35.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260331-GM": {
+    "task_id": "002371-F-20260331-GM",
+    "resolved": true,
+    "actual": 40.7728,
+    "threshold": 42.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260331-NP": {
+    "task_id": "002371-F-20260331-NP",
+    "resolved": true,
+    "actual": 3.4182,
+    "threshold": 10.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260630-REV": {
+    "task_id": "002371-F-20260630-REV",
+    "resolved": true,
+    "actual": 24.9039,
+    "threshold": 35.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-26",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260630-GM": {
+    "task_id": "002371-F-20260630-GM",
+    "resolved": true,
+    "actual": 40.0683,
+    "threshold": 42.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-26",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260630-NP": {
+    "task_id": "002371-F-20260630-NP",
+    "resolved": true,
+    "actual": 5.0512,
+    "threshold": 10.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-26",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260930-REV": {
+    "task_id": "002371-F-20260930-REV",
+    "resolved": true,
+    "actual": 15.2582,
+    "threshold": 35.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260930-GM": {
+    "task_id": "002371-F-20260930-GM",
+    "resolved": true,
+    "actual": 39.4441,
+    "threshold": 42.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-F-20260930-NP": {
+    "task_id": "002371-F-20260930-NP",
+    "resolved": true,
+    "actual": 5.0993,
+    "threshold": 10.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002371-M-BASE-EX20": {
+    "task_id": "002371-M-BASE-EX20",
+    "resolved": true,
+    "actual": -0.3457,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002371-M-002371-E01-EX20": {
+    "task_id": "002371-M-002371-E01-EX20",
+    "resolved": true,
+    "actual": 40.1553,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-05-21",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002371-M-002371-E02-EX20": {
+    "task_id": "002371-M-002371-E02-EX20",
+    "resolved": true,
+    "actual": 11.4755,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-03",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002371-M-002371-E03-EX20": {
+    "task_id": "002371-M-002371-E03-EX20",
+    "resolved": true,
+    "actual": -4.9167,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-09-24",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002371-M-002371-E04-EX20": {
+    "task_id": "002371-M-002371-E04-EX20",
+    "resolved": true,
+    "actual": 12.6785,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-F-20260331-REV": {
+    "task_id": "688008-F-20260331-REV",
+    "resolved": true,
+    "actual": 19.5146,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260331-GM": {
+    "task_id": "688008-F-20260331-GM",
+    "resolved": true,
+    "actual": 69.7882,
+    "threshold": 62.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260331-NP": {
+    "task_id": "688008-F-20260331-NP",
+    "resolved": true,
+    "actual": 61.3046,
+    "threshold": 70.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-28",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260630-REV": {
+    "task_id": "688008-F-20260630-REV",
+    "resolved": true,
+    "actual": 26.6585,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260630-GM": {
+    "task_id": "688008-F-20260630-GM",
+    "resolved": true,
+    "actual": 65.3127,
+    "threshold": 62.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260630-NP": {
+    "task_id": "688008-F-20260630-NP",
+    "resolved": true,
+    "actual": 72.3256,
+    "threshold": 70.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260930-REV": {
+    "task_id": "688008-F-20260930-REV",
+    "resolved": true,
+    "actual": 33.436,
+    "threshold": 60.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260930-GM": {
+    "task_id": "688008-F-20260930-GM",
+    "resolved": true,
+    "actual": 66.1749,
+    "threshold": 62.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-F-20260930-NP": {
+    "task_id": "688008-F-20260930-NP",
+    "resolved": true,
+    "actual": 98.3183,
+    "threshold": 70.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "688008-M-BASE-EX20": {
+    "task_id": "688008-M-BASE-EX20",
+    "resolved": true,
+    "actual": 35.888,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E01-EX20": {
+    "task_id": "688008-M-688008-E01-EX20",
+    "resolved": true,
+    "actual": 28.4612,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-02-24",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E02-EX20": {
+    "task_id": "688008-M-688008-E02-EX20",
+    "resolved": true,
+    "actual": -5.2652,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E03-EX20": {
+    "task_id": "688008-M-688008-E03-EX20",
+    "resolved": true,
+    "actual": 12.3196,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E04-EX20": {
+    "task_id": "688008-M-688008-E04-EX20",
+    "resolved": true,
+    "actual": 25.3306,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-01",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E05-EX20": {
+    "task_id": "688008-M-688008-E05-EX20",
+    "resolved": true,
+    "actual": 14.2629,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-17",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E06-EX20": {
+    "task_id": "688008-M-688008-E06-EX20",
+    "resolved": true,
+    "actual": 10.5622,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-29",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E07-EX20": {
+    "task_id": "688008-M-688008-E07-EX20",
+    "resolved": true,
+    "actual": -18.7427,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-11-19",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "688008-M-688008-E08-EX20": {
+    "task_id": "688008-M-688008-E08-EX20",
+    "resolved": true,
+    "actual": -25.2076,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-11-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-F-20260331-REV": {
+    "task_id": "300308-F-20260331-REV",
+    "resolved": true,
+    "actual": 192.1169,
+    "threshold": 45.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-17",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260331-GM": {
+    "task_id": "300308-F-20260331-GM",
+    "resolved": true,
+    "actual": 46.0581,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-17",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260331-NP": {
+    "task_id": "300308-F-20260331-NP",
+    "resolved": true,
+    "actual": 262.2837,
+    "threshold": 90.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-17",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260630-REV": {
+    "task_id": "300308-F-20260630-REV",
+    "resolved": true,
+    "actual": 182.4914,
+    "threshold": 45.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-22",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260630-GM": {
+    "task_id": "300308-F-20260630-GM",
+    "resolved": true,
+    "actual": 46.2522,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-22",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260630-NP": {
+    "task_id": "300308-F-20260630-NP",
+    "resolved": true,
+    "actual": 241.696,
+    "threshold": 90.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-22",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260930-REV": {
+    "task_id": "300308-F-20260930-REV",
+    "resolved": true,
+    "actual": 178.1348,
+    "threshold": 45.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260930-GM": {
+    "task_id": "300308-F-20260930-GM",
+    "resolved": true,
+    "actual": 46.3947,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-F-20260930-NP": {
+    "task_id": "300308-F-20260930-NP",
+    "resolved": true,
+    "actual": 211.808,
+    "threshold": 90.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "300308-M-BASE-EX20": {
+    "task_id": "300308-M-BASE-EX20",
+    "resolved": true,
+    "actual": -2.8448,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E01-EX20": {
+    "task_id": "300308-M-300308-E01-EX20",
+    "resolved": true,
+    "actual": -8.9382,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E02-EX20": {
+    "task_id": "300308-M-300308-E02-EX20",
+    "resolved": true,
+    "actual": 8.2484,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-03-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E03-EX20": {
+    "task_id": "300308-M-300308-E03-EX20",
+    "resolved": true,
+    "actual": 36.4282,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E04-EX20": {
+    "task_id": "300308-M-300308-E04-EX20",
+    "resolved": true,
+    "actual": 16.4622,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-05-21",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E05-EX20": {
+    "task_id": "300308-M-300308-E05-EX20",
+    "resolved": true,
+    "actual": 8.6498,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-21",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "300308-M-300308-E06-EX20": {
+    "task_id": "300308-M-300308-E06-EX20",
+    "resolved": true,
+    "actual": -5.6629,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-11-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-F-20260331-REV": {
+    "task_id": "601138-F-20260331-REV",
+    "resolved": true,
+    "actual": 56.5178,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260331-GM": {
+    "task_id": "601138-F-20260331-GM",
+    "resolved": true,
+    "actual": 7.3505,
+    "threshold": 6.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260331-NP": {
+    "task_id": "601138-F-20260331-NP",
+    "resolved": true,
+    "actual": 102.5485,
+    "threshold": 50.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260630-REV": {
+    "task_id": "601138-F-20260630-REV",
+    "resolved": true,
+    "actual": 54.635,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-12",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260630-GM": {
+    "task_id": "601138-F-20260630-GM",
+    "resolved": true,
+    "actual": 7.1507,
+    "threshold": 6.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-12",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260630-NP": {
+    "task_id": "601138-F-20260630-NP",
+    "resolved": true,
+    "actual": 95.9858,
+    "threshold": 50.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-12",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260930-REV": {
+    "task_id": "601138-F-20260930-REV",
+    "resolved": true,
+    "actual": 55.881,
+    "threshold": 40.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260930-GM": {
+    "task_id": "601138-F-20260930-GM",
+    "resolved": true,
+    "actual": 7.0862,
+    "threshold": 6.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-F-20260930-NP": {
+    "task_id": "601138-F-20260930-NP",
+    "resolved": true,
+    "actual": 79.5483,
+    "threshold": 50.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-30",
+    "label_source": "first_report_pdf_verified"
+  },
+  "601138-M-BASE-EX20": {
+    "task_id": "601138-M-BASE-EX20",
+    "resolved": true,
+    "actual": -9.7076,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E01-EX20": {
+    "task_id": "601138-M-601138-E01-EX20",
+    "resolved": true,
+    "actual": -6.5892,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-09",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E02-EX20": {
+    "task_id": "601138-M-601138-E02-EX20",
+    "resolved": true,
+    "actual": 8.6543,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-04-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E03-EX20": {
+    "task_id": "601138-M-601138-E03-EX20",
+    "resolved": true,
+    "actual": 25.0051,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-06-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E04-EX20": {
+    "task_id": "601138-M-601138-E04-EX20",
+    "resolved": true,
+    "actual": 10.795,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E05-EX20": {
+    "task_id": "601138-M-601138-E05-EX20",
+    "resolved": true,
+    "actual": 0.4541,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-10",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "601138-M-601138-E06-EX20": {
+    "task_id": "601138-M-601138-E06-EX20",
+    "resolved": true,
+    "actual": 0.7291,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-30",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-F-20260331-REV": {
+    "task_id": "002230-F-20260331-REV",
+    "resolved": true,
+    "actual": 13.2331,
+    "threshold": 15.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260331-GM": {
+    "task_id": "002230-F-20260331-GM",
+    "resolved": true,
+    "actual": 38.9725,
+    "threshold": 40.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260331-NP": {
+    "task_id": "002230-F-20260331-NP",
+    "resolved": true,
+    "actual": 12.1743,
+    "threshold": 80.0,
+    "outcome": 0,
+    "resolve_date": "2026-04-29",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260630-REV": {
+    "task_id": "002230-F-20260630-REV",
+    "resolved": true,
+    "actual": 6.5241,
+    "threshold": 15.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-21",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260630-GM": {
+    "task_id": "002230-F-20260630-GM",
+    "resolved": true,
+    "actual": 39.7544,
+    "threshold": 40.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-21",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260630-NP": {
+    "task_id": "002230-F-20260630-NP",
+    "resolved": true,
+    "actual": 14.685,
+    "threshold": 80.0,
+    "outcome": 0,
+    "resolve_date": "2026-08-21",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260930-REV": {
+    "task_id": "002230-F-20260930-REV",
+    "resolved": true,
+    "actual": 7.0503,
+    "threshold": 15.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260930-GM": {
+    "task_id": "002230-F-20260930-GM",
+    "resolved": true,
+    "actual": 39.8321,
+    "threshold": 40.0,
+    "outcome": 0,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-F-20260930-NP": {
+    "task_id": "002230-F-20260930-NP",
+    "resolved": true,
+    "actual": 132.8265,
+    "threshold": 80.0,
+    "outcome": 1,
+    "resolve_date": "2026-10-20",
+    "label_source": "first_report_pdf_verified"
+  },
+  "002230-M-BASE-EX20": {
+    "task_id": "002230-M-BASE-EX20",
+    "resolved": true,
+    "actual": 8.2328,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-02-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-M-002230-E01-EX20": {
+    "task_id": "002230-M-002230-E01-EX20",
+    "resolved": true,
+    "actual": -8.2942,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-03-09",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-M-002230-E02-EX20": {
+    "task_id": "002230-M-002230-E02-EX20",
+    "resolved": true,
+    "actual": -1.2453,
+    "threshold": 0.0,
+    "outcome": 0,
+    "resolve_date": "2026-06-02",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-M-002230-E03-EX20": {
+    "task_id": "002230-M-002230-E03-EX20",
+    "resolved": true,
+    "actual": 0.6625,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-08-13",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-M-002230-E04-EX20": {
+    "task_id": "002230-M-002230-E04-EX20",
+    "resolved": true,
+    "actual": 0.2081,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-09-21",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  },
+  "002230-M-002230-E05-EX20": {
+    "task_id": "002230-M-002230-E05-EX20",
+    "resolved": true,
+    "actual": 1.0684,
+    "threshold": 0.0,
+    "outcome": 1,
+    "resolve_date": "2026-11-18",
+    "label_source": "archived_forward_adjusted_price_proxy"
+  }
+}

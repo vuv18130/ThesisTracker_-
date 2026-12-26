@@ -1,0 +1,4459 @@
+{
+  "description": "描述性复算；无新增实验。历史及V4各自独立，不拼接样本。0.5归入正类；Brier越低越好。",
+  "cohorts": {
+    "历史全量": {
+      "source": "evaluation/legacy_v4_combined",
+      "scores_sha256": "d51d46dd000f61f83a054bee8745fd61908283df8036dcb0a95230f5ae340299",
+      "n_declared": 126,
+      "n_settled": 126,
+      "groups": {
+        "共同任务": {
+          "n": 80,
+          "scores": {
+            "static": {
+              "n": 80,
+              "brier": 0.26822625,
+              "accuracy": 0.525,
+              "logloss": 0.7315133259860707,
+              "positive_rate": 0.55,
+              "mean_prob": 0.5193749999999999,
+              "mean_lead_days": 197.45,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 80,
+              "brier": 0.11148624999999998,
+              "accuracy": 0.8625,
+              "logloss": 0.3658816675912002,
+              "positive_rate": 0.55,
+              "mean_prob": 0.531625,
+              "mean_lead_days": 52.7375,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 80,
+              "brier": 0.13354625,
+              "accuracy": 0.85,
+              "logloss": 0.4234828769510239,
+              "positive_rate": 0.55,
+              "mean_prob": 0.520625,
+              "mean_lead_days": 52.7375,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 80,
+              "brier": 0.12672029899999998,
+              "accuracy": 0.825,
+              "logloss": 0.39880954423583415,
+              "positive_rate": 0.55,
+              "mean_prob": 0.5072125,
+              "mean_lead_days": 52.7375,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 80,
+              "brier": 0.122810082125,
+              "accuracy": 0.8375,
+              "logloss": 0.3995664611213047,
+              "positive_rate": 0.55,
+              "mean_prob": 0.51927375,
+              "mean_lead_days": 52.7375,
+              "n_neutral": 0
+            }
+          }
+        },
+        "动态全量": {
+          "n": 126,
+          "scores": {
+            "stateless": {
+              "n": 126,
+              "brier": 0.15126031746031748,
+              "accuracy": 0.753968253968254,
+              "logloss": 0.4587874337118904,
+              "positive_rate": 0.5952380952380952,
+              "mean_prob": 0.5274603174603174,
+              "mean_lead_days": 43.54761904761905,
+              "n_neutral": 3
+            },
+            "full": {
+              "n": 126,
+              "brier": 0.17013492063492064,
+              "accuracy": 0.753968253968254,
+              "logloss": 0.5060282203570929,
+              "positive_rate": 0.5952380952380952,
+              "mean_prob": 0.5261904761904762,
+              "mean_lead_days": 43.54761904761905,
+              "n_neutral": 4
+            },
+            "gated": {
+              "n": 126,
+              "brier": 0.16093272952380952,
+              "accuracy": 0.7301587301587301,
+              "logloss": 0.4796940220576897,
+              "positive_rate": 0.5952380952380952,
+              "mean_prob": 0.5119603174603174,
+              "mean_lead_days": 43.54761904761905,
+              "n_neutral": 3
+            },
+            "adaptive": {
+              "n": 126,
+              "brier": 0.15942973468253968,
+              "accuracy": 0.7380952380952381,
+              "logloss": 0.4850677405896064,
+              "positive_rate": 0.5952380952380952,
+              "mean_prob": 0.5210468253968253,
+              "mean_lead_days": 43.54761904761905,
+              "n_neutral": 2
+            }
+          }
+        },
+        "财务任务": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.09964444444444444,
+              "accuracy": 0.8888888888888888,
+              "logloss": 0.34038604752948265,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5338888888888889,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.1258,
+              "accuracy": 0.875,
+              "logloss": 0.40722002678498964,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5202777777777778,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.11657116555555554,
+              "accuracy": 0.8472222222222222,
+              "logloss": 0.3769725771346315,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5067638888888889,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.11300514680555557,
+              "accuracy": 0.8611111111111112,
+              "logloss": 0.37703918552110355,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5198319444444445,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            }
+          }
+        },
+        "市场发行时": {
+          "n": 54,
+          "scores": {
+            "stateless": {
+              "n": 54,
+              "brier": 0.2433814814814815,
+              "accuracy": 0.5370370370370371,
+              "logloss": 0.6796377346778433,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 30.796296296296298,
+              "n_neutral": 3
+            },
+            "full": {
+              "n": 54,
+              "brier": 0.25542037037037035,
+              "accuracy": 0.5,
+              "logloss": 0.704197114201408,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.527962962962963,
+              "mean_lead_days": 30.796296296296298,
+              "n_neutral": 8
+            },
+            "gated": {
+              "n": 54,
+              "brier": 0.2433814814814815,
+              "accuracy": 0.5370370370370371,
+              "logloss": 0.6796377346778433,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 30.796296296296298,
+              "n_neutral": 3
+            },
+            "adaptive": {
+              "n": 54,
+              "brier": 0.2433814814814815,
+              "accuracy": 0.5370370370370371,
+              "logloss": 0.6796377346778433,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 30.796296296296298,
+              "n_neutral": 3
+            }
+          }
+        },
+        "市场共同发行时": {
+          "n": 8,
+          "scores": {
+            "static": {
+              "n": 8,
+              "brier": 0.2614625,
+              "accuracy": 0.5,
+              "logloss": 0.7164692550929717,
+              "positive_rate": 0.375,
+              "mean_prob": 0.51375,
+              "mean_lead_days": 32.0,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 8,
+              "brier": 0.2530875,
+              "accuracy": 0.625,
+              "logloss": 0.6994098590094047,
+              "positive_rate": 0.375,
+              "mean_prob": 0.51875,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 8,
+              "brier": 0.2653625,
+              "accuracy": 0.25,
+              "logloss": 0.7240035203868609,
+              "positive_rate": 0.375,
+              "mean_prob": 0.52125,
+              "mean_lead_days": 32.0,
+              "n_neutral": 2
+            },
+            "gated": {
+              "n": 8,
+              "brier": 0.2530875,
+              "accuracy": 0.625,
+              "logloss": 0.6994098590094047,
+              "positive_rate": 0.375,
+              "mean_prob": 0.51875,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 8,
+              "brier": 0.2530875,
+              "accuracy": 0.625,
+              "logloss": 0.6994098590094047,
+              "positive_rate": 0.375,
+              "mean_prob": 0.51875,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            }
+          }
+        },
+        "动态市场最终（历史仅描述）": {
+          "n": 54,
+          "scores": {
+            "stateless": {
+              "n": 54,
+              "brier": 0.22008148148148152,
+              "accuracy": 0.5740740740740741,
+              "logloss": 0.6166559486217673,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 25.77777777777778,
+              "n_neutral": 2
+            },
+            "full": {
+              "n": 54,
+              "brier": 0.22924814814814815,
+              "accuracy": 0.5925925925925926,
+              "logloss": 0.6377724784532307,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.534074074074074,
+              "mean_lead_days": 25.77777777777778,
+              "n_neutral": 4
+            },
+            "gated": {
+              "n": 54,
+              "brier": 0.22008148148148152,
+              "accuracy": 0.5740740740740741,
+              "logloss": 0.6166559486217673,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 25.77777777777778,
+              "n_neutral": 2
+            },
+            "adaptive": {
+              "n": 54,
+              "brier": 0.22132918518518518,
+              "accuracy": 0.5740740740740741,
+              "logloss": 0.6291058140142768,
+              "positive_rate": 0.6296296296296297,
+              "mean_prob": 0.5226666666666667,
+              "mean_lead_days": 25.77777777777778,
+              "n_neutral": 2
+            }
+          }
+        }
+      },
+      "companies": {
+        "002230": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.25455,
+              "accuracy": 0.5,
+              "logloss": 0.7025878072860529,
+              "positive_rate": 0.2,
+              "mean_prob": 0.525,
+              "mean_lead_days": 195.8,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.19216,
+              "accuracy": 0.6,
+              "logloss": 0.5379113314359429,
+              "positive_rate": 0.2,
+              "mean_prob": 0.364,
+              "mean_lead_days": 56.5,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.19849,
+              "accuracy": 0.7,
+              "logloss": 0.5569577137800079,
+              "positive_rate": 0.2,
+              "mean_prob": 0.375,
+              "mean_lead_days": 56.5,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.195100694,
+              "accuracy": 0.6,
+              "logloss": 0.5560372770892625,
+              "positive_rate": 0.2,
+              "mean_prob": 0.38344,
+              "mean_lead_days": 56.5,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.19968475700000002,
+              "accuracy": 0.6,
+              "logloss": 0.5851876305796806,
+              "positive_rate": 0.2,
+              "mean_prob": 0.38929,
+              "mean_lead_days": 56.5,
+              "n_neutral": 0
+            }
+          }
+        },
+        "002371": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.36274,
+              "accuracy": 0.0,
+              "logloss": 0.9248252606870977,
+              "positive_rate": 0.0,
+              "mean_prob": 0.6,
+              "mean_lead_days": 200.6,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.08746000000000001,
+              "accuracy": 0.8,
+              "logloss": 0.3160657599997324,
+              "positive_rate": 0.0,
+              "mean_prob": 0.252,
+              "mean_lead_days": 61.7,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.12992,
+              "accuracy": 0.9,
+              "logloss": 0.4294846135940061,
+              "positive_rate": 0.0,
+              "mean_prob": 0.336,
+              "mean_lead_days": 61.7,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.08852968400000001,
+              "accuracy": 0.8,
+              "logloss": 0.31992761415511445,
+              "positive_rate": 0.0,
+              "mean_prob": 0.25522,
+              "mean_lead_days": 61.7,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.105046685,
+              "accuracy": 0.8,
+              "logloss": 0.3625727423885094,
+              "positive_rate": 0.0,
+              "mean_prob": 0.28561000000000003,
+              "mean_lead_days": 61.7,
+              "n_neutral": 0
+            }
+          }
+        },
+        "300308": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.22033,
+              "accuracy": 0.6,
+              "logloss": 0.6326638889579052,
+              "positive_rate": 0.9,
+              "mean_prob": 0.557,
+              "mean_lead_days": 195.5,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.11172,
+              "accuracy": 0.9,
+              "logloss": 0.3404189068555053,
+              "positive_rate": 0.9,
+              "mean_prob": 0.8619999999999999,
+              "mean_lead_days": 64.1,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.12779000000000001,
+              "accuracy": 0.9,
+              "logloss": 0.40516285623356474,
+              "positive_rate": 0.9,
+              "mean_prob": 0.807,
+              "mean_lead_days": 64.1,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.12431841299999999,
+              "accuracy": 0.9,
+              "logloss": 0.378889044766137,
+              "positive_rate": 0.9,
+              "mean_prob": 0.8322900000000001,
+              "mean_lead_days": 64.1,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.10300486099999999,
+              "accuracy": 0.9,
+              "logloss": 0.3275590720869673,
+              "positive_rate": 0.9,
+              "mean_prob": 0.81097,
+              "mean_lead_days": 64.1,
+              "n_neutral": 0
+            }
+          }
+        },
+        "601138": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.15706,
+              "accuracy": 0.9,
+              "logloss": 0.46561682289161394,
+              "positive_rate": 0.9,
+              "mean_prob": 0.646,
+              "mean_lead_days": 196.1,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.04664999999999999,
+              "accuracy": 1.0,
+              "logloss": 0.1779390198055401,
+              "positive_rate": 0.9,
+              "mean_prob": 0.759,
+              "mean_lead_days": 48.7,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.03691,
+              "accuracy": 1.0,
+              "logloss": 0.1704694535168631,
+              "positive_rate": 0.9,
+              "mean_prob": 0.763,
+              "mean_lead_days": 48.7,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.047694517000000006,
+              "accuracy": 1.0,
+              "logloss": 0.19434716125914125,
+              "positive_rate": 0.9,
+              "mean_prob": 0.74219,
+              "mean_lead_days": 48.7,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.052214859999999995,
+              "accuracy": 1.0,
+              "logloss": 0.21691046011205822,
+              "positive_rate": 0.9,
+              "mean_prob": 0.7579,
+              "mean_lead_days": 48.7,
+              "n_neutral": 0
+            }
+          }
+        },
+        "688008": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.22912000000000005,
+              "accuracy": 0.5,
+              "logloss": 0.6489524823247523,
+              "positive_rate": 0.6,
+              "mean_prob": 0.414,
+              "mean_lead_days": 200.9,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.0603,
+              "accuracy": 1.0,
+              "logloss": 0.2127149639291503,
+              "positive_rate": 0.6,
+              "mean_prob": 0.45999999999999996,
+              "mean_lead_days": 25.6,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.03654,
+              "accuracy": 1.0,
+              "logloss": 0.1612500906261013,
+              "positive_rate": 0.6,
+              "mean_prob": 0.524,
+              "mean_lead_days": 25.6,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.08569554399999998,
+              "accuracy": 0.9,
+              "logloss": 0.2749065507475537,
+              "positive_rate": 0.6,
+              "mean_prob": 0.43826,
+              "mean_lead_days": 25.6,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.088205486,
+              "accuracy": 0.9,
+              "logloss": 0.29692300932750987,
+              "positive_rate": 0.6,
+              "mean_prob": 0.43045999999999995,
+              "mean_lead_days": 25.6,
+              "n_neutral": 0
+            }
+          }
+        },
+        "688041": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.30828,
+              "accuracy": 0.7,
+              "logloss": 0.8205973764891722,
+              "positive_rate": 0.7,
+              "mean_prob": 0.5820000000000001,
+              "mean_lead_days": 187.4,
+              "n_neutral": 3
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.10084,
+              "accuracy": 0.9,
+              "logloss": 0.3091904190317465,
+              "positive_rate": 0.7,
+              "mean_prob": 0.65,
+              "mean_lead_days": 25.1,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.09899,
+              "accuracy": 0.9,
+              "logloss": 0.3020034680929241,
+              "positive_rate": 0.7,
+              "mean_prob": 0.661,
+              "mean_lead_days": 25.1,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.10703631299999998,
+              "accuracy": 0.9,
+              "logloss": 0.34449119796915695,
+              "positive_rate": 0.7,
+              "mean_prob": 0.61915,
+              "mean_lead_days": 25.1,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.11341061699999999,
+              "accuracy": 0.9,
+              "logloss": 0.37099149087022876,
+              "positive_rate": 0.7,
+              "mean_prob": 0.59525,
+              "mean_lead_days": 25.1,
+              "n_neutral": 0
+            }
+          }
+        },
+        "688256": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.30263,
+              "accuracy": 0.5,
+              "logloss": 0.8080794860733469,
+              "positive_rate": 0.7,
+              "mean_prob": 0.553,
+              "mean_lead_days": 193.4,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.09344000000000001,
+              "accuracy": 1.0,
+              "logloss": 0.3429529770050178,
+              "positive_rate": 0.7,
+              "mean_prob": 0.5599999999999999,
+              "mean_lead_days": 67.7,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.19312,
+              "accuracy": 0.7,
+              "logloss": 0.560046040983823,
+              "positive_rate": 0.7,
+              "mean_prob": 0.48,
+              "mean_lead_days": 67.7,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.119554822,
+              "accuracy": 0.9,
+              "logloss": 0.40304938403790735,
+              "positive_rate": 0.7,
+              "mean_prob": 0.54108,
+              "mean_lead_days": 67.7,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.113445551,
+              "accuracy": 0.9,
+              "logloss": 0.40012348775458656,
+              "positive_rate": 0.7,
+              "mean_prob": 0.56257,
+              "mean_lead_days": 67.7,
+              "n_neutral": 0
+            }
+          }
+        },
+        "688981": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.31110000000000004,
+              "accuracy": 0.5,
+              "logloss": 0.8487834831786243,
+              "positive_rate": 0.4,
+              "mean_prob": 0.278,
+              "mean_lead_days": 209.9,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.19932,
+              "accuracy": 0.7,
+              "logloss": 0.6898599626669663,
+              "positive_rate": 0.4,
+              "mean_prob": 0.346,
+              "mean_lead_days": 72.5,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.24661,
+              "accuracy": 0.7,
+              "logloss": 0.8024887787809007,
+              "positive_rate": 0.4,
+              "mean_prob": 0.219,
+              "mean_lead_days": 72.5,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.24583240499999998,
+              "accuracy": 0.6,
+              "logloss": 0.7188281238623999,
+              "positive_rate": 0.4,
+              "mean_prob": 0.24607,
+              "mean_lead_days": 72.5,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.20746784000000001,
+              "accuracy": 0.7,
+              "logloss": 0.6362637958508968,
+              "positive_rate": 0.4,
+              "mean_prob": 0.32214,
+              "mean_lead_days": 72.5,
+              "n_neutral": 0
+            }
+          }
+        }
+      },
+      "financial_metrics": {
+        "REV": {
+          "n": 24,
+          "scores": {
+            "static": {
+              "n": 24,
+              "brier": 0.21838333333333335,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.6313042700121883,
+              "positive_rate": 0.5416666666666666,
+              "mean_prob": 0.47000000000000003,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 2
+            },
+            "stateless": {
+              "n": 24,
+              "brier": 0.06695416666666666,
+              "accuracy": 0.9166666666666666,
+              "logloss": 0.24174087513390763,
+              "positive_rate": 0.5416666666666666,
+              "mean_prob": 0.5220833333333333,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 24,
+              "brier": 0.07538333333333333,
+              "accuracy": 1.0,
+              "logloss": 0.27563973029208527,
+              "positive_rate": 0.5416666666666666,
+              "mean_prob": 0.49833333333333335,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 24,
+              "brier": 0.07336224791666666,
+              "accuracy": 0.875,
+              "logloss": 0.26685745621685963,
+              "positive_rate": 0.5416666666666666,
+              "mean_prob": 0.49553749999999996,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 24,
+              "brier": 0.07552272875,
+              "accuracy": 0.9166666666666666,
+              "logloss": 0.2864306893981146,
+              "positive_rate": 0.5416666666666666,
+              "mean_prob": 0.5153125,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            }
+          }
+        },
+        "GM": {
+          "n": 24,
+          "scores": {
+            "static": {
+              "n": 24,
+              "brier": 0.27325,
+              "accuracy": 0.4166666666666667,
+              "logloss": 0.7304296401371962,
+              "positive_rate": 0.4583333333333333,
+              "mean_prob": 0.6124999999999999,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 24,
+              "brier": 0.10398750000000001,
+              "accuracy": 0.8333333333333334,
+              "logloss": 0.3311453811677852,
+              "positive_rate": 0.4583333333333333,
+              "mean_prob": 0.52375,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 24,
+              "brier": 0.138075,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.41032916583457696,
+              "positive_rate": 0.4583333333333333,
+              "mean_prob": 0.5116666666666666,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 24,
+              "brier": 0.12795348666666664,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.38875363684706254,
+              "positive_rate": 0.4583333333333333,
+              "mean_prob": 0.5028916666666666,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 24,
+              "brier": 0.11443990958333333,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.3624309670968979,
+              "positive_rate": 0.4583333333333333,
+              "mean_prob": 0.5193958333333334,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            }
+          }
+        },
+        "NP": {
+          "n": 24,
+          "scores": {
+            "static": {
+              "n": 24,
+              "brier": 0.3153,
+              "accuracy": 0.375,
+              "logloss": 0.8378207581065275,
+              "positive_rate": 0.7083333333333334,
+              "mean_prob": 0.47750000000000004,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 2
+            },
+            "stateless": {
+              "n": 24,
+              "brier": 0.12799166666666667,
+              "accuracy": 0.9166666666666666,
+              "logloss": 0.4482718862867552,
+              "positive_rate": 0.7083333333333334,
+              "mean_prob": 0.5558333333333333,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 24,
+              "brier": 0.16394166666666668,
+              "accuracy": 0.8333333333333334,
+              "logloss": 0.5356911842283065,
+              "positive_rate": 0.7083333333333334,
+              "mean_prob": 0.5508333333333334,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 24,
+              "brier": 0.14839776208333333,
+              "accuracy": 0.875,
+              "logloss": 0.4753066383399723,
+              "positive_rate": 0.7083333333333334,
+              "mean_prob": 0.5218625,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 24,
+              "brier": 0.14905280208333335,
+              "accuracy": 0.875,
+              "logloss": 0.4822559000682982,
+              "positive_rate": 0.7083333333333334,
+              "mean_prob": 0.5247875,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            }
+          }
+        }
+      },
+      "lead": {
+        "first": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.28566250000000004,
+              "accuracy": 0.4583333333333333,
+              "logloss": 0.7697250072868418,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5081944444444445,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.2682263888888889,
+              "accuracy": 0.6111111111111112,
+              "logloss": 0.7398598399124567,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.4895833333333333,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.28566250000000004,
+              "accuracy": 0.4583333333333333,
+              "logloss": 0.7697250072868418,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5081944444444445,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.28566250000000004,
+              "accuracy": 0.4583333333333333,
+              "logloss": 0.7697250072868418,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5081944444444445,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            }
+          }
+        },
+        "lead90": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.18553472222222223,
+              "accuracy": 0.6805555555555556,
+              "logloss": 0.5672550511340897,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.4804166666666667,
+              "mean_lead_days": 120.08333333333333,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.1911625,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.6264765960328327,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.4840277777777778,
+              "mean_lead_days": 120.08333333333333,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.1949312815277778,
+              "accuracy": 0.6944444444444444,
+              "logloss": 0.5790290348469103,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.4783652777777778,
+              "mean_lead_days": 120.08333333333333,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.19163481125,
+              "accuracy": 0.6944444444444444,
+              "logloss": 0.5719191538464233,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.48427916666666665,
+              "mean_lead_days": 120.08333333333333,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead60": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.142625,
+              "accuracy": 0.7638888888888888,
+              "logloss": 0.4469485176744194,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5066666666666666,
+              "mean_lead_days": 91.79166666666667,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.15935,
+              "accuracy": 0.8333333333333334,
+              "logloss": 0.5107482757306899,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5044444444444445,
+              "mean_lead_days": 91.79166666666667,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.1605492775,
+              "accuracy": 0.75,
+              "logloss": 0.48512763455659363,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.49573055555555556,
+              "mean_lead_days": 91.79166666666667,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.15177614972222223,
+              "accuracy": 0.7638888888888888,
+              "logloss": 0.4695565129187495,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5087611111111111,
+              "mean_lead_days": 91.79166666666667,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead30": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.1279347222222222,
+              "accuracy": 0.8194444444444444,
+              "logloss": 0.41383232156010485,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52625,
+              "mean_lead_days": 72.91666666666667,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.13882222222222224,
+              "accuracy": 0.8472222222222222,
+              "logloss": 0.44191937958360833,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5108333333333334,
+              "mean_lead_days": 72.91666666666667,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.14449649652777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.4447132813601853,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5044680555555555,
+              "mean_lead_days": 72.91666666666667,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.1381054711111111,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.4357418795153601,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5184416666666667,
+              "mean_lead_days": 72.91666666666667,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead20": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.12494166666666667,
+              "accuracy": 0.8194444444444444,
+              "logloss": 0.40174958611263034,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5275,
+              "mean_lead_days": 67.45833333333333,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.1362486111111111,
+              "accuracy": 0.8472222222222222,
+              "logloss": 0.432642199976228,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5184722222222222,
+              "mean_lead_days": 67.45833333333333,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.1384443647222222,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.4269728868277712,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5043388888888889,
+              "mean_lead_days": 67.45833333333333,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.13317447166666666,
+              "accuracy": 0.7916666666666666,
+              "logloss": 0.4216915968117417,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5170444444444445,
+              "mean_lead_days": 67.45833333333333,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead7": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.099575,
+              "accuracy": 0.8888888888888888,
+              "logloss": 0.34137691063664505,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5325000000000001,
+              "mean_lead_days": 59.5,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.126125,
+              "accuracy": 0.875,
+              "logloss": 0.4085379325598581,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5191666666666667,
+              "mean_lead_days": 59.5,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.11714231374999999,
+              "accuracy": 0.8472222222222222,
+              "logloss": 0.379311341166908,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5049180555555556,
+              "mean_lead_days": 59.5,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.11332290694444445,
+              "accuracy": 0.8611111111111112,
+              "logloss": 0.37840825342403833,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5187777777777778,
+              "mean_lead_days": 59.5,
+              "n_neutral": 0
+            }
+          }
+        },
+        "final": {
+          "n": 72,
+          "scores": {
+            "static": {
+              "n": 72,
+              "brier": 0.2689777777777778,
+              "accuracy": 0.5277777777777778,
+              "logloss": 0.7331848894186372,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.52,
+              "mean_lead_days": 215.83333333333334,
+              "n_neutral": 5
+            },
+            "stateless": {
+              "n": 72,
+              "brier": 0.09964444444444444,
+              "accuracy": 0.8888888888888888,
+              "logloss": 0.34038604752948265,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5338888888888889,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 72,
+              "brier": 0.1258,
+              "accuracy": 0.875,
+              "logloss": 0.40722002678498964,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5202777777777778,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 72,
+              "brier": 0.11657116555555554,
+              "accuracy": 0.8472222222222222,
+              "logloss": 0.3769725771346315,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5067638888888889,
+              "mean_lead_days": 56.875,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 72,
+              "brier": 0.11300514680555557,
+              "accuracy": 0.8611111111111112,
+              "logloss": 0.37703918552110355,
+              "positive_rate": 0.5694444444444444,
+              "mean_prob": 0.5198319444444445,
+              "mean_lead_days": 56.875,
+              "n_neutral": 0
+            }
+          }
+        }
+      },
+      "calibration": {
+        "static": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 1,
+            "mean_prob": 0.18,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 12,
+            "mean_prob": 0.2866666666666667,
+            "observed": 0.3333333333333333
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 38,
+            "mean_prob": 0.5036842105263158,
+            "observed": 0.7105263157894737
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 18,
+            "mean_prob": 0.6588888888888889,
+            "observed": 0.3333333333333333
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 3,
+            "mean_prob": 0.94,
+            "observed": 1.0
+          }
+        ],
+        "stateless": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 19,
+            "mean_prob": 0.08315789473684211,
+            "observed": 0.10526315789473684
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 7,
+            "mean_prob": 0.28285714285714286,
+            "observed": 0.0
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 11,
+            "mean_prob": 0.5027272727272728,
+            "observed": 0.5454545454545454
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 12,
+            "mean_prob": 0.6758333333333333,
+            "observed": 0.8333333333333334
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 23,
+            "mean_prob": 0.9234782608695652,
+            "observed": 1.0
+          }
+        ],
+        "full": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 16,
+            "mean_prob": 0.06,
+            "observed": 0.1875
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 8,
+            "mean_prob": 0.27,
+            "observed": 0.125
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 15,
+            "mean_prob": 0.49133333333333334,
+            "observed": 0.4
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 15,
+            "mean_prob": 0.6713333333333333,
+            "observed": 0.8666666666666667
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 18,
+            "mean_prob": 0.9388888888888888,
+            "observed": 1.0
+          }
+        ],
+        "gated": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 20,
+            "mean_prob": 0.10484,
+            "observed": 0.1
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 9,
+            "mean_prob": 0.2921444444444445,
+            "observed": 0.3333333333333333
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 13,
+            "mean_prob": 0.5164230769230769,
+            "observed": 0.5384615384615384
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 10,
+            "mean_prob": 0.68552,
+            "observed": 0.9
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 20,
+            "mean_prob": 0.90961,
+            "observed": 1.0
+          }
+        ],
+        "adaptive": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 15,
+            "mean_prob": 0.10221999999999999,
+            "observed": 0.13333333333333333
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 11,
+            "mean_prob": 0.2825090909090909,
+            "observed": 0.09090909090909091
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 16,
+            "mean_prob": 0.50680625,
+            "observed": 0.5625
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 12,
+            "mean_prob": 0.72015,
+            "observed": 0.9166666666666666
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 18,
+            "mean_prob": 0.8909055555555556,
+            "observed": 1.0
+          }
+        ]
+      },
+      "updates": {
+        "static": {
+          "n_updates": 0,
+          "n_nonzero": 0,
+          "direction_accuracy": null,
+          "flips": 0,
+          "mean_abs_shift": 0.0,
+          "cost": {
+            "calls": 8.0,
+            "prompt_tokens": 40286.0,
+            "completion_tokens": 67176.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 2131.1,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {},
+            "end_to_end_calls": 8.0,
+            "end_to_end_tokens": 107462.0,
+            "total_tokens": 107462.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 97,
+            "reference_integrity_pass": 97,
+            "checked": 25,
+            "verified": 25,
+            "source_local_pdf": 25,
+            "method_normalized_page_match": 25,
+            "unique_references": 25,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "archived_model"
+        },
+        "stateless": {
+          "n_updates": 259,
+          "n_nonzero": 250,
+          "direction_accuracy": 0.696,
+          "flips": 75,
+          "mean_abs_shift": 0.17942084942084968,
+          "cost": {
+            "calls": 55.0,
+            "prompt_tokens": 212694.0,
+            "completion_tokens": 372762.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 8833.9,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {},
+            "end_to_end_calls": 55.0,
+            "end_to_end_tokens": 585456.0,
+            "total_tokens": 585456.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 470,
+            "reference_integrity_pass": 470,
+            "checked": 115,
+            "verified": 115,
+            "source_local_pdf": 115,
+            "method_normalized_page_match": 115,
+            "unique_references": 115,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "archived_model"
+        },
+        "full": {
+          "n_updates": 259,
+          "n_nonzero": 168,
+          "direction_accuracy": 0.8095238095238095,
+          "flips": 28,
+          "mean_abs_shift": 0.0868725868725868,
+          "cost": {
+            "calls": 54.0,
+            "prompt_tokens": 233371.0,
+            "completion_tokens": 445500.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 12114.800000000001,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {},
+            "end_to_end_calls": 54.0,
+            "end_to_end_tokens": 678871.0,
+            "total_tokens": 678871.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 471,
+            "reference_integrity_pass": 471,
+            "checked": 106,
+            "verified": 106,
+            "source_local_pdf": 106,
+            "method_normalized_page_match": 106,
+            "unique_references": 106,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "archived_model"
+        },
+        "adaptive": {
+          "n_updates": 259,
+          "n_nonzero": 245,
+          "direction_accuracy": 0.7061224489795919,
+          "flips": 67,
+          "mean_abs_shift": 0.12917876447876456,
+          "cost": {
+            "calls": 0.0,
+            "prompt_tokens": 0.0,
+            "completion_tokens": 0.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 0.0,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 55.0,
+              "prompt_tokens": 212694.0,
+              "completion_tokens": 372762.0,
+              "requests": 0.0,
+              "failures": 0.0
+            },
+            "end_to_end_calls": 55.0,
+            "end_to_end_tokens": 585456.0,
+            "total_tokens": 0.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 470,
+            "reference_integrity_pass": 470,
+            "checked": 115,
+            "verified": 115,
+            "source_local_pdf": 115,
+            "method_normalized_page_match": 115,
+            "unique_references": 115,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "legacy_v1_shadow_no_new_model"
+        },
+        "gated": {
+          "n_updates": 259,
+          "n_nonzero": 245,
+          "direction_accuracy": 0.6938775510204082,
+          "flips": 66,
+          "mean_abs_shift": 0.13563243243243253,
+          "cost": {
+            "calls": 0.0,
+            "prompt_tokens": 0.0,
+            "completion_tokens": 0.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 8833.9,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 55.0,
+              "prompt_tokens": 212694.0,
+              "completion_tokens": 372762.0,
+              "requests": 0.0,
+              "failures": 0.0
+            },
+            "end_to_end_calls": 55.0,
+            "end_to_end_tokens": 585456.0,
+            "total_tokens": 0.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 470,
+            "reference_integrity_pass": 470,
+            "checked": 115,
+            "verified": 115,
+            "source_local_pdf": 115,
+            "method_normalized_page_match": 115,
+            "unique_references": 115,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "legacy_v1_shadow_no_new_model"
+        }
+      },
+      "cases": [
+        {
+          "task_id": "688981-F-20260930-NP",
+          "code": "688981",
+          "outcome": 1,
+          "first": 0.2,
+          "final": 0.8,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-28",
+          "resolve": "2026-11-13",
+          "gain": 0.6000000000000001,
+          "probabilities": {
+            "static": 0.18,
+            "stateless": 0.8,
+            "full": 0.55,
+            "gated": 0.5299,
+            "adaptive": 0.6685
+          }
+        },
+        {
+          "task_id": "300308-F-20260930-NP",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.25,
+          "final": 0.96,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-22",
+          "resolve": "2026-10-30",
+          "gain": 0.5609,
+          "probabilities": {
+            "static": 0.45,
+            "stateless": 0.96,
+            "full": 0.92,
+            "gated": 0.96,
+            "adaptive": 0.9304
+          }
+        },
+        {
+          "task_id": "688256-F-20260930-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.22,
+          "final": 0.72,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": 0.53,
+          "probabilities": {
+            "static": 0.4,
+            "stateless": 0.72,
+            "full": 0.58,
+            "gated": 0.7005,
+            "adaptive": 0.7159
+          }
+        },
+        {
+          "task_id": "688041-F-20260930-NP",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.3,
+          "final": 0.96,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-16",
+          "resolve": "2026-10-20",
+          "gain": 0.48839999999999995,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.96,
+            "full": 0.95,
+            "gated": 0.9116,
+            "adaptive": 0.8749
+          }
+        },
+        {
+          "task_id": "002371-F-20260630-NP",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.72,
+          "final": 0.22,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-26",
+          "gain": 0.47,
+          "probabilities": {
+            "static": 0.66,
+            "stateless": 0.22,
+            "full": 0.4,
+            "gated": 0.22,
+            "adaptive": 0.2608
+          }
+        },
+        {
+          "task_id": "002371-F-20260930-NP",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.7,
+          "final": 0.18,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-26",
+          "resolve": "2026-10-30",
+          "gain": 0.45759999999999995,
+          "probabilities": {
+            "static": 0.65,
+            "stateless": 0.18,
+            "full": 0.3,
+            "gated": 0.18,
+            "adaptive": 0.1851
+          }
+        },
+        {
+          "task_id": "002371-F-20260331-NP",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.75,
+          "final": 0.33,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-18",
+          "resolve": "2026-04-30",
+          "gain": 0.4536,
+          "probabilities": {
+            "static": 0.67,
+            "stateless": 0.33,
+            "full": 0.4,
+            "gated": 0.33,
+            "adaptive": 0.414
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.3,
+          "final": 0.8,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.44999999999999996,
+          "probabilities": {
+            "static": 0.45,
+            "stateless": 0.8,
+            "full": 0.6,
+            "gated": 0.7233,
+            "adaptive": 0.7522
+          }
+        },
+        {
+          "task_id": "300308-F-20260630-NP",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.33,
+          "final": 0.96,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-17",
+          "resolve": "2026-08-22",
+          "gain": 0.4472999999999999,
+          "probabilities": {
+            "static": 0.47,
+            "stateless": 0.96,
+            "full": 0.78,
+            "gated": 0.96,
+            "adaptive": 0.8716
+          }
+        },
+        {
+          "task_id": "688041-F-20260630-NP",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.35,
+          "final": 0.96,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-14",
+          "gain": 0.42090000000000005,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.96,
+            "full": 0.98,
+            "gated": 0.8822,
+            "adaptive": 0.817
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-GM",
+          "code": "688256",
+          "outcome": 0,
+          "first": 0.7,
+          "final": 0.28,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.4115999999999999,
+          "probabilities": {
+            "static": 0.74,
+            "stateless": 0.28,
+            "full": 0.38,
+            "gated": 0.3404,
+            "adaptive": 0.3081
+          }
+        },
+        {
+          "task_id": "688041-F-20260630-GM",
+          "code": "688041",
+          "outcome": 0,
+          "first": 0.63,
+          "final": 0.1,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-14",
+          "gain": 0.3869,
+          "probabilities": {
+            "static": 0.71,
+            "stateless": 0.1,
+            "full": 0.05,
+            "gated": 0.1421,
+            "adaptive": 0.1384
+          }
+        },
+        {
+          "task_id": "688256-F-20260930-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.35,
+          "final": 0.78,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": 0.37410000000000004,
+          "probabilities": {
+            "static": 0.42,
+            "stateless": 0.78,
+            "full": 0.63,
+            "gated": 0.7504,
+            "adaptive": 0.7691
+          }
+        },
+        {
+          "task_id": "688041-F-20260930-GM",
+          "code": "688041",
+          "outcome": 0,
+          "first": 0.61,
+          "final": 0.03,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-16",
+          "resolve": "2026-10-20",
+          "gain": 0.3712,
+          "probabilities": {
+            "static": 0.72,
+            "stateless": 0.03,
+            "full": 0.03,
+            "gated": 0.0335,
+            "adaptive": 0.0334
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-GM",
+          "code": "688256",
+          "outcome": 0,
+          "first": 0.72,
+          "final": 0.4,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": 0.35839999999999994,
+          "probabilities": {
+            "static": 0.74,
+            "stateless": 0.4,
+            "full": 0.55,
+            "gated": 0.4334,
+            "adaptive": 0.4165
+          }
+        },
+        {
+          "task_id": "002230-F-20260630-NP",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.55,
+          "final": 0.01,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-15",
+          "resolve": "2026-08-21",
+          "gain": 0.30240000000000006,
+          "probabilities": {
+            "static": 0.62,
+            "stateless": 0.01,
+            "full": 0.01,
+            "gated": 0.0278,
+            "adaptive": 0.0692
+          }
+        },
+        {
+          "task_id": "688008-F-20260331-NP",
+          "code": "688008",
+          "outcome": 0,
+          "first": 0.55,
+          "final": 0.06,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-28",
+          "gain": 0.29890000000000005,
+          "probabilities": {
+            "static": 0.4,
+            "stateless": 0.06,
+            "full": 0.09,
+            "gated": 0.1129,
+            "adaptive": 0.103
+          }
+        },
+        {
+          "task_id": "688981-F-20260930-REV",
+          "code": "688981",
+          "outcome": 1,
+          "first": 0.36,
+          "final": 0.66,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-28",
+          "resolve": "2026-11-13",
+          "gain": 0.29400000000000004,
+          "probabilities": {
+            "static": 0.22,
+            "stateless": 0.66,
+            "full": 0.55,
+            "gated": 0.3915,
+            "adaptive": 0.5508
+          }
+        },
+        {
+          "task_id": "688041-F-20260630-REV",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.47,
+          "final": 0.94,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-14",
+          "gain": 0.27730000000000005,
+          "probabilities": {
+            "static": 0.55,
+            "stateless": 0.94,
+            "full": 0.96,
+            "gated": 0.8621,
+            "adaptive": 0.8198
+          }
+        },
+        {
+          "task_id": "300308-F-20260930-GM",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.48,
+          "final": 0.95,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-22",
+          "resolve": "2026-10-30",
+          "gain": 0.2679,
+          "probabilities": {
+            "static": 0.61,
+            "stateless": 0.95,
+            "full": 0.96,
+            "gated": 0.9102,
+            "adaptive": 0.9284
+          }
+        },
+        {
+          "task_id": "002371-F-20260630-REV",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.54,
+          "final": 0.18,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-26",
+          "gain": 0.25920000000000004,
+          "probabilities": {
+            "static": 0.55,
+            "stateless": 0.18,
+            "full": 0.4,
+            "gated": 0.18,
+            "adaptive": 0.2424
+          }
+        },
+        {
+          "task_id": "002371-F-20260331-GM",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.55,
+          "final": 0.22,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-18",
+          "resolve": "2026-04-30",
+          "gain": 0.25410000000000005,
+          "probabilities": {
+            "static": 0.63,
+            "stateless": 0.22,
+            "full": 0.28,
+            "gated": 0.22,
+            "adaptive": 0.286
+          }
+        },
+        {
+          "task_id": "300308-F-20260930-REV",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.5,
+          "final": 0.99,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-22",
+          "resolve": "2026-10-30",
+          "gain": 0.2499,
+          "probabilities": {
+            "static": 0.55,
+            "stateless": 0.99,
+            "full": 0.97,
+            "gated": 0.99,
+            "adaptive": 0.9702
+          }
+        },
+        {
+          "task_id": "688008-F-20260930-NP",
+          "code": "688008",
+          "outcome": 1,
+          "first": 0.5,
+          "final": 0.98,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-21",
+          "resolve": "2026-10-30",
+          "gain": 0.2496,
+          "probabilities": {
+            "static": 0.45,
+            "stateless": 0.98,
+            "full": 0.98,
+            "gated": 0.9091,
+            "adaptive": 0.7663
+          }
+        },
+        {
+          "task_id": "002371-F-20260630-GM",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.52,
+          "final": 0.15,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-26",
+          "gain": 0.24790000000000004,
+          "probabilities": {
+            "static": 0.62,
+            "stateless": 0.15,
+            "full": 0.22,
+            "gated": 0.1822,
+            "adaptive": 0.1792
+          }
+        },
+        {
+          "task_id": "300308-F-20260630-GM",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.5,
+          "final": 0.95,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-17",
+          "resolve": "2026-08-22",
+          "gain": 0.2475,
+          "probabilities": {
+            "static": 0.62,
+            "stateless": 0.95,
+            "full": 0.9,
+            "gated": 0.8772,
+            "adaptive": 0.9008
+          }
+        },
+        {
+          "task_id": "002230-F-20260930-GM",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.65,
+          "final": 0.42,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-21",
+          "resolve": "2026-10-20",
+          "gain": 0.24610000000000007,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.42,
+            "full": 0.44,
+            "gated": 0.471,
+            "adaptive": 0.4428
+          }
+        },
+        {
+          "task_id": "002230-F-20260331-NP",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.52,
+          "final": 0.18,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-01-29",
+          "resolve": "2026-04-29",
+          "gain": 0.23800000000000004,
+          "probabilities": {
+            "static": 0.56,
+            "stateless": 0.18,
+            "full": 0.6,
+            "gated": 0.2936,
+            "adaptive": 0.316
+          }
+        },
+        {
+          "task_id": "002371-F-20260930-REV",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.5,
+          "final": 0.12,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-26",
+          "resolve": "2026-10-30",
+          "gain": 0.2356,
+          "probabilities": {
+            "static": 0.55,
+            "stateless": 0.12,
+            "full": 0.22,
+            "gated": 0.12,
+            "adaptive": 0.1352
+          }
+        },
+        {
+          "task_id": "601138-F-20260930-NP",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.5,
+          "final": 0.88,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-12",
+          "resolve": "2026-10-30",
+          "gain": 0.2356,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.88,
+            "full": 0.85,
+            "gated": 0.8174,
+            "adaptive": 0.8438
+          }
+        },
+        {
+          "task_id": "300308-F-20260331-GM",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.48,
+          "final": 0.8,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-17",
+          "gain": 0.23040000000000005,
+          "probabilities": {
+            "static": 0.63,
+            "stateless": 0.8,
+            "full": 0.62,
+            "gated": 0.6155,
+            "adaptive": 0.7019
+          }
+        },
+        {
+          "task_id": "002371-F-20260930-GM",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.48,
+          "final": 0.06,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-26",
+          "resolve": "2026-10-30",
+          "gain": 0.2268,
+          "probabilities": {
+            "static": 0.61,
+            "stateless": 0.06,
+            "full": 0.1,
+            "gated": 0.06,
+            "adaptive": 0.0774
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.48,
+          "final": 0.78,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.22200000000000003,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.78,
+            "full": 0.68,
+            "gated": 0.7222,
+            "adaptive": 0.7467
+          }
+        },
+        {
+          "task_id": "688041-F-20260331-REV",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.53,
+          "final": 0.97,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-02-26",
+          "resolve": "2026-04-08",
+          "gain": 0.21999999999999997,
+          "probabilities": {
+            "static": 0.57,
+            "stateless": 0.97,
+            "full": 0.95,
+            "gated": 0.8941,
+            "adaptive": 0.794
+          }
+        },
+        {
+          "task_id": "688041-F-20260930-REV",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.43,
+          "final": 0.67,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-16",
+          "resolve": "2026-10-20",
+          "gain": 0.2160000000000001,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.67,
+            "full": 0.75,
+            "gated": 0.6903,
+            "adaptive": 0.701
+          }
+        },
+        {
+          "task_id": "601138-F-20260630-NP",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.54,
+          "final": 0.99,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-10",
+          "resolve": "2026-08-12",
+          "gain": 0.21149999999999997,
+          "probabilities": {
+            "static": 0.48,
+            "stateless": 0.99,
+            "full": 0.98,
+            "gated": 0.9587,
+            "adaptive": 0.9023
+          }
+        },
+        {
+          "task_id": "300308-F-20260630-REV",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.55,
+          "final": 0.98,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-17",
+          "resolve": "2026-08-22",
+          "gain": 0.20209999999999995,
+          "probabilities": {
+            "static": 0.56,
+            "stateless": 0.98,
+            "full": 0.88,
+            "gated": 0.98,
+            "adaptive": 0.9164
+          }
+        },
+        {
+          "task_id": "688008-F-20260331-REV",
+          "code": "688008",
+          "outcome": 0,
+          "first": 0.45,
+          "final": 0.07,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-28",
+          "gain": 0.19760000000000003,
+          "probabilities": {
+            "static": 0.35,
+            "stateless": 0.07,
+            "full": 0.2,
+            "gated": 0.07,
+            "adaptive": 0.1222
+          }
+        },
+        {
+          "task_id": "688981-F-20260930-GM",
+          "code": "688981",
+          "outcome": 1,
+          "first": 0.3,
+          "final": 0.45,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-28",
+          "resolve": "2026-11-13",
+          "gain": 0.1874999999999999,
+          "probabilities": {
+            "static": 0.28,
+            "stateless": 0.45,
+            "full": 0.12,
+            "gated": 0.2396,
+            "adaptive": 0.3843
+          }
+        },
+        {
+          "task_id": "688008-F-20260630-REV",
+          "code": "688008",
+          "outcome": 0,
+          "first": 0.42,
+          "final": 0.01,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-29",
+          "gain": 0.17629999999999998,
+          "probabilities": {
+            "static": 0.34,
+            "stateless": 0.01,
+            "full": 0.01,
+            "gated": 0.0132,
+            "adaptive": 0.02
+          }
+        },
+        {
+          "task_id": "688981-F-20260630-REV",
+          "code": "688981",
+          "outcome": 0,
+          "first": 0.42,
+          "final": 0.02,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-05-15",
+          "resolve": "2026-08-28",
+          "gain": 0.17599999999999996,
+          "probabilities": {
+            "static": 0.28,
+            "stateless": 0.02,
+            "full": 0.04,
+            "gated": 0.0627,
+            "adaptive": 0.0827
+          }
+        },
+        {
+          "task_id": "002230-F-20260331-GM",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.66,
+          "final": 0.52,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-01-29",
+          "resolve": "2026-04-29",
+          "gain": 0.1652,
+          "probabilities": {
+            "static": 0.53,
+            "stateless": 0.52,
+            "full": 0.55,
+            "gated": 0.5777,
+            "adaptive": 0.576
+          }
+        },
+        {
+          "task_id": "688041-F-20260331-NP",
+          "code": "688041",
+          "outcome": 1,
+          "first": 0.43,
+          "final": 0.6,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-02-26",
+          "resolve": "2026-04-08",
+          "gain": 0.16490000000000005,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.6,
+            "full": 0.63,
+            "gated": 0.5326,
+            "adaptive": 0.532
+          }
+        },
+        {
+          "task_id": "688008-F-20260930-REV",
+          "code": "688008",
+          "outcome": 0,
+          "first": 0.4,
+          "final": 0.01,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-21",
+          "resolve": "2026-10-30",
+          "gain": 0.15990000000000004,
+          "probabilities": {
+            "static": 0.32,
+            "stateless": 0.01,
+            "full": 0.01,
+            "gated": 0.0224,
+            "adaptive": 0.0533
+          }
+        },
+        {
+          "task_id": "601138-F-20260930-REV",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.6,
+          "final": 0.93,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-12",
+          "resolve": "2026-10-30",
+          "gain": 0.15510000000000004,
+          "probabilities": {
+            "static": 0.54,
+            "stateless": 0.93,
+            "full": 0.75,
+            "gated": 0.8672,
+            "adaptive": 0.8866
+          }
+        },
+        {
+          "task_id": "688008-F-20260630-NP",
+          "code": "688008",
+          "outcome": 1,
+          "first": 0.45,
+          "final": 0.6,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-29",
+          "gain": 0.14250000000000002,
+          "probabilities": {
+            "static": 0.38,
+            "stateless": 0.6,
+            "full": 0.63,
+            "gated": 0.365,
+            "adaptive": 0.405
+          }
+        },
+        {
+          "task_id": "688008-F-20260930-GM",
+          "code": "688008",
+          "outcome": 1,
+          "first": 0.62,
+          "final": 0.92,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-10-21",
+          "resolve": "2026-10-30",
+          "gain": 0.138,
+          "probabilities": {
+            "static": 0.47,
+            "stateless": 0.92,
+            "full": 0.97,
+            "gated": 0.8881,
+            "adaptive": 0.8794
+          }
+        },
+        {
+          "task_id": "688008-F-20260630-GM",
+          "code": "688008",
+          "outcome": 1,
+          "first": 0.6,
+          "final": 0.85,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-17",
+          "resolve": "2026-08-29",
+          "gain": 0.1375,
+          "probabilities": {
+            "static": 0.48,
+            "stateless": 0.85,
+            "full": 0.94,
+            "gated": 0.9019,
+            "adaptive": 0.8612
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.46,
+          "final": 0.6,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": 0.1316,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.6,
+            "full": 0.48,
+            "gated": 0.6,
+            "adaptive": 0.5773
+          }
+        },
+        {
+          "task_id": "002230-F-20260930-REV",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.4,
+          "final": 0.18,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-21",
+          "resolve": "2026-10-20",
+          "gain": 0.12760000000000005,
+          "probabilities": {
+            "static": 0.45,
+            "stateless": 0.18,
+            "full": 0.16,
+            "gated": 0.18,
+            "adaptive": 0.2382
+          }
+        },
+        {
+          "task_id": "002230-F-20260630-REV",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.35,
+          "final": 0.02,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-15",
+          "resolve": "2026-08-21",
+          "gain": 0.12209999999999999,
+          "probabilities": {
+            "static": 0.48,
+            "stateless": 0.02,
+            "full": 0.01,
+            "gated": 0.1022,
+            "adaptive": 0.2454
+          }
+        },
+        {
+          "task_id": "002230-F-20260630-GM",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.65,
+          "final": 0.55,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-15",
+          "resolve": "2026-08-21",
+          "gain": 0.12,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.55,
+            "full": 0.45,
+            "gated": 0.5176,
+            "adaptive": 0.5038
+          }
+        },
+        {
+          "task_id": "601138-F-20260630-REV",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.66,
+          "final": 0.84,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-10",
+          "resolve": "2026-08-12",
+          "gain": 0.08999999999999997,
+          "probabilities": {
+            "static": 0.52,
+            "stateless": 0.84,
+            "full": 0.85,
+            "gated": 0.8182,
+            "adaptive": 0.8289
+          }
+        },
+        {
+          "task_id": "688981-F-20260630-GM",
+          "code": "688981",
+          "outcome": 0,
+          "first": 0.3,
+          "final": 0.02,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-05-15",
+          "resolve": "2026-08-28",
+          "gain": 0.0896,
+          "probabilities": {
+            "static": 0.3,
+            "stateless": 0.02,
+            "full": 0.01,
+            "gated": 0.02,
+            "adaptive": 0.0746
+          }
+        },
+        {
+          "task_id": "002371-F-20260331-REV",
+          "code": "002371",
+          "outcome": 0,
+          "first": 0.58,
+          "final": 0.5,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-18",
+          "resolve": "2026-04-30",
+          "gain": 0.08639999999999998,
+          "probabilities": {
+            "static": 0.54,
+            "stateless": 0.5,
+            "full": 0.48,
+            "gated": 0.5,
+            "adaptive": 0.516
+          }
+        },
+        {
+          "task_id": "300308-F-20260331-NP",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.45,
+          "final": 0.52,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-17",
+          "gain": 0.07210000000000005,
+          "probabilities": {
+            "static": 0.48,
+            "stateless": 0.52,
+            "full": 0.57,
+            "gated": 0.52,
+            "adaptive": 0.5048
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.6,
+          "final": 0.7,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": 0.07,
+          "probabilities": {
+            "static": 0.58,
+            "stateless": 0.7,
+            "full": 0.55,
+            "gated": 0.7,
+            "adaptive": 0.679
+          }
+        },
+        {
+          "task_id": "300308-F-20260331-REV",
+          "code": "300308",
+          "outcome": 1,
+          "first": 0.6,
+          "final": 0.66,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-17",
+          "gain": 0.04440000000000005,
+          "probabilities": {
+            "static": 0.6,
+            "stateless": 0.66,
+            "full": 0.62,
+            "gated": 0.66,
+            "adaptive": 0.6552
+          }
+        },
+        {
+          "task_id": "601138-F-20260930-GM",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.85,
+          "final": 0.99,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-12",
+          "resolve": "2026-10-30",
+          "gain": 0.022400000000000007,
+          "probabilities": {
+            "static": 0.94,
+            "stateless": 0.99,
+            "full": 0.96,
+            "gated": 0.9763,
+            "adaptive": 0.9759
+          }
+        },
+        {
+          "task_id": "688981-F-20260331-REV",
+          "code": "688981",
+          "outcome": 0,
+          "first": 0.38,
+          "final": 0.35,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-27",
+          "resolve": "2026-05-15",
+          "gain": 0.021900000000000017,
+          "probabilities": {
+            "static": 0.3,
+            "stateless": 0.35,
+            "full": 0.22,
+            "gated": 0.2292,
+            "adaptive": 0.3152
+          }
+        },
+        {
+          "task_id": "601138-F-20260630-GM",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.86,
+          "final": 0.96,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-07-10",
+          "resolve": "2026-08-12",
+          "gain": 0.018,
+          "probabilities": {
+            "static": 0.94,
+            "stateless": 0.96,
+            "full": 0.95,
+            "gated": 0.9479,
+            "adaptive": 0.9487
+          }
+        },
+        {
+          "task_id": "601138-F-20260331-GM",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.88,
+          "final": 0.88,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-11",
+          "resolve": "2026-04-29",
+          "gain": 0.0,
+          "probabilities": {
+            "static": 0.94,
+            "stateless": 0.88,
+            "full": 0.95,
+            "gated": 0.88,
+            "adaptive": 0.88
+          }
+        },
+        {
+          "task_id": "688981-F-20260331-GM",
+          "code": "688981",
+          "outcome": 0,
+          "first": 0.25,
+          "final": 0.28,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-27",
+          "resolve": "2026-05-15",
+          "gain": -0.01590000000000001,
+          "probabilities": {
+            "static": 0.22,
+            "stateless": 0.28,
+            "full": 0.02,
+            "gated": 0.1712,
+            "adaptive": 0.2476
+          }
+        },
+        {
+          "task_id": "688008-F-20260331-GM",
+          "code": "688008",
+          "outcome": 1,
+          "first": 0.58,
+          "final": 0.55,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-31",
+          "resolve": "2026-04-28",
+          "gain": -0.02609999999999993,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.55,
+            "full": 0.73,
+            "gated": 0.55,
+            "adaptive": 0.5642
+          }
+        },
+        {
+          "task_id": "688981-F-20260331-NP",
+          "code": "688981",
+          "outcome": 0,
+          "first": 0.22,
+          "final": 0.3,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-27",
+          "resolve": "2026-05-15",
+          "gain": -0.0416,
+          "probabilities": {
+            "static": 0.25,
+            "stateless": 0.3,
+            "full": 0.12,
+            "gated": 0.1951,
+            "adaptive": 0.2636
+          }
+        },
+        {
+          "task_id": "601138-F-20260331-NP",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.62,
+          "final": 0.55,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-11",
+          "resolve": "2026-04-29",
+          "gain": -0.05809999999999996,
+          "probabilities": {
+            "static": 0.55,
+            "stateless": 0.55,
+            "full": 0.64,
+            "gated": 0.5735,
+            "adaptive": 0.5616
+          }
+        },
+        {
+          "task_id": "688041-F-20260331-GM",
+          "code": "688041",
+          "outcome": 0,
+          "first": 0.65,
+          "final": 0.72,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-02-26",
+          "resolve": "2026-04-08",
+          "gain": -0.09589999999999993,
+          "probabilities": {
+            "static": 0.7,
+            "stateless": 0.72,
+            "full": 0.76,
+            "gated": 0.693,
+            "adaptive": 0.692
+          }
+        },
+        {
+          "task_id": "601138-F-20260331-REV",
+          "code": "601138",
+          "outcome": 1,
+          "first": 0.72,
+          "final": 0.55,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-11",
+          "resolve": "2026-04-29",
+          "gain": -0.12409999999999995,
+          "probabilities": {
+            "static": 0.56,
+            "stateless": 0.55,
+            "full": 0.65,
+            "gated": 0.5627,
+            "adaptive": 0.5552
+          }
+        },
+        {
+          "task_id": "688256-F-20260930-GM",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.68,
+          "final": 0.52,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": -0.12800000000000003,
+          "probabilities": {
+            "static": 0.73,
+            "stateless": 0.52,
+            "full": 0.34,
+            "gated": 0.4206,
+            "adaptive": 0.4649
+          }
+        },
+        {
+          "task_id": "002230-F-20260331-REV",
+          "code": "002230",
+          "outcome": 0,
+          "first": 0.38,
+          "final": 0.62,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-01-29",
+          "resolve": "2026-04-29",
+          "gain": -0.24000000000000002,
+          "probabilities": {
+            "static": 0.45,
+            "stateless": 0.62,
+            "full": 0.42,
+            "gated": 0.5245,
+            "adaptive": 0.524
+          }
+        },
+        {
+          "task_id": "688981-F-20260630-NP",
+          "code": "688981",
+          "outcome": 1,
+          "first": 0.25,
+          "final": 0.03,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-05-15",
+          "resolve": "2026-08-28",
+          "gain": -0.37839999999999996,
+          "probabilities": {
+            "static": 0.2,
+            "stateless": 0.03,
+            "full": 0.03,
+            "gated": 0.0715,
+            "adaptive": 0.0841
+          }
+        },
+        {
+          "task_id": "002230-F-20260930-NP",
+          "code": "002230",
+          "outcome": 1,
+          "first": 0.56,
+          "final": 0.15,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-21",
+          "resolve": "2026-10-20",
+          "gain": -0.5288999999999999,
+          "probabilities": {
+            "static": 0.6,
+            "stateless": 0.15,
+            "full": 0.15,
+            "gated": 0.15,
+            "adaptive": 0.1755
+          }
+        }
+      ]
+    },
+    "V4受控试跑": {
+      "source": "evaluation/v4-bailian-pilot01-r01",
+      "scores_sha256": "eaccbdb4ecfa83a724b16862ca3d893ac6fc543b3c1fa032e7bc6a933276e7e3",
+      "n_declared": 16,
+      "n_settled": 16,
+      "groups": {
+        "共同任务": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.25402,
+              "accuracy": 0.6,
+              "logloss": 0.70475251968499,
+              "positive_rate": 0.7,
+              "mean_prob": 0.45199999999999996,
+              "mean_lead_days": 193.4,
+              "n_neutral": 2
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.19063999999999998,
+              "accuracy": 0.7,
+              "logloss": 0.5653815645885307,
+              "positive_rate": 0.7,
+              "mean_prob": 0.532,
+              "mean_lead_days": 70.7,
+              "n_neutral": 2
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.19058999999999998,
+              "accuracy": 0.7,
+              "logloss": 0.57195636452187,
+              "positive_rate": 0.7,
+              "mean_prob": 0.517,
+              "mean_lead_days": 70.7,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.194008253,
+              "accuracy": 0.7,
+              "logloss": 0.5801341368326892,
+              "positive_rate": 0.7,
+              "mean_prob": 0.5378499999999999,
+              "mean_lead_days": 70.7,
+              "n_neutral": 2
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.20565365400000002,
+              "accuracy": 0.7,
+              "logloss": 0.6128435350085286,
+              "positive_rate": 0.7,
+              "mean_prob": 0.50828,
+              "mean_lead_days": 70.7,
+              "n_neutral": 1
+            }
+          }
+        },
+        "动态全量": {
+          "n": 16,
+          "scores": {
+            "stateless": {
+              "n": 16,
+              "brier": 0.20604999999999998,
+              "accuracy": 0.75,
+              "logloss": 0.5994472787061089,
+              "positive_rate": 0.6875,
+              "mean_prob": 0.525,
+              "mean_lead_days": 56.3125,
+              "n_neutral": 6
+            },
+            "full": {
+              "n": 16,
+              "brier": 0.20729375,
+              "accuracy": 0.6875,
+              "logloss": 0.606107903321962,
+              "positive_rate": 0.6875,
+              "mean_prob": 0.519375,
+              "mean_lead_days": 56.3125,
+              "n_neutral": 4
+            },
+            "gated": {
+              "n": 16,
+              "brier": 0.208155158125,
+              "accuracy": 0.75,
+              "logloss": 0.608667636358708,
+              "positive_rate": 0.6875,
+              "mean_prob": 0.52865625,
+              "mean_lead_days": 56.3125,
+              "n_neutral": 6
+            },
+            "adaptive": {
+              "n": 16,
+              "brier": 0.21543353375000002,
+              "accuracy": 0.75,
+              "logloss": 0.6291110102186076,
+              "positive_rate": 0.6875,
+              "mean_prob": 0.510175,
+              "mean_lead_days": 56.3125,
+              "n_neutral": 5
+            }
+          }
+        },
+        "财务任务": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.18404444444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5511853850361512,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5355555555555556,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.18398888888888887,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5584907182954173,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18778694777777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5675771319741052,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5420555555555555,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.20072628222222225,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6039209077250379,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5092,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "市场发行时": {
+          "n": 7,
+          "scores": {
+            "stateless": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            },
+            "full": {
+              "n": 7,
+              "brier": 0.23725714285714286,
+              "accuracy": 0.5714285714285714,
+              "logloss": 0.6673299983560909,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.52,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 4
+            },
+            "gated": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            },
+            "adaptive": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            }
+          }
+        },
+        "市场共同发行时": {
+          "n": 1,
+          "scores": {
+            "static": {
+              "n": 1,
+              "brier": 0.25,
+              "accuracy": 0.0,
+              "logloss": 0.6931471805599453,
+              "positive_rate": 0.0,
+              "mean_prob": 0.5,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 1,
+              "brier": 0.25,
+              "accuracy": 0.0,
+              "logloss": 0.6931471805599453,
+              "positive_rate": 0.0,
+              "mean_prob": 0.5,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 1,
+              "brier": 0.25,
+              "accuracy": 0.0,
+              "logloss": 0.6931471805599453,
+              "positive_rate": 0.0,
+              "mean_prob": 0.5,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 1,
+              "brier": 0.25,
+              "accuracy": 0.0,
+              "logloss": 0.6931471805599453,
+              "positive_rate": 0.0,
+              "mean_prob": 0.5,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 1,
+              "brier": 0.25,
+              "accuracy": 0.0,
+              "logloss": 0.6931471805599453,
+              "positive_rate": 0.0,
+              "mean_prob": 0.5,
+              "mean_lead_days": 32.0,
+              "n_neutral": 1
+            }
+          }
+        },
+        "动态市场最终（历史仅描述）": {
+          "n": 7,
+          "scores": {
+            "stateless": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            },
+            "full": {
+              "n": 7,
+              "brier": 0.23725714285714286,
+              "accuracy": 0.5714285714285714,
+              "logloss": 0.6673299983560909,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.52,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 4
+            },
+            "gated": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            },
+            "adaptive": {
+              "n": 7,
+              "brier": 0.23434285714285716,
+              "accuracy": 0.7142857142857143,
+              "logloss": 0.6614982848531973,
+              "positive_rate": 0.5714285714285714,
+              "mean_prob": 0.5114285714285715,
+              "mean_lead_days": 32.285714285714285,
+              "n_neutral": 5
+            }
+          }
+        }
+      },
+      "companies": {
+        "688256": {
+          "n": 10,
+          "scores": {
+            "static": {
+              "n": 10,
+              "brier": 0.25402,
+              "accuracy": 0.6,
+              "logloss": 0.70475251968499,
+              "positive_rate": 0.7,
+              "mean_prob": 0.45199999999999996,
+              "mean_lead_days": 193.4,
+              "n_neutral": 2
+            },
+            "stateless": {
+              "n": 10,
+              "brier": 0.19063999999999998,
+              "accuracy": 0.7,
+              "logloss": 0.5653815645885307,
+              "positive_rate": 0.7,
+              "mean_prob": 0.532,
+              "mean_lead_days": 70.7,
+              "n_neutral": 2
+            },
+            "full": {
+              "n": 10,
+              "brier": 0.19058999999999998,
+              "accuracy": 0.7,
+              "logloss": 0.57195636452187,
+              "positive_rate": 0.7,
+              "mean_prob": 0.517,
+              "mean_lead_days": 70.7,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 10,
+              "brier": 0.194008253,
+              "accuracy": 0.7,
+              "logloss": 0.5801341368326892,
+              "positive_rate": 0.7,
+              "mean_prob": 0.5378499999999999,
+              "mean_lead_days": 70.7,
+              "n_neutral": 2
+            },
+            "adaptive": {
+              "n": 10,
+              "brier": 0.20565365400000002,
+              "accuracy": 0.7,
+              "logloss": 0.6128435350085286,
+              "positive_rate": 0.7,
+              "mean_prob": 0.50828,
+              "mean_lead_days": 70.7,
+              "n_neutral": 1
+            }
+          }
+        }
+      },
+      "financial_metrics": {
+        "REV": {
+          "n": 3,
+          "scores": {
+            "static": {
+              "n": 3,
+              "brier": 0.17746666666666666,
+              "accuracy": 1.0,
+              "logloss": 0.5463163719361629,
+              "positive_rate": 1.0,
+              "mean_prob": 0.58,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 3,
+              "brier": 0.09416666666666666,
+              "accuracy": 1.0,
+              "logloss": 0.32034220857184886,
+              "positive_rate": 1.0,
+              "mean_prob": 0.75,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 3,
+              "brier": 0.08163333333333332,
+              "accuracy": 1.0,
+              "logloss": 0.3005494850457617,
+              "positive_rate": 1.0,
+              "mean_prob": 0.7566666666666667,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 3,
+              "brier": 0.09416666666666666,
+              "accuracy": 1.0,
+              "logloss": 0.32034220857184886,
+              "positive_rate": 1.0,
+              "mean_prob": 0.75,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 3,
+              "brier": 0.1054508,
+              "accuracy": 1.0,
+              "logloss": 0.37073907080284574,
+              "positive_rate": 1.0,
+              "mean_prob": 0.7045333333333333,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "GM": {
+          "n": 3,
+          "scores": {
+            "static": {
+              "n": 3,
+              "brier": 0.2572333333333333,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.7171596811176708,
+              "positive_rate": 0.3333333333333333,
+              "mean_prob": 0.33,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 0
+            },
+            "stateless": {
+              "n": 3,
+              "brier": 0.30296666666666666,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.8490692253284599,
+              "positive_rate": 0.3333333333333333,
+              "mean_prob": 0.2233333333333333,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 3,
+              "brier": 0.28629999999999994,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.8303458015061084,
+              "positive_rate": 0.3333333333333333,
+              "mean_prob": 0.19666666666666668,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 3,
+              "brier": 0.31419417666666666,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.8982444661423217,
+              "positive_rate": 0.3333333333333333,
+              "mean_prob": 0.24283333333333332,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 3,
+              "brier": 0.31126525666666666,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.8859128770858474,
+              "positive_rate": 0.3333333333333333,
+              "mean_prob": 0.23656666666666668,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "NP": {
+          "n": 3,
+          "scores": {
+            "static": {
+              "n": 3,
+              "brier": 0.32870000000000005,
+              "accuracy": 0.3333333333333333,
+              "logloss": 0.8546499523761512,
+              "positive_rate": 1.0,
+              "mean_prob": 0.43,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 3,
+              "brier": 0.155,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.48414472120814517,
+              "positive_rate": 1.0,
+              "mean_prob": 0.6333333333333334,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 3,
+              "brier": 0.18403333333333335,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.5445768683343816,
+              "positive_rate": 1.0,
+              "mean_prob": 0.6033333333333334,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 3,
+              "brier": 0.155,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.48414472120814517,
+              "positive_rate": 1.0,
+              "mean_prob": 0.6333333333333334,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 3,
+              "brier": 0.18546279000000002,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.5551107752864205,
+              "positive_rate": 1.0,
+              "mean_prob": 0.5865,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        }
+      },
+      "lead": {
+        "first": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            }
+          }
+        },
+        "lead90": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.20124444444444445,
+              "accuracy": 0.8888888888888888,
+              "logloss": 0.6483890933326923,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5022222222222222,
+              "mean_lead_days": 132.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.2408888888888889,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.7125493054546614,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4511111111111111,
+              "mean_lead_days": 132.0,
+              "n_neutral": 1
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.19231928888888888,
+              "accuracy": 0.8888888888888888,
+              "logloss": 0.5928585292806877,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5165333333333334,
+              "mean_lead_days": 132.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.2183296511111111,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6631880654516854,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4736666666666667,
+              "mean_lead_days": 132.0,
+              "n_neutral": 1
+            }
+          }
+        },
+        "lead60": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.17586666666666667,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5346942733563432,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5444444444444445,
+              "mean_lead_days": 79.33333333333333,
+              "n_neutral": 0
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.17665555555555557,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5436457272584025,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5277777777777778,
+              "mean_lead_days": 79.33333333333333,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18542347444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5629650963794602,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5443444444444444,
+              "mean_lead_days": 79.33333333333333,
+              "n_neutral": 0
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.19813442000000003,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5987736372362031,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5110444444444444,
+              "mean_lead_days": 79.33333333333333,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead30": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.18404444444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5511853850361512,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5355555555555556,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.18398888888888887,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5584907182954173,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18778694777777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5675771319741052,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5420555555555555,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.20072628222222225,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6039209077250379,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5092,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead20": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.18404444444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5511853850361512,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5355555555555556,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.18398888888888887,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5584907182954173,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18778694777777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5675771319741052,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5420555555555555,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.20072628222222225,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6039209077250379,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5092,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "lead7": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.18404444444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5511853850361512,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5355555555555556,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.18398888888888887,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5584907182954173,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18778694777777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5675771319741052,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5420555555555555,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.20072628222222225,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6039209077250379,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5092,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        },
+        "final": {
+          "n": 9,
+          "scores": {
+            "static": {
+              "n": 9,
+              "brier": 0.2544666666666667,
+              "accuracy": 0.6666666666666666,
+              "logloss": 0.706042001809995,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.4466666666666666,
+              "mean_lead_days": 211.33333333333334,
+              "n_neutral": 1
+            },
+            "stateless": {
+              "n": 9,
+              "brier": 0.18404444444444443,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5511853850361512,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5355555555555556,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "full": {
+              "n": 9,
+              "brier": 0.18398888888888887,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5584907182954173,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5188888888888888,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            },
+            "gated": {
+              "n": 9,
+              "brier": 0.18778694777777777,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.5675771319741052,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5420555555555555,
+              "mean_lead_days": 75.0,
+              "n_neutral": 1
+            },
+            "adaptive": {
+              "n": 9,
+              "brier": 0.20072628222222225,
+              "accuracy": 0.7777777777777778,
+              "logloss": 0.6039209077250379,
+              "positive_rate": 0.7777777777777778,
+              "mean_prob": 0.5092,
+              "mean_lead_days": 75.0,
+              "n_neutral": 0
+            }
+          }
+        }
+      },
+      "calibration": {
+        "static": [
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 4,
+            "mean_prob": 0.335,
+            "observed": 0.5
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 4,
+            "mean_prob": 0.515,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 1,
+            "mean_prob": 0.62,
+            "observed": 1.0
+          }
+        ],
+        "stateless": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 2,
+            "mean_prob": 0.125,
+            "observed": 0.5
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 3,
+            "mean_prob": 0.4566666666666667,
+            "observed": 0.6666666666666666
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 1,
+            "mean_prob": 0.65,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 3,
+            "mean_prob": 0.85,
+            "observed": 1.0
+          }
+        ],
+        "full": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 2,
+            "mean_prob": 0.135,
+            "observed": 0.5
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.4,
+            "n": 1,
+            "mean_prob": 0.32,
+            "observed": 0.0
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 2,
+            "mean_prob": 0.47500000000000003,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 1,
+            "mean_prob": 0.61,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 3,
+            "mean_prob": 0.84,
+            "observed": 1.0
+          }
+        ],
+        "gated": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 2,
+            "mean_prob": 0.1565,
+            "observed": 0.5
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 3,
+            "mean_prob": 0.45516666666666666,
+            "observed": 0.6666666666666666
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 1,
+            "mean_prob": 0.65,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 3,
+            "mean_prob": 0.85,
+            "observed": 1.0
+          }
+        ],
+        "adaptive": [
+          {
+            "lo": 0,
+            "hi": 0.2,
+            "n": 2,
+            "mean_prob": 0.14595,
+            "observed": 0.5
+          },
+          {
+            "lo": 0.4,
+            "hi": 0.6,
+            "n": 4,
+            "mean_prob": 0.48877499999999996,
+            "observed": 0.75
+          },
+          {
+            "lo": 0.6,
+            "hi": 0.8,
+            "n": 2,
+            "mean_prob": 0.7628,
+            "observed": 1.0
+          },
+          {
+            "lo": 0.8,
+            "hi": 1,
+            "n": 1,
+            "mean_prob": 0.8102,
+            "observed": 1.0
+          }
+        ]
+      },
+      "updates": {
+        "static": {
+          "n_updates": 0,
+          "n_nonzero": 0,
+          "direction_accuracy": null,
+          "flips": 0,
+          "mean_abs_shift": 0.0,
+          "cost": {
+            "calls": 1.0,
+            "prompt_tokens": 4490.0,
+            "completion_tokens": 10304.0,
+            "requests": 1.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 135.813,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {},
+            "end_to_end_calls": 1.0,
+            "end_to_end_tokens": 14794.0,
+            "total_tokens": 14794.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 10,
+            "reference_integrity_pass": 10,
+            "checked": 3,
+            "verified": 3,
+            "source_local_pdf": 3,
+            "method_exact_offsets_and_hash": 3,
+            "unique_references": 3,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "stored_current_model"
+        },
+        "stateless": {
+          "n_updates": 36,
+          "n_nonzero": 33,
+          "direction_accuracy": 0.45454545454545453,
+          "flips": 7,
+          "mean_abs_shift": 0.14944444444444444,
+          "cost": {
+            "calls": 6.0,
+            "prompt_tokens": 34565.0,
+            "completion_tokens": 65743.0,
+            "requests": 7.0,
+            "failures": 1.0,
+            "sum_stock_elapsed_sec": 1006.594,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 1.0,
+              "prompt_tokens": 4490.0,
+              "completion_tokens": 10304.0,
+              "requests": 1.0,
+              "failures": 0.0
+            },
+            "end_to_end_calls": 7.0,
+            "end_to_end_tokens": 115102.0,
+            "total_tokens": 100308.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 93,
+            "reference_integrity_pass": 93,
+            "checked": 17,
+            "verified": 17,
+            "source_local_pdf": 17,
+            "method_exact_offsets_and_hash": 17,
+            "unique_references": 17,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "stored_current_model"
+        },
+        "full": {
+          "n_updates": 36,
+          "n_nonzero": 35,
+          "direction_accuracy": 0.37142857142857144,
+          "flips": 7,
+          "mean_abs_shift": 0.0886111111111111,
+          "cost": {
+            "calls": 6.0,
+            "prompt_tokens": 38070.0,
+            "completion_tokens": 66235.0,
+            "requests": 6.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 817.628,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 1.0,
+              "prompt_tokens": 4490.0,
+              "completion_tokens": 10304.0,
+              "requests": 1.0,
+              "failures": 0.0
+            },
+            "end_to_end_calls": 7.0,
+            "end_to_end_tokens": 119099.0,
+            "total_tokens": 104305.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 96,
+            "reference_integrity_pass": 96,
+            "checked": 16,
+            "verified": 16,
+            "source_local_pdf": 16,
+            "method_exact_offsets_and_hash": 16,
+            "unique_references": 16,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "stored_current_model"
+        },
+        "gated": {
+          "n_updates": 36,
+          "n_nonzero": 31,
+          "direction_accuracy": 0.45161290322580644,
+          "flips": 7,
+          "mean_abs_shift": 0.11848055555555555,
+          "cost": {
+            "calls": 0.0,
+            "prompt_tokens": 0.0,
+            "completion_tokens": 0.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 0.087,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 7.0,
+              "prompt_tokens": 39055.0,
+              "completion_tokens": 76047.0,
+              "requests": 8.0,
+              "failures": 1.0
+            },
+            "end_to_end_calls": 7.0,
+            "end_to_end_tokens": 115102.0,
+            "total_tokens": 0.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 93,
+            "reference_integrity_pass": 93,
+            "checked": 17,
+            "verified": 17,
+            "source_local_pdf": 17,
+            "method_exact_offsets_and_hash": 17,
+            "unique_references": 17,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "current_gated_shadow_no_new_model"
+        },
+        "adaptive": {
+          "n_updates": 36,
+          "n_nonzero": 31,
+          "direction_accuracy": 0.45161290322580644,
+          "flips": 7,
+          "mean_abs_shift": 0.1036277777777778,
+          "cost": {
+            "calls": 0.0,
+            "prompt_tokens": 0.0,
+            "completion_tokens": 0.0,
+            "requests": 0.0,
+            "failures": 0.0,
+            "sum_stock_elapsed_sec": 0.058,
+            "upstream_calls_if_recorded": 0,
+            "dependency_inherited_usage": {
+              "calls": 7.0,
+              "prompt_tokens": 39055.0,
+              "completion_tokens": 76047.0,
+              "requests": 8.0,
+              "failures": 1.0
+            },
+            "end_to_end_calls": 7.0,
+            "end_to_end_tokens": 115102.0,
+            "total_tokens": 0.0,
+            "cost_note": "sum of stock wall times is not batch elapsed; base-init and proposal costs are upstream where reused; shadow arms zero incremental LLM calls does not mean end-to-end zero cost"
+          },
+          "evidence": {
+            "references": 93,
+            "reference_integrity_pass": 93,
+            "checked": 17,
+            "verified": 17,
+            "source_local_pdf": 17,
+            "method_exact_offsets_and_hash": 17,
+            "unique_references": 17,
+            "missing_id": 0,
+            "future_reference": 0,
+            "mismatch": 0,
+            "not_checked": 0,
+            "invalid": 0,
+            "source_pdf": 0,
+            "source_cached_pages": 0,
+            "semantic_support": "not_assessed"
+          },
+          "execution_kind": "current_adaptive_shadow_no_new_model"
+        }
+      },
+      "cases": [
+        {
+          "task_id": "688256-F-20260930-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.35,
+          "final": 0.8,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": 0.38250000000000006,
+          "probabilities": {
+            "static": 0.35,
+            "stateless": 0.8,
+            "full": 0.8,
+            "gated": 0.8,
+            "adaptive": 0.7366
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.44,
+          "final": 0.65,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.19110000000000005,
+          "probabilities": {
+            "static": 0.44,
+            "stateless": 0.65,
+            "full": 0.61,
+            "gated": 0.65,
+            "adaptive": 0.5809
+          }
+        },
+        {
+          "task_id": "688256-F-20260930-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.54,
+          "final": 0.85,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": 0.18909999999999993,
+          "probabilities": {
+            "static": 0.54,
+            "stateless": 0.85,
+            "full": 0.9,
+            "gated": 0.85,
+            "adaptive": 0.8102
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.58,
+          "final": 0.9,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.16640000000000005,
+          "probabilities": {
+            "static": 0.58,
+            "stateless": 0.9,
+            "full": 0.82,
+            "gated": 0.9,
+            "adaptive": 0.789
+          }
+        },
+        {
+          "task_id": "688256-F-20260630-GM",
+          "code": "688256",
+          "outcome": 0,
+          "first": 0.33,
+          "final": 0.1,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-04-30",
+          "resolve": "2026-08-08",
+          "gain": 0.09890000000000002,
+          "probabilities": {
+            "static": 0.33,
+            "stateless": 0.1,
+            "full": 0.13,
+            "gated": 0.1732,
+            "adaptive": 0.1502
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-GM",
+          "code": "688256",
+          "outcome": 0,
+          "first": 0.38,
+          "final": 0.42,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": -0.03199999999999997,
+          "probabilities": {
+            "static": 0.38,
+            "stateless": 0.42,
+            "full": 0.32,
+            "gated": 0.4155,
+            "adaptive": 0.4178
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-NP",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.5,
+          "final": 0.45,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": -0.05250000000000005,
+          "probabilities": {
+            "static": 0.5,
+            "stateless": 0.45,
+            "full": 0.4,
+            "gated": 0.45,
+            "adaptive": 0.442
+          }
+        },
+        {
+          "task_id": "688256-F-20260331-REV",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.62,
+          "final": 0.5,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-03-13",
+          "resolve": "2026-04-30",
+          "gain": -0.1056,
+          "probabilities": {
+            "static": 0.62,
+            "stateless": 0.5,
+            "full": 0.55,
+            "gated": 0.5,
+            "adaptive": 0.5144
+          }
+        },
+        {
+          "task_id": "688256-F-20260930-GM",
+          "code": "688256",
+          "outcome": 1,
+          "first": 0.28,
+          "final": 0.15,
+          "first_asof": "2026-01-01",
+          "final_asof": "2026-08-08",
+          "resolve": "2026-10-24",
+          "gain": -0.20409999999999995,
+          "probabilities": {
+            "static": 0.28,
+            "stateless": 0.15,
+            "full": 0.14,
+            "gated": 0.1398,
+            "adaptive": 0.1417
+          }
+        }
+      ]
+    }
+  }
+}

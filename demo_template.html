@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; font-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ThesisTracker · 离线回放</title>
+<style>
+:root {--ink:#152638;--muted:#55697b;--line:#dce5eb;--paper:#f4f7f9;--accent:#087668;--navy:#10283d;--orange:#ba5b27;--teal:#087668;--blue:#1c58ad;--gray:#60717e;--violet:#7544ab}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif} header{padding:37px max(20px,calc((100% - 1180px)/2));background:var(--navy);color:white} header h1{font-size:clamp(28px,4vw,46px);margin:3px 0 8px;line-height:1.15} header p{max-width:740px;color:#d7e4ed;margin:9px 0 0}.eyebrow{color:#84dbcc;font-weight:700;letter-spacing:.12em;font-size:12px}.pill{display:inline-block;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700;background:#e0f1ed;color:#005c51}.muted{color:var(--muted)}.warn{background:#fff3d9;color:#74431e}.case{background:#e8f5f1;border-left:4px solid var(--teal);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0 16px}.case p{margin:3px 0} main{max-width:1220px;padding:18px 20px 35px;margin:auto}.navrow,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.navrow{justify-content:space-between;margin:3px 0 16px}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;margin:0 0 17px;box-shadow:0 1px 4px #172b3910}.panel h2{font-size:21px;margin:0 0 3px}.panel h3{font-size:17px;margin:0 0 6px}.panel p{margin:4px 0 10px}.cases{margin:11px 0}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,.5fr);gap:14px}.controls{display:grid;grid-template-columns:minmax(155px,.55fr) minmax(225px,1fr);gap:12px}.controls label, label.stacked{display:block;font-size:13px;font-weight:700} select,button,input{font:inherit} select{width:100%;background:#fff;color:var(--ink);padding:9px 10px;border:1px solid #aabcc8;border-radius:8px;margin-top:3px} .navrow select,.row select{width:auto;max-width:100%} button{padding:8px 12px;background:white;border:1px solid #aabcc8;border-radius:8px;cursor:pointer;color:var(--ink);font-size:14px}button:hover,button[aria-pressed="true"]{background:#e0f1ed;border-color:var(--teal);color:#004d44} :focus-visible{outline:3px solid #1378c0;outline-offset:3px}.timeline{margin:16px 0 9px;padding:12px 14px;background:#f6f9fa;border-radius:10px}.timeline input{width:100%;accent-color:var(--teal)}output{font-weight:700;color:var(--teal)}.legend{margin:4px 0 11px;font-size:13px;gap:14px}.legend span{font-weight:650}.chart{display:block;width:100%;min-height:200px;max-height:320px}.chart text{font-family:inherit;fill:#576b7a;font-size:13px}.chart line{shape-rendering:geometricPrecision}.cards{display:grid;gap:9px}.card{padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:#fff}.card h4{margin:0 0 3px;display:flex;justify-content:space-between;gap:5px}.card .value{font-size:21px;color:var(--ink)}.card p{font-size:13px;margin:3px 0}.outcome{border-radius:8px;background:#f3f6f9;padding:11px 12px;margin-bottom:10px}.outcome strong{font-size:16px}.evidence{border-top:1px solid var(--line);margin-top:7px;padding-top:6px}.evidence summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--blue)}.evidence blockquote{margin:7px 0;padding-left:8px;border-left:2px solid var(--line);font-size:12px;white-space:pre-wrap;max-height:165px;overflow:auto}.evidence .small{overflow-wrap:anywhere}.small{font-size:12px}.notice{border:1px dashed #aabbae;padding:10px 12px;border-radius:8px;font-size:13px;margin-top:11px}.table-wrap{overflow:auto}.scores{border-collapse:collapse;width:100%;min-width:470px;font-variant-numeric:tabular-nums}.scores th,.scores td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}.scores th{color:var(--muted);font-size:13px;white-space:nowrap}.scores td{font-size:14px}.scores caption{text-align:left;padding:8px 0;font-weight:700}.footer{color:var(--muted);font-size:13px}.numbers{font-variant-numeric:tabular-nums}
+@media(max-width:780px){.grid,.controls{grid-template-columns:1fr}.panel{padding:13px}main{padding:13px}.chart{min-height:160px}.navrow{gap:5px}}
+@media print{.timeline,button{display:none}.panel{box-shadow:none;break-inside:avoid}header{color:black;background:white}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">THESISTRACKER · 生成式人工智能课程项目</div>
+  <h1>会改主意的投研智能体</h1>
+  <p>新披露出现后，一个有记忆的智能体应该坚持原判断，还是重新估计？把观点写成可结算的概率，沿时间轴看答案。</p>
+</header>
+<main>
+  <div class="navrow">
+    <div class="row"><span class="pill" id="archiveBadge">历史 V1 归档回放</span><span class="pill warn">离线 · 不调用模型</span></div>
+    <label id="cohortLabel" class="small">数据档案 <select id="cohort"></select></label>
+  </div>
+  <section class="panel" aria-labelledby="playhead">
+    <h2 id="playhead">判断更新 · 同题对照</h2>
+    <p id="cohortNote" class="muted"></p>
+    <div class="row cases"><button type="button" id="caseA">01 科大讯飞：避免误翻转</button><button type="button" id="caseB">02 中芯国际：旧判断锚定</button><button type="button" id="reveal">跳至历史结算</button></div>
+    <div id="caseNote" class="case" hidden></div>
+    <div class="controls">
+      <label>公司 <select id="stock"></select></label>
+      <label>预测任务 <select id="task"></select></label>
+    </div>
+    <div class="timeline">
+      <label class="stacked" for="dateSlider">回放日期：<output id="currentDate"></output></label>
+      <input id="dateSlider" type="range" min="0" max="1" value="0" aria-label="拖动以回放披露事件">
+      <div class="row"><button id="prev" type="button">上一节点</button><button id="next" type="button">下一节点</button></div>
+    </div>
+    <div class="grid">
+      <div><svg class="chart" id="chart" role="img" aria-label="各档案批次的预测概率轨迹" viewBox="0 0 710 280"></svg><div id="legend" class="row legend"></div><p class="muted small">仅绘制回放时间之前有记录的预测；同一时间未产生新预测时仅显示保持的观点。</p></div>
+      <aside><div id="outcome" class="outcome" aria-live="polite"></div><div id="cards" class="cards"></div></aside>
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="cmphead">
+    <h2 id="cmphead">同任务、同评分窗口对照</h2>
+    <p class="muted">单轮历史记录的描述统计。用同一任务集合与截至窗口比较，不能把结果直接解释为记忆的纯因果效应。</p>
+    <div class="row">
+      <label>任务 <select id="category"><option value="fundamental">财报</option><option value="market">行情</option><option value="all">全部</option></select></label>
+      <label>选取记录 <select id="window"><option value="latest">结算前末次</option><option value="first">首次发出</option><option value="30">至少提前 30 天的末次</option><option value="60">至少提前 60 天的末次</option><option value="90">至少提前 90 天的末次</option></select></label>
+    </div>
+    <div id="scores" class="table-wrap"></div>
+    <p id="scoreNote" class="notice"></p>
+  </section>
+  <section class="panel">
+    <h2>门控记忆如何检验</h2>
+    <p>在相同起点、相同信息和证据权限下，对比无先前判断、完整记忆与门控记忆。门控以预测时已经可见的证据规则决定保留或重估，不使用事后标签。</p>
+    <p class="muted">只上映有实际归档的批次。没有真实运行记录，就不展示门控记忆成绩。历史 V1 与 V2 各自独立，不混合比较。</p>
+  </section>
+  <div class="footer">本页面数据来自项目组归档。公告片段仅用于还原研究过程，不构成投资建议。除实际核验通过的项目，原页状态一律显示「未独立核验」。原文匹配也不代表语义支撑成立。</div>
+</main>
+<script id="replay-data" type="application/json"><!-- EMBEDDED_REPLAY_DATA --></script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('replay-data').textContent).cohorts;
+const EL=id=>document.getElementById(id);
+const state={group:0,code:null,task:null,index:0,caseId:null};
+const COLORS={static:'#60717e',stateless:'#1c58ad',full:'#087668',gated:'#7544ab',memory:'#087668',no_memory:'#1c58ad'};
+const LABELS={static:'Static · 不更新',stateless:'Stateless · 无记忆重估',full:'Full · 带记忆',gated:'Gated · 门控记忆',memory:'Memory · 有记忆',no_memory:'No-memory · 无记忆'};
+const CASES={
+  first:{code:'002230',tid:'002230-F-20260331-REV',date:'2026-01-29',title:'科大讯飞 · 年度预告是否足以改变 Q1 判断？',text:'1 月 29 日，Full 仍低于 50%，Stateless 升过 50%。这是一次与「记忆减少弱证据诱发的翻转」一致的历史案例。拖到结算节点核对实际。'},
+  second:{code:'688981',tid:'688981-F-20260930-GM',date:'2026-08-28',title:'中芯国际 · 半年报发布后，概率该动多大？',text:'8 月 28 日，Full 更新幅度较小、Stateless 重新评估幅度较大。拖到结算节点核对实际，判断是否存在反应不足。'}
+};
+const svgNS='http://www.w3.org/2000/svg';
+function node(tag, txt, cls) {
+  const n=document.createElement(tag); if(txt!==undefined)n.textContent=String(txt); if(cls)n.className=cls; return n;
+}
+function sv(tag, attrs, txt) {
+  const n=document.createElementNS(svgNS, tag); Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v)); if(txt!==undefined)n.textContent=txt; return n;
+}
+function group(){return DATA[state.group];}
+function stock(){return group().stocks[state.code];}
+function task(){return stock().tasks[state.task];}
+function tuples(){const modes=['static','stateless','full','gated','memory','no_memory'];return Object.entries(group().runs).sort((a,b)=>{
+  const weight=v=>modes.includes(v[1].mode)?modes.indexOf(v[1].mode):modes.length;
+  return weight(a)-weight(b)||a[0].localeCompare(b[0]);
+});}
+function runName(run, info) {return (LABELS[info.mode] || info.mode) + (!group().legacy?' / '+run:'')+(info.mock?' · 模拟输入':'');}
+function color(info) {return COLORS[info.mode]||'#9a5c08';}
+function pct(v){return (100*v).toFixed(0)+'%';}
+function opts(select, rows, current) {select.replaceChildren(...rows.map(([val,lab])=>{const n=node('option',lab);n.value=val;return n;}));if(current)select.value=current;}
+function dates() {
+ const h=Object.values(task().history).flat().map(r=>r.as_of);
+ const r=task().label; if(r.resolved&&r.resolve_date) h.push(r.resolve_date);
+ return [...new Set(h)].sort();
+}
+function choose(c,t,where){
+ state.code=c;const all=group().stocks[c].tasks;state.task=t in all?t:Object.keys(all).find(k=>Object.keys(all[k].history).length);if(!state.task)return;
+ const d=dates();state.index=Math.max(0,Math.min(d.length-1,where?d.findIndex(x=>x>=where):0));
+ render();
+}
+function selectCase(id){const c=CASES[id];if(!group().stocks[c.code]?.tasks[c.tid])return;state.caseId=id;choose(c.code,c.tid,c.date);}
+function updateCase(){
+ const e=EL('caseNote'), v=state.caseId?CASES[state.caseId]:null;
+ e.hidden=!v;
+ if(v)e.replaceChildren(node('strong',v.title),node('p',v.text));
+ EL('caseA').hidden=!group().legacy||!group().stocks[CASES.first.code]?.tasks[CASES.first.tid];
+ EL('caseB').hidden=!group().legacy||!group().stocks[CASES.second.code]?.tasks[CASES.second.tid];
+ EL('caseA').setAttribute('aria-pressed',String(state.caseId==='first'));
+ EL('caseB').setAttribute('aria-pressed',String(state.caseId==='second'));
+}
+function graph(d, selected) {
+ const svg=EL('chart');svg.replaceChildren();
+ const l=62,r=684,t=18,b=222,w=r-l;
+ const xp=i=>l+(d.length===1?w/2:(i/(d.length-1))*w);
+ const yp=p=>b-(b-t)*p;
+ for(let i=0;i<=4;i++){
+   const y=yp(i*.25);
+   svg.append(sv('line',{x1:l,x2:r,y1:y,y2:y,stroke:i===2?'#9ab1bd':'#e4ecef','stroke-dasharray':i===2?'4,4':'0'}));
+   svg.append(sv('text',{x:l-9,y:y+5,'text-anchor':'end'},(25*i)+'%'));
+ }
+ const marks=d.length<=8?d.map((_,i)=>i):[0,Math.floor((d.length-1)/4),Math.floor((d.length-1)/2),Math.floor((d.length-1)*.75),d.length-1];
+ marks.forEach(i=>{svg.append(sv('text',{x:xp(i),y:b+25,'text-anchor':'middle','font-size':'11'},d[i].slice(5)));});
+ if(selected>=0)svg.append(sv('line',{x1:xp(selected),x2:xp(selected),y1:t,y2:b,stroke:'#a7bbca','stroke-dasharray':'3,4'}));
+ for (const [run, info] of tuples()){
+   const rows=(task().history[run]||[]).filter(x=>x.as_of<=d[selected]);
+   const xy=rows.map(x=>[xp(d.indexOf(x.as_of)),yp(x.prob)]);
+   const cc=color(info);
+   if(xy.length){
+     const last=xy[xy.length-1];
+     svg.append(sv('polyline',{points:[...xy,[xp(selected),last[1]]].map(p=>p.join(',')).join(' '),fill:'none',stroke:cc,'stroke-width':'3','stroke-linejoin':'round','stroke-dasharray':info.mode==='static'?'7,5':'0'}));
+   }
+   xy.forEach(([x,y],i)=>{const dot=sv('circle',{cx:x,cy:y,r:5,fill:cc,stroke:'#fff','stroke-width':'2'});dot.append(sv('title',{},runName(run,info)+' '+rows[i].as_of+' '+pct(rows[i].prob)));svg.append(dot);});
+ }
+ EL('legend').replaceChildren(...tuples().map(([r,info])=>{const n=node('span','● '+runName(r,info));n.style.color=color(info);return n;}));
+}
+function cards(asOf){
+ const target=EL('cards');target.replaceChildren();
+ const label=task().label;
+ if(!label.resolved){EL('outcome').replaceChildren(node('strong','结算标签未提供'),node('div','只回放概率轨迹。','muted small'));}
+ else if(label.resolve_date>asOf){EL('outcome').replaceChildren(node('strong','截至此日尚未结算'),node('div','实际值在历史结算日才会揭晓。','muted small'));}
+ else{EL('outcome').replaceChildren(node('strong','历史记录结算：'+(label.outcome===1?'真':'假')),node('div',label.resolve_date+' · 实际值 '+Number(label.actual).toFixed(2)+'%','muted small'));}
+ for (const [run,info] of tuples()) {
+  const rows=(task().history[run]||[]).filter(x=>x.as_of<=asOf);const row=rows.at(-1);
+  const n=node('section',undefined,'card');const title=node('h4');
+  const nlabel=node('span',runName(run,info));nlabel.style.color=color(info);title.append(nlabel,node('span',row?pct(row.prob):'—','value numbers'));n.append(title);
+  if(!row){n.append(node('p','截至此日无预测记录。','muted'));target.append(n);continue;}
+  const prev=rows.at(-2), delta=prev?(row.prob-prev.prob)*100:null;
+  n.append(node('p',row.as_of+(delta===null?' · 首次预测':' · 变化 '+(delta>=0?'+':'')+delta.toFixed(0)+' 个百分点'),'muted numbers'));
+  n.append(node('p',row.reason||'归档无理由记录。'));
+  const bank=stock().evidence[run]||{};
+  const ids=Array.isArray(row.evidence)?row.evidence:[];
+  const details=node('details',undefined,'evidence');details.append(node('summary','展开引用证据（'+ids.length+' 条）'));
+  for(const id of ids){
+    const ev=bank[id];
+    if(!ev||typeof ev.publish_date!=='string'||ev.publish_date>asOf||ev.publish_date>row.as_of){
+      details.append(node('p','证据片段缺失或不属于本预测时点。','muted small'));continue;
+    }
+    const audited=ev.source_status===true||ev.source_status==='verified';
+    const item=node('div');item.append(node('p','《'+ev.title+'》 · '+ev.publish_date+' · 第 '+ev.page+' 页','small'));
+    item.append(node('span',audited?'原页定位已核验 · 不判断语义支持':'原页未独立核验 · 组内归档片段',audited?'pill':'pill warn'));
+    item.append(node('blockquote',ev.text||'无留存片段。'));item.append(node('p',id,'muted small'));
+    details.append(item);
+  }
+  n.append(details);target.append(n);
+ }
+}
+function render(){
+ const d=dates();if(!d.length)return;
+ const asOf=d[state.index];
+ opts(EL('stock'),Object.entries(group().stocks).map(([c,s])=>[c,c+' · '+s.name]),state.code);
+ opts(EL('task'),Object.entries(stock().tasks).filter(([,t])=>Object.keys(t.history).length).map(([id,t])=>[id,t.claim]),state.task);
+ EL('archiveBadge').textContent=group().name;
+ EL('cohortNote').textContent=group().legacy
+ ? '冻结历史记录。财报期初公告日期存在已知错配；行情末次更新可能已经看见部分窗口。此处用于演示与审计，不作为 V2 的实验证据。'
+ : '独立运行档案。仅显示已归档的预测和提供的结算标签；模拟输入或未结算记录不参与评分。';
+ EL('dateSlider').max=d.length-1;EL('dateSlider').value=state.index;
+ EL('currentDate').value=asOf;EL('prev').disabled=state.index===0;EL('next').disabled=state.index===d.length-1;
+ EL('reveal').disabled=!task().label.resolved||state.index===d.length-1;
+ updateCase();graph(d,state.index);cards(asOf);
+}
+function eligible(t,run,w) {
+ if(!t.label.resolved||![0,1].includes(t.label.outcome))return null;
+ const due=t.label.resolve_date;
+ const v=(t.history[run]||[]).filter(x=>x.as_of<due && (!/^\d+$/.test(w) || (Date.parse(due)-Date.parse(x.as_of))/86400000 >= Number(w)));
+ return w==='first'?(v[0]||null):(v.at(-1)||null);
+}
+function scores(){
+ const c=EL('category').value,w=EL('window').value;
+ let rs=tuples().filter(([,info])=>!info.mock);
+ if(c==='market'&&group().legacy&&rs.some(([,info])=>info.mode!=='static'))rs=rs.filter(([,info])=>info.mode!=='static');
+ const sums=Object.fromEntries(rs.map(([run])=>[run,{n:0,brier:0,correct:0,eligible:0}]));
+ let shared=0,commonCo=new Set(),universe=0;
+ for(const [code,s] of Object.entries(group().stocks))for(const t of Object.values(s.tasks)){
+  if((c!=='all'&&t.category!==c)||!t.label.resolved||![0,1].includes(t.label.outcome))continue;
+  universe++;
+  const ps=rs.map(([r])=>eligible(t,r,w));
+  ps.forEach((p,i)=>{if(p)sums[rs[i][0]].eligible++;});
+  if(!rs.length||ps.some(p=>!p))continue;
+  shared++;commonCo.add(code);
+  ps.forEach((p,i)=>{const q=sums[rs[i][0]];q.n++;q.brier+=(p.prob-t.label.outcome)**2;q.correct+=Number(Number(p.prob>=.5)===t.label.outcome);});
+ }
+ const table=node('table',undefined,'scores');
+ const caption=node('caption',shared+' 条共同可评分任务 · '+commonCo.size+' 家公司（标签全集 '+universe+' 条）');table.append(caption);
+ const head=node('thead'), hr=node('tr');
+ ['批次','有效覆盖','Brier ↓','准确率 ↑','全部调用 / Token'].forEach(x=>hr.append(node('th',x)));head.append(hr);table.append(head);
+ const body=node('tbody');
+ for(const [run,info] of rs){
+   const q=sums[run], tr=node('tr');
+   [runName(run,info),q.eligible+'/'+universe,q.n?(q.brier/q.n).toFixed(4):'—',q.n?(100*q.correct/q.n).toFixed(1)+'%':'—',info.calls+' / '+info.tokens.toLocaleString('zh-CN')].forEach(v=>tr.append(node('td',v)));body.append(tr);
+ }
+ if(shared){
+   const tr=node('tr');['等概率基线 p=0.50','共同样本 '+shared,'0.2500','—','0 / 0'].forEach(v=>tr.append(node('td',v)));body.append(tr);
+ }
+ table.append(body);EL('scores').replaceChildren(table);
+ EL('scoreNote').textContent=!shared?'没有共同可评分任务：请检查选定窗口是否有预测、或是否已提供对应数据版本的结算标签。':c==='market'
+ ?(w==='first'?'行情首次发出更接近事前 20 日预测；同一窗口后续观点更新不在此列。':'行情末次更新可能发生在收益窗口内，不代表可交易起点的事前预测。请切换到「首次发出」比较。')+(group().legacy?' V1 静态组只覆盖 8 条期初行情任务，因此此处只对比两种动态模式。':'')
+ :'只计结算前且通过选定提前期限制的记录。Brier = 预测概率与事后 0/1 结果之差平方均值，越低越好；Token 为整个批次合计。';
+}
+function init(){
+ opts(EL('cohort'),DATA.map((p,i)=>[String(i),p.name]),'0');
+ EL('cohortLabel').hidden=DATA.length===1;
+ EL('cohort').addEventListener('change',e=>{state.group=Number(e.target.value);state.caseId=null;choose(Object.keys(group().stocks)[0],'');scores();});
+ EL('stock').addEventListener('change',e=>{state.caseId=null;choose(e.target.value,'');});
+ EL('task').addEventListener('change',e=>{state.caseId=null;choose(state.code,e.target.value);});
+ EL('dateSlider').addEventListener('input',e=>{state.index=Number(e.target.value);render();});
+ EL('prev').onclick=()=>{if(state.index>0){state.index--;render();}};
+ EL('next').onclick=()=>{if(state.index<dates().length-1){state.index++;render();}};
+ EL('reveal').onclick=()=>{state.index=dates().length-1;render();};
+ EL('caseA').onclick=()=>selectCase('first');EL('caseB').onclick=()=>selectCase('second');
+ EL('category').addEventListener('change',()=>{if(EL('category').value==='market')EL('window').value='first';scores();});EL('window').addEventListener('change',scores);
+ if(!EL('caseA').hidden&&group().legacy&&group().stocks[CASES.first.code]?.tasks[CASES.first.tid])selectCase('first');else choose(Object.keys(group().stocks)[0],'');
+ scores();
+}
+init();
+</script>
+</body></html>

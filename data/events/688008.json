@@ -1,0 +1,792 @@
+{
+  "code": "688008",
+  "name": "澜起科技",
+  "segment": "存储/互连芯片",
+  "board": "科创板",
+  "benchmark": "sh000688",
+  "benchmark_name": "科创50",
+  "baseline_date": "2026-01-01",
+  "baseline_docs": [
+    {
+      "ann_id": "1222405530",
+      "category": "业绩预告",
+      "title": "澜起科技2024年年度业绩预增公告",
+      "publish_date": "2025-01-23",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-01-23/1222405530.PDF"
+    },
+    {
+      "ann_id": "1222626822",
+      "category": "业绩预告",
+      "title": "澜起科技2024年度业绩快报公告",
+      "publish_date": "2025-02-25",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-02-25/1222626822.PDF"
+    },
+    {
+      "ann_id": "1223058389",
+      "category": "年报",
+      "title": "澜起科技2024年年度报告",
+      "publish_date": "2025-04-11",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-11/1223058389.PDF"
+    },
+    {
+      "ann_id": "1223058404",
+      "category": "业绩预告",
+      "title": "澜起科技2025年第一季度业绩预增的自愿性披露公告",
+      "publish_date": "2025-04-11",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-11/1223058404.PDF"
+    },
+    {
+      "ann_id": "1223233181",
+      "category": "一季报",
+      "title": "澜起科技2025年第一季度报告",
+      "publish_date": "2025-04-24",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-04-24/1223233181.PDF"
+    },
+    {
+      "ann_id": "1224157918",
+      "category": "业绩预告",
+      "title": "澜起科技2025年半年度业绩预增的自愿性披露公告",
+      "publish_date": "2025-07-14",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-07-14/1224157918.PDF"
+    },
+    {
+      "ann_id": "1224627769",
+      "category": "半年报",
+      "title": "澜起科技2025年半年度报告",
+      "publish_date": "2025-08-30",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-08-30/1224627769.PDF"
+    },
+    {
+      "ann_id": "1224775589",
+      "category": "三季报",
+      "title": "澜起科技2025年第三季度报告",
+      "publish_date": "2025-10-31",
+      "url": "http://static.cninfo.com.cn/finalpage/2025-10-31/1224775589.PDF"
+    }
+  ],
+  "baseline_fundamentals": [
+    {
+      "period": "20241231",
+      "announce_date": "2025-04-11",
+      "ann_id": "1223058389",
+      "revenue_yi": 36.39,
+      "revenue_yoy_pct": 59.2,
+      "net_profit_yi": 14.12,
+      "net_profit_yoy_pct": 213.1,
+      "gross_margin_pct": 58.13,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250331",
+      "announce_date": "2025-04-24",
+      "ann_id": "1223233181",
+      "revenue_yi": 12.22,
+      "revenue_yoy_pct": 65.78,
+      "net_profit_yi": 5.25,
+      "net_profit_yoy_pct": 135.14,
+      "gross_margin_pct": 60.45,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250630",
+      "announce_date": "2025-08-30",
+      "ann_id": "1224627769",
+      "revenue_yi": 26.33,
+      "revenue_yoy_pct": 58.17,
+      "net_profit_yi": 11.59,
+      "net_profit_yoy_pct": 95.41,
+      "gross_margin_pct": 60.44,
+      "value_source": "first_report_pdf_verified_fields"
+    },
+    {
+      "period": "20250930",
+      "announce_date": "2025-10-31",
+      "ann_id": "1224775589",
+      "revenue_yi": 40.58,
+      "revenue_yoy_pct": 57.83,
+      "net_profit_yi": 16.32,
+      "net_profit_yoy_pct": 66.89,
+      "gross_margin_pct": 61.46,
+      "value_source": "first_report_pdf_verified_fields"
+    }
+  ],
+  "baseline_price": {
+    "as_of_trade_date": "2025-12-31",
+    "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+  },
+  "events": [
+    {
+      "event_id": "688008-E01",
+      "date": "2026-01-17",
+      "docs": [
+        {
+          "ann_id": "1224938290",
+          "category": "业绩预告",
+          "title": "澜起科技2025年年度业绩预增公告",
+          "publish_date": "2026-01-17",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-01-17/1224938290.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-01-16",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E02",
+      "date": "2026-02-28",
+      "docs": [
+        {
+          "ann_id": "1224988312",
+          "category": "业绩预告",
+          "title": "澜起科技2025年度业绩快报公告",
+          "publish_date": "2026-02-28",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-02-28/1224988312.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-02-27",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E03",
+      "date": "2026-03-31",
+      "docs": [
+        {
+          "ann_id": "1225057736",
+          "category": "年报",
+          "title": "澜起科技2025年年度报告",
+          "publish_date": "2026-03-31",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225057736.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-03-31",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E04",
+      "date": "2026-04-28",
+      "docs": [
+        {
+          "ann_id": "1225206629",
+          "category": "一季报",
+          "title": "澜起科技2026年第一季度报告",
+          "publish_date": "2026-04-28",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-04-28/1225206629.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-28",
+          "ann_id": "1225206629",
+          "revenue_yi": 14.61,
+          "revenue_yoy_pct": 19.51,
+          "net_profit_yi": 8.47,
+          "net_profit_yoy_pct": 61.3,
+          "gross_margin_pct": 69.79,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-04-28",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E05",
+      "date": "2026-07-17",
+      "docs": [
+        {
+          "ann_id": "1225429160",
+          "category": "业绩预告",
+          "title": "澜起科技2026年半年度业绩预增的自愿性公告",
+          "publish_date": "2026-07-17",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-07-17/1225429160.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-28",
+          "ann_id": "1225206629",
+          "revenue_yi": 14.61,
+          "revenue_yoy_pct": 19.51,
+          "net_profit_yi": 8.47,
+          "net_profit_yoy_pct": 61.3,
+          "gross_margin_pct": 69.79,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-07-17",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E06",
+      "date": "2026-08-29",
+      "docs": [
+        {
+          "ann_id": "1225530486",
+          "category": "半年报",
+          "title": "澜起科技2026年半年度报告",
+          "publish_date": "2026-08-29",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-08-29/1225530486.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-28",
+          "ann_id": "1225206629",
+          "revenue_yi": 14.61,
+          "revenue_yoy_pct": 19.51,
+          "net_profit_yi": 8.47,
+          "net_profit_yoy_pct": 61.3,
+          "gross_margin_pct": 69.79,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-29",
+          "ann_id": "1225530486",
+          "revenue_yi": 33.35,
+          "revenue_yoy_pct": 26.66,
+          "net_profit_yi": 19.97,
+          "net_profit_yoy_pct": 72.33,
+          "gross_margin_pct": 65.31,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-08-28",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E07",
+      "date": "2026-10-21",
+      "docs": [
+        {
+          "ann_id": "1225612915",
+          "category": "业绩预告",
+          "title": "澜起科技2026年第三季度业绩预增的自愿性披露公告",
+          "publish_date": "2026-10-21",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-21/1225612915.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-28",
+          "ann_id": "1225206629",
+          "revenue_yi": 14.61,
+          "revenue_yoy_pct": 19.51,
+          "net_profit_yi": 8.47,
+          "net_profit_yoy_pct": 61.3,
+          "gross_margin_pct": 69.79,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-29",
+          "ann_id": "1225530486",
+          "revenue_yi": 33.35,
+          "revenue_yoy_pct": 26.66,
+          "net_profit_yi": 19.97,
+          "net_profit_yoy_pct": 72.33,
+          "gross_margin_pct": 65.31,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-21",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    },
+    {
+      "event_id": "688008-E08",
+      "date": "2026-10-30",
+      "docs": [
+        {
+          "ann_id": "1225643270",
+          "category": "三季报",
+          "title": "澜起科技2026年第三季度报告",
+          "publish_date": "2026-10-30",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-10-30/1225643270.PDF"
+        }
+      ],
+      "fundamentals_pit": [
+        {
+          "period": "20241231",
+          "announce_date": "2025-04-11",
+          "ann_id": "1223058389",
+          "revenue_yi": 36.39,
+          "revenue_yoy_pct": 59.2,
+          "net_profit_yi": 14.12,
+          "net_profit_yoy_pct": 213.1,
+          "gross_margin_pct": 58.13,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250331",
+          "announce_date": "2025-04-24",
+          "ann_id": "1223233181",
+          "revenue_yi": 12.22,
+          "revenue_yoy_pct": 65.78,
+          "net_profit_yi": 5.25,
+          "net_profit_yoy_pct": 135.14,
+          "gross_margin_pct": 60.45,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250630",
+          "announce_date": "2025-08-30",
+          "ann_id": "1224627769",
+          "revenue_yi": 26.33,
+          "revenue_yoy_pct": 58.17,
+          "net_profit_yi": 11.59,
+          "net_profit_yoy_pct": 95.41,
+          "gross_margin_pct": 60.44,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20250930",
+          "announce_date": "2025-10-31",
+          "ann_id": "1224775589",
+          "revenue_yi": 40.58,
+          "revenue_yoy_pct": 57.83,
+          "net_profit_yi": 16.32,
+          "net_profit_yoy_pct": 66.89,
+          "gross_margin_pct": 61.46,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20251231",
+          "announce_date": "2026-03-31",
+          "ann_id": "1225057736",
+          "revenue_yi": 54.56,
+          "revenue_yoy_pct": 49.94,
+          "net_profit_yi": 22.36,
+          "net_profit_yoy_pct": 58.35,
+          "gross_margin_pct": 62.23,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260331",
+          "announce_date": "2026-04-28",
+          "ann_id": "1225206629",
+          "revenue_yi": 14.61,
+          "revenue_yoy_pct": 19.51,
+          "net_profit_yi": 8.47,
+          "net_profit_yoy_pct": 61.3,
+          "gross_margin_pct": 69.79,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260630",
+          "announce_date": "2026-08-29",
+          "ann_id": "1225530486",
+          "revenue_yi": 33.35,
+          "revenue_yoy_pct": 26.66,
+          "net_profit_yi": 19.97,
+          "net_profit_yoy_pct": 72.33,
+          "gross_margin_pct": 65.31,
+          "value_source": "first_report_pdf_verified_fields"
+        },
+        {
+          "period": "20260930",
+          "announce_date": "2026-10-30",
+          "ann_id": "1225643270",
+          "revenue_yi": 54.14,
+          "revenue_yoy_pct": 33.44,
+          "net_profit_yi": 32.37,
+          "net_profit_yoy_pct": 98.32,
+          "gross_margin_pct": 66.17,
+          "value_source": "first_report_pdf_verified_fields"
+        }
+      ],
+      "price_pit": {
+        "as_of_trade_date": "2026-10-30",
+        "status": "numeric_market_context_omitted_unverified_adjustment_vintage"
+      }
+    }
+  ],
+  "dataset_version": "thesis-v2.0-pit-audit",
+  "fundamental_input_policy": "first_release_pdf_verified_values_only",
+  "price_input_policy": "exclude_full_sample_forward_adjusted_numeric_prices",
+  "disclosure_time_policy": "archive_date_only; market starts next trading session close"
+}

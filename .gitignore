@@ -23,3 +23,16 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# V5.1 runtime and local evidence archive (not shared)
+/var/
+/runs/
+/legacy_v1/
+/live/*.json
+/live/*.log
+/live/*.lock
+/live/*.flag
+**/ai_briefings.json
+**/.streamlit/secrets.toml
+**/requests.jsonl
+**/requests/
