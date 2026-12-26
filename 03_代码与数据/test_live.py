@@ -95,7 +95,8 @@ class WebFlow(unittest.TestCase):
         return app
 
     def test_context_and_archive_isolation(self):
-        app=self.start();app.button('live_chat').click().run()
+        app=self.start()
+        app.button('go_qa_688256').click().run()
         self.assertEqual(app.segmented_control('scope').value,'动态跟踪')
         app.chat_input('live_query').set_value('海光信息最新公告').run()
         self.assertEqual(app.selectbox('live_company').value,'688041')
@@ -107,7 +108,9 @@ class WebFlow(unittest.TestCase):
         self.assertFalse(app.exception)
 
     def test_task_filters_and_replay(self):
-        app=self.start();app.segmented_control('page').set_value('预测任务').run()
+        app=self.start()
+        app.segmented_control('page').set_value('更多').run()
+        app.segmented_control('more_sub').set_value('全部前瞻任务').run()
         self.assertEqual(len(app.dataframe[0].value),128)
         app.selectbox('forward_period').select('20270331').run()
         self.assertEqual(len(app.dataframe[0].value),24)
@@ -117,6 +120,17 @@ class WebFlow(unittest.TestCase):
         self.assertEqual(app.selectbox('task').value,f.recent().iloc[0]['任务编号'])
         self.assertEqual(app.select_slider('day').value,C.RESOLVE_END)
         self.assertFalse(app.exception)
+
+    def test_briefing_card_switch_and_scenario(self):
+        app=self.start()
+        self.assertTrue(any('寒武纪' in s.value for s in app.subheader))
+        app.button('open_brief_688041').click().run()
+        self.assertFalse(app.exception)
+        self.assertTrue(any('海光信息' in s.value for s in app.subheader))
+        app.button('pre2_688041').click().run()
+        app.button('run_sim_688041').click().run()
+        self.assertFalse(app.exception)
+        self.assertTrue(bool(app.session_state['sim_res_688041']))
 
     def test_manual_refresh(self):
         app=self.start()

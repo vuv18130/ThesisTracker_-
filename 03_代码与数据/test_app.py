@@ -11,7 +11,7 @@ class Dashboard(unittest.TestCase):
         app=AppTest.from_file(str(C.ROOT/'app.py'),default_timeout=30).run()
         self.assertFalse(app.exception)
         self.assertFalse(app.error)
-        app.segmented_control('page').set_value('观点回放').run()
+        app.segmented_control('page').set_value('历史验证').run()
         self.assertFalse(app.exception)
         return app
 
@@ -71,11 +71,11 @@ class Dashboard(unittest.TestCase):
 
     def test_navigation(self):
         app=self.start()
-        app.segmented_control('page').set_value('实验对比').run()
+        app.segmented_control('page').set_value('更多').run()
         self.assertFalse(app.exception)
         self.assertEqual(len(app.dataframe[0].value),4)
         self.assertEqual(set(app.dataframe[0].value['任务数']),{80})
-        app.segmented_control('page').set_value('实验管理').run()
+        app.segmented_control('more_sub').set_value('实验管理').run()
         self.assertFalse(app.exception)
         self.assertTrue(next(b for b in app.button if b.label=='启动实验').disabled)
 
@@ -110,7 +110,8 @@ class Dashboard(unittest.TestCase):
 
     def test_offline_trial(self):
         app = self.start()
-        app.segmented_control('page').set_value('实验管理').run()
+        app.segmented_control('page').set_value('更多').run()
+        app.segmented_control('more_sub').set_value('实验管理').run()
         with patch('manager.launch') as launch:
             app.button('trial').click().run()
             self.assertFalse(app.exception)
@@ -129,7 +130,8 @@ class Dashboard(unittest.TestCase):
 
     def test_consent_reset(self):
         app = self.start()
-        app.segmented_control('page').set_value('实验管理').run()
+        app.segmented_control('page').set_value('更多').run()
+        app.segmented_control('more_sub').set_value('实验管理').run()
         app.checkbox[-1].check().run()
         app.text_input[0].set_value('demo-new-name').run()
         self.assertFalse(app.exception)
@@ -137,7 +139,8 @@ class Dashboard(unittest.TestCase):
 
     def test_comparison_filters(self):
         app = self.start()
-        app.segmented_control('page').set_value('实验对比').run()
+        app.segmented_control('page').set_value('更多').run()
+        app.segmented_control('more_sub').set_value('实验对比').run()
         app.selectbox('sample').select('各批次全量').run()
         app.selectbox('kind').select('20 日超额收益').run()
         app.selectbox('score_time').select('首次预测').run()

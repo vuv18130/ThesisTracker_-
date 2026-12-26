@@ -60,7 +60,7 @@ try:
         sub = st.segmented_control(
             '更多功能',
             ['实验对比', '全部前瞻任务', '原始行情与同步', '实验管理'],
-            default='实验对比',
+            default=st.session_state.get('more_sub', '实验对比'),
             required=True,
             key='more_sub',
             wrap=True,

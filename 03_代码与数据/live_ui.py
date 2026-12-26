@@ -29,9 +29,12 @@ def snapshot():
 def company(code):return C.UNIVERSE[code]['name']
 
 
-def go(page,code):
+def go(page,code,sub=None):
     st.session_state.watch_code=code
+    st.session_state.live_company=code
     st.session_state.page=page
+    if sub:
+        st.session_state.more_sub=sub
     st.session_state.chat_scope='动态跟踪'
 
 
@@ -118,8 +121,8 @@ def focus(state,code):
             task=next((t for t in ideas if t['period']=='20270331'),ideas[0])
             st.markdown(f"**{task['claim']}**　{pct(task['p'])} · 统计基线，待实际披露")
         with st.container(horizontal=True):
-            st.button('进入投研对话',key='live_chat',type='primary',icon=':material/forum:',on_click=go,args=('投研对话',code))
-            st.button('查看预测任务',key='live_tasks',on_click=go,args=('预测任务',code))
+            st.button('进入投研问答',key='live_chat',type='primary',icon=':material/forum:',on_click=go,args=('投研问答',code))
+            st.button('查看预测任务',key='live_tasks',on_click=go,args=('更多',code,'全部前瞻任务'))
         with st.expander(f'观点变化记录 · {len(views)} 次复核'):
             for v in views[:20]:
                 st.markdown(f"**{v['time']}**　{v['before']} → {v['stance']}")
@@ -228,21 +231,39 @@ def answer(state,code,q):
 
 
 def chat():
+    import ai_helper as ai
+
     s=snapshot();codes=list(C.UNIVERSE)
     if 'next_live_code' in st.session_state:
         st.session_state.live_company=st.session_state.pop('next_live_code')
     st.session_state.setdefault('live_company',st.session_state.get('watch_code',codes[0]))
-    code=st.selectbox('跟踪公司',codes,format_func=company,key='live_company')
-    st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · 只读取本机缓存，不调用付费模型。历史回放不读取此处的信息。')
-    if any(j['errors'] for j in s['jobs'].values()):st.warning('部分来源未同步成功，请在首页查看来源状态。')
+    c_sel, c_tog = st.columns([2.5, 1.5], vertical_alignment='bottom')
+    code=c_sel.selectbox('聚焦公司',codes,format_func=company,key='live_company')
+    llm_ready = ai.is_configured()
+    use_ai = c_tog.toggle(
+        f"🤖 AI 自由问答（{ai.interactive_model()}）" if llm_ready else "🤖 AI 自由问答（需配置 API Key）",
+        value=llm_ready,
+        disabled=not llm_ready,
+        key='live_use_ai',
+    )
+    if use_ai:
+        st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · AI 将基于实时行情、多期财报、公告与新闻自由作答（不提供买卖指令）。')
+    else:
+        st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · 本地规则检索模式（配置 API Key 后自动开启 AI 自由问答）。')
+    if any(j['errors'] for j in s['jobs'].values()):st.warning('部分来源未同步成功，请在「更多 → 原始行情与同步」查看来源状态。')
     history=st.session_state.setdefault('dynamic_messages',[])
     with st.container(horizontal=True):
         sample=None
-        for label in ['最新报价','最新公告','新闻舆情','观点变化','2027 一季报预测']:
+        presets = (
+            ['最近有什么核心变化？', '当前主要风险是什么？', '寒武纪和海光信息谁的成长更稳？', '最新公告', '2027 一季报预测']
+            if use_ai else
+            ['最新报价','最新公告','新闻舆情','观点变化','2027 一季报预测']
+        )
+        for label in presets:
             if st.button(label,key='live_'+label,size='small'):sample=label
         if st.button('清空动态对话',type='tertiary',size='small'):history.clear()
     box=st.container()
-    q=st.chat_input('询问最新动态或 2027 年预测，例如「海光信息最新财报」',key='live_query',max_chars=300) or sample
+    q=st.chat_input('自由提问，例如「寒武纪和海光信息谁更稳？」「海光信息最新公告」',key='live_query',max_chars=300) or sample
     if q:
         target=next((c for c in codes if company(c) in q or c in q),code)
         if target!=code:
@@ -250,10 +271,23 @@ def chat():
             st.session_state.watch_code=target
         lookup=q
         if history and re.fullmatch(r'.{2,8}呢[？?]?',q) and (target!=code or company(target) in q):lookup=history[-1][2]
-        history.append((q,answer(s,target,lookup),lookup));del history[:-12]
+        if use_ai:
+            with st.spinner('AI 正在查阅实时财报、公告与新闻…'):
+                try:
+                    reply, model_used = ai.answer_live_llm(s, target, q, history)
+                    resp = reply + f"\n\n—— 基于实时缓存生成 · 模型：{model_used}"
+                except Exception:
+                    resp = answer(s, target, lookup) + "\n\n（AI 临时不可用，已自动降级为本地规则检索）"
+        else:
+            resp = answer(s, target, lookup)
+        history.append((q, resp, lookup));del history[:-12]
         if target!=code:st.rerun()
     with box:
-        if not history:st.info('可切换公司，或直接输入公司名和问题。按「历史回放」可回到某次判断当时的证据。')
+        if not history:st.info('可直接点击上方快捷问题，或自由输入公司名与问题（支持跨公司对比与风险分析）。切换「历史回放」可核验历史证据。')
         for q,response,_ in history:
             with st.chat_message('user'):st.text(q)
-            with st.chat_message('assistant'):st.text(response)
+            with st.chat_message('assistant'):
+                if use_ai or '—— 基于实时缓存生成' in response:
+                    st.markdown(response)
+                else:
+                    st.text(response)
