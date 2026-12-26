@@ -90,13 +90,23 @@ def _stance_for(state: dict, code: str) -> tuple[str, str, str]:
     return ("中性观察", "#ca8a04", "暂无最新结构化财报数据，保持关注。")
 
 
+def _get_secret(key: str, default: str = "") -> str:
+    val = os.getenv(key, "").strip()
+    if val:
+        return val
+    try:
+        return str(st.secrets.get(key, default)).strip()
+    except Exception:
+        return default
+
+
 def _llm_configured() -> bool:
     try:
         from dotenv import load_dotenv
         load_dotenv(C.ROOT / ".env", override=False)
     except Exception:
         pass
-    return bool(os.getenv("LLM_API_KEY", "").strip())
+    return bool(_get_secret("LLM_API_KEY"))
 
 
 def _generate_ai_briefing(code: str, state: dict) -> str:
@@ -132,7 +142,12 @@ def _generate_ai_briefing(code: str, state: dict) -> str:
         "### 下一步重点盯什么\n\n"
         f"数据如下：\n{json.dumps(context, ensure_ascii=False, indent=2)}"
     )
-    llm = LLM(min_interval=0.2)
+    llm = LLM(
+        model=_get_secret("LLM_MODEL", "deepseek-chat"),
+        base_url=_get_secret("LLM_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"),
+        api_key=_get_secret("LLM_API_KEY"),
+        min_interval=0.2,
+    )
     return llm.chat([{"role": "user", "content": prompt}], json_mode=False, tag=f"brief-{code}")
 
 
@@ -190,6 +205,7 @@ def render(worker=None):
                     st.caption(summary)
                     if st.button("查看简报", key=f"open_brief_{code}", use_container_width=True):
                         st.session_state.brief_code = code
+                        st.rerun()
 
     st.divider()
 
@@ -205,12 +221,9 @@ def render(worker=None):
 
     hdr_l, hdr_r = st.columns([3, 1], vertical_alignment="center")
     with hdr_l:
-        st.markdown(
-            f"### {meta['name']}（{code}）· {meta['segment']}　"
-            f"<span style='color:{color};font-size:0.75em'>● {badge}</span>",
-            unsafe_allow_html=True,
-        )
-        st.write(summary)
+        with st.container(key=f"brief_hdr_{code}"):
+            st.subheader(f"{meta['name']}（{code}）· {meta['segment']}　{badge}")
+            st.write(summary)
     with hdr_r:
         if st.button("查看历史回放验证 →", use_container_width=True):
             st.session_state.page = "历史验证"
@@ -288,7 +301,7 @@ def render(worker=None):
                         cache[code] = {
                             "text": text,
                             "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
-                            "model": os.getenv("LLM_MODEL", "deepseek-chat"),
+                            "model": _get_secret("LLM_MODEL", "deepseek-chat"),
                         }
                         _save_ai_cache(cache)
                         cached = cache[code]
