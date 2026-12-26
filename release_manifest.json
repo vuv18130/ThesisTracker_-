@@ -65,7 +65,7 @@
   "v5_analysis": "evaluation/research_insights.json; independently recomputed score rows and checked final summaries",
   "v5_new_code_validation": "analyze_frozen.py executed; new Python files syntax-checked; current runtime lacks Streamlit; inherited V4 QA not a new test run",
   "v5_scope": "Existing frozen results; new research synthesis, UI results page, report; no model engine/policy rewrites",
-  "integration_base": "ee6493f8dfdbb854190807902e1fea0df7e1d6d0",
+  "integration_base": "973854da734ddb02475c11109b475f156900c488",
   "integration_scope": "Latest briefing, AI free Q&A and hypothetical simulation retained; evidence and results pages integrated. Same frozen V5 empirical results; no new model experiments.",
   "public_subset": "Frozen scoring datasets, evidence index and curated demo only. PDFs, full archive/request logs, cache and private configuration are not distributed in this overlay."
 }

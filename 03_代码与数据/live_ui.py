@@ -244,57 +244,58 @@ def chat():
     if 'next_live_code' in st.session_state:
         st.session_state.live_company=st.session_state.pop('next_live_code')
     st.session_state.setdefault('live_company',st.session_state.get('watch_code',codes[0]))
-    c_sel, c_tog = st.columns([2.5, 1.5], vertical_alignment='bottom')
-    code=c_sel.selectbox('聚焦公司',codes,format_func=company,key='live_company')
-    llm_ready = ai.is_configured()
-    use_ai = c_tog.toggle(
-        f"🤖 AI 自由问答（{ai.interactive_model()}）" if llm_ready else "🤖 AI 自由问答（需配置 API Key）",
-        value=llm_ready,
-        disabled=not llm_ready,
-        key='live_use_ai',
-    )
-    if use_ai:
-        st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · AI 将基于实时行情、多期财报、公告与新闻自由作答（不提供买卖指令）。')
-    else:
-        st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · 本地规则检索模式（配置 API Key 后自动开启 AI 自由问答）。')
-    if any(j['errors'] for j in s['jobs'].values()):st.warning('部分来源未同步成功，请在「更多 → 原始行情与同步」查看来源状态。')
-    history=st.session_state.setdefault('dynamic_messages',[])
-    with st.container(horizontal=True):
-        sample=None
-        presets = (
-            ['最近有什么核心变化？', '当前主要风险是什么？', '寒武纪和海光信息谁的成长更稳？', '最新公告', '2027 一季报预测']
-            if use_ai else
-            ['最新报价','最新公告','新闻舆情','观点变化','2027 一季报预测']
+    with st.container(key='panel_chat'):
+        c_sel, c_tog = st.columns([2.5, 1.5], vertical_alignment='bottom')
+        code=c_sel.selectbox('聚焦公司',codes,format_func=company,key='live_company')
+        llm_ready = ai.is_configured()
+        use_ai = c_tog.toggle(
+            f"AI 自由问答（{ai.interactive_model()}）" if llm_ready else "AI 自由问答（需配置 API Key）",
+            value=llm_ready,
+            disabled=not llm_ready,
+            key='live_use_ai',
         )
-        for label in presets:
-            if st.button(label,key='live_'+label,size='small'):sample=label
-        if st.button('清空动态对话',type='tertiary',size='small'):history.clear()
-    box=st.container()
-    q=st.chat_input('自由提问，例如「寒武纪和海光信息谁更稳？」「海光信息最新公告」',key='live_query',max_chars=300) or sample
-    if q:
-        target=next((c for c in codes if company(c) in q or c in q),code)
-        if target!=code:
-            st.session_state.next_live_code=target
-            st.session_state.watch_code=target
-        lookup=q
-        if history and re.fullmatch(r'.{2,8}呢[？?]?',q) and (target!=code or company(target) in q):lookup=history[-1][2]
         if use_ai:
-            with st.spinner('AI 正在查阅实时财报、公告与新闻…'):
-                try:
-                    reply, model_used = ai.answer_live_llm(s, target, q, history)
-                    resp = reply + f"\n\n—— 基于实时缓存生成 · 模型：{model_used}"
-                except Exception:
-                    resp = answer(s, target, lookup) + "\n\n（AI 临时不可用，已自动降级为本地规则检索）"
+            st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · AI 基于实时行情、多期财报、公告与新闻自由作答（不提供买卖指令）。')
         else:
-            resp = answer(s, target, lookup)
-        history.append((q, resp, lookup));del history[:-12]
-        if target!=code:st.rerun()
-    with box:
-        if not history:st.info('可直接点击上方快捷问题，或自由输入公司名与问题（支持跨公司对比与风险分析）。切换「历史回放」可核验历史证据。')
-        for q,response,_ in history:
-            with st.chat_message('user'):st.text(q)
-            with st.chat_message('assistant'):
-                if use_ai or '—— 基于实时缓存生成' in response:
-                    st.markdown(response)
-                else:
-                    st.text(response)
+            st.caption('动态跟踪 · 最近取数 '+(s['last_success'] or '暂无')+' · 本地规则检索模式（配置 API Key 后自动开启 AI 自由问答）。')
+        if any(j['errors'] for j in s['jobs'].values()):st.warning('部分来源未同步成功，请在「更多 → 原始行情与同步」查看来源状态。')
+        history=st.session_state.setdefault('dynamic_messages',[])
+        with st.container(horizontal=True):
+            sample=None
+            presets = (
+                ['最近有什么核心变化？', '当前主要风险是什么？', '寒武纪和海光信息谁的成长更稳？', '最新公告', '2027 一季报预测']
+                if use_ai else
+                ['最新报价','最新公告','新闻舆情','观点变化','2027 一季报预测']
+            )
+            for label in presets:
+                if st.button(label,key='live_'+label,size='small'):sample=label
+            if st.button('清空动态对话',type='tertiary',size='small'):history.clear()
+        box=st.container()
+        q=st.chat_input('自由提问，例如「寒武纪和海光信息谁更稳？」「海光信息最新公告」',key='live_query',max_chars=300) or sample
+        if q:
+            target=next((c for c in codes if company(c) in q or c in q),code)
+            if target!=code:
+                st.session_state.next_live_code=target
+                st.session_state.watch_code=target
+            lookup=q
+            if history and re.fullmatch(r'.{2,8}呢[？?]?',q) and (target!=code or company(target) in q):lookup=history[-1][2]
+            if use_ai:
+                with st.spinner('AI 正在查阅实时财报、公告与新闻…'):
+                    try:
+                        reply, model_used = ai.answer_live_llm(s, target, q, history)
+                        resp = reply + f"\n\n—— 基于实时缓存生成 · 模型：{model_used}"
+                    except Exception:
+                        resp = answer(s, target, lookup) + "\n\n（AI 临时不可用，已自动降级为本地规则检索）"
+            else:
+                resp = answer(s, target, lookup)
+            history.append((q, resp, lookup));del history[:-12]
+            if target!=code:st.rerun()
+        with box:
+            if not history:st.info('可直接点击上方快捷问题，或自由输入公司名与问题（支持跨公司对比与风险分析）。切换「历史回放」可核验历史证据。')
+            for q,response,_ in history:
+                with st.chat_message('user'):st.text(q)
+                with st.chat_message('assistant'):
+                    if use_ai or '—— 基于实时缓存生成' in response:
+                        st.markdown(response)
+                    else:
+                        st.text(response)
