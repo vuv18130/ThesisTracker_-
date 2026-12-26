@@ -10,10 +10,10 @@ def chat(name, code, day, tid):
     else:
         st.session_state.research = r.start(name, code, day, tid)
     st.session_state.chat_scope = '历史回放'
-    st.session_state.page = '投研对话'
+    st.session_state.page = '投研问答'
 
 
 def replay(name, code, day, tid):
     for key, value in dict(run=name, company=code, day=day, task=tid).items():
         st.session_state['saved_' + key] = value
-    st.session_state.page = '观点回放'
+    st.session_state.page = '历史验证'
