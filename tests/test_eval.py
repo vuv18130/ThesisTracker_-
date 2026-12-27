@@ -73,7 +73,20 @@ class TestLegacyReplay(unittest.TestCase):
         from evaluate import evaluate_suite,DEFAULT_ROOT
         root=DEFAULT_ROOT/"legacy_v1"
         if not root.exists():root=DEFAULT_ROOT/"legacy_snapshot"
-        if not (root/"runs/pro-static/meta.json").exists():self.skipTest("No legacy archive included")
+        if not (root/"runs/pro-static/meta.json").exists():
+            # Reassemble the same V1 layout from the team's distributed snapshot.
+            # Fail on missing input rather than dropping the regression test.
+            from shutil import copytree, copyfile
+            tmp = tempfile.TemporaryDirectory()
+            self.addCleanup(tmp.cleanup)
+            root = Path(tmp.name)
+            data = DEFAULT_ROOT / "03_代码与数据" / "data"
+            for arm in ("pro-static", "pro-stateless", "pro-full"):
+                copytree(DEFAULT_ROOT / "02_实验结果与图表" / "runs" / arm,
+                         root / "runs" / arm)
+            copytree(data / "legacy" / "events", root / "data" / "events")
+            copyfile(data / "legacy" / "fundamentals.csv", root / "data" / "fundamentals.csv")
+            copytree(data / "raw" / "prices", root / "data" / "raw" / "prices")
         report,_,_,outcomes=evaluate_suite(["pro-static","pro-stateless","pro-full"],root,True,False)
         self.assertEqual(len(outcomes),126)
         self.assertEqual([x["final"]["n"] for x in report["runs"]],[80,126,126])

@@ -247,6 +247,7 @@ def resolve_baseline(root, state, now, code, prev, metric, rows, catalog):
 
 def create_tasks(root, state, now, codes):
     period=next_period(now); prev=prior_period(period)
+    state["baseline_gaps"] = []
     baseline=load_verified_baselines(root);catalog=load_catalog(root)
     tasks=state["pending_predictions"]; known={x["task_id"] for x in tasks+state["settled_predictions"]}
     created=[]
@@ -258,7 +259,11 @@ def create_tasks(root, state, now, codes):
             task_id=f"LIVE-{code}-{period}-{metric}"
             if task_id in known:continue
             resolved_baseline=resolve_baseline(root,state,now,code,prev,metric,baseline,catalog)
-            if not resolved_baseline:continue
+            if not resolved_baseline:
+                state["baseline_gaps"].append(dict(
+                    code=code, metric=metric, period=prev, target=period,
+                    reason="缺少可核验的同期基准，请检查披露日期、公告原件及页缓存"))
+                continue
             threshold,base_record,evs=resolved_baseline
             basis_label=("上年同期间首次披露核验值" if base_record["source_status"]=="frozen_first_release_verified"
                          else "上年同期间最早观测正式财报核验值")
