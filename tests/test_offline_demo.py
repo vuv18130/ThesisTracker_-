@@ -48,9 +48,9 @@ class OfflineDemoTest(unittest.TestCase):
         self.assertFalse(is_day("2026-02-30"))
         with tempfile.TemporaryDirectory() as tmp:
             p=fixture_result(Path(tmp))
-            d=json.loads(p.read_text())
+            d=json.loads(p.read_text(encoding="utf-8"))
             d["history"][0]["prob"] = 3
-            p.write_text(json.dumps(d))
+            p.write_text(json.dumps(d), encoding="utf-8")
             with self.assertRaises(ValueError):
                 cohort(Path(tmp))
 
@@ -77,7 +77,12 @@ class OfflineDemoTest(unittest.TestCase):
             fixture_result(p)
             data=cohort(p, labels={"T":{"resolved":True,"resolve_date":"2026-07-30","actual":34.1,"outcome":1}})
             generated=make_html([data])
-            subprocess.run(["node", str(Path(__file__).parent/"test_demo_dom.cjs")], input=generated,text=True,check=True,capture_output=True)
+            # The DOM runner reads stdin as UTF-8, including on Windows.
+            result = subprocess.run(
+                ["node", str(Path(__file__).parent / "test_demo_dom.cjs")],
+                input=generated.encode("utf-8"), capture_output=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr.decode("utf-8", errors="replace"))
 
 
 if __name__ == "__main__":

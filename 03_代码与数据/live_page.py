@@ -173,6 +173,12 @@ def render():
             ("数据来源", "source"), ("PDF来源地址", ("source_url", "url")), ("原文SHA-256", "pdf_sha256")], "本次状态没有新披露项目（不等于从未发布公告）。")
         st.markdown("#### 实时新增任务与待分析判断")
         st.caption(f"本次新增立题 {len(ui.array(state.get('new_tasks')))} 条，持续记录的待分析/待结算 {len(ui.array(state.get('pending_predictions')))} 条。")
+        gaps = ui.array(state.get("baseline_gaps"))
+        if gaps:
+            st.warning(f"本次有 {len(gaps)} 项未取得可核验的同期基准，暂未创建预测。")
+            show_table(gaps, [("证券代码", "code"), ("指标", "metric"),
+                              ("基准期", "period"), ("目标期", "target"),
+                              ("处理建议", "reason")], "暂无缺口。")
         tasks = state.get("pending_predictions")
         if tasks is None:
             tasks = state.get("new_tasks")

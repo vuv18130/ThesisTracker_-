@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Match the byte layout used by the frozen manifests on Windows and Unix.
+**/data/events/*.json text=auto eol=lf
+**/data/events/sha256.txt text=auto eol=lf
+**/data/legacy/events/*.json text=auto eol=lf
+**/data/*.csv text=auto eol=lf
+**/data/legacy/*.csv text=auto eol=lf
+**/data/raw/prices/*.csv text=auto eol=crlf
+evaluation/*/scores.csv text=auto eol=crlf
