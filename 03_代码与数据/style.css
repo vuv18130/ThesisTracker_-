@@ -222,3 +222,36 @@
 .tt-takeaway-desc b{color:var(--ink)}
 .tt-lab-banner{background:#f8fafc;border:1px solid #dce5ec;border-radius:12px;padding:11px 16px;font-size:13px;color:#4a6378;line-height:1.55;margin-bottom:4px}
 @media(max-width:960px){.tt-takeaway-grid{grid-template-columns:1fr}}
+
+/* ---- Mobile Responsive Polish (<=640px phones) ---- */
+@media(max-width:640px){
+  .stApp .tt-hero{padding:14px 15px;border-radius:13px}
+  .stApp .tt-hero-title{font-size:19px}
+  .stApp .tt-hero-sub{font-size:12.5px}
+  .stApp .tt-pills{gap:6px}
+  .stApp .tt-pill{white-space:normal;line-height:1.3;font-size:11.5px;padding:3px 8px;max-width:100%;overflow-wrap:anywhere}
+  .stApp .tt-sec-head{flex-wrap:wrap;gap:6px}
+  .stApp .tt-sec-title{font-size:14.5px}
+  .stApp div[data-testid='stVerticalBlock'][class*='st-key-card_']{padding:13px 14px 11px;border-radius:13px}
+  .stApp .tt-card-price{font-size:20px}
+  .stApp .tt-card-sum{min-height:0}
+  .stApp div[data-testid='stVerticalBlock'][class*='st-key-panel_brief_hdr']{padding:14px 15px;border-radius:13px}
+  .stApp div[data-testid='stVerticalBlock'][class*='st-key-panel_brief_hdr'] h3{font-size:18px!important}
+  .stApp .tt-kpi-grid{gap:9px}
+  .stApp .tt-kpi{padding:11px 12px;border-radius:12px}
+  .stApp .tt-kpi-val{font-size:20px}
+  .stApp .tt-kpi-sub{font-size:11px;overflow-wrap:anywhere}
+  .stApp div[data-testid='stVerticalBlock'][class*='st-key-panel_ai_box'],
+  .stApp div[data-testid='stVerticalBlock'][class*='st-key-panel_sim_box']{padding:14px 15px;border-radius:13px}
+  .stApp .tt-sim-result{padding:12px}
+  .stApp .tt-sim-cell b{font-size:16px}
+  .stApp .tt-watch-top{flex-wrap:wrap;gap:6px}
+  .stApp .tt-feed-row{flex-wrap:wrap;gap:5px;font-size:13px}
+  .stApp .tt-takeaway{padding:13px 14px}
+  .stApp .tt-takeaway-big{font-size:21px}
+  .stApp .st-key-page [data-testid='stButtonGroup']{flex-wrap:wrap;gap:4px}
+  .stApp .st-key-page button{padding:6px 10px}
+}
+@media(max-width:400px){
+  .stApp .tt-kpi-grid{grid-template-columns:1fr}
+}
